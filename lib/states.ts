@@ -9,15 +9,15 @@ import type { Moment } from '@/components/studio';
 const answer = (id: string, claimId: string, line: string, more: Partial<Answer> = {}): Answer => ({
   id, claimId, line, question: 'What happened?', step: 'yes', second: 'agrees', names: [], seen: [], shown: line, tookOther: false, corrected: [], ...more,
 });
-const left = answer('a1', 'c1', 'On Monday night, my machine stopped working. I went to the office to ask for help, but no one was there.', { corrected: [{ from: 'Wednesday', to: 'Monday' }] });
-const ignored = answer('a2', 'c2', 'My boss was behind me and called me, but I am deaf, so I didn’t hear him.');
+const left = answer('a1', 'c2', 'On Monday night, my machine stopped working. I went to the office to ask for help, but no one was there.', { corrected: [{ from: 'Wednesday', to: 'Monday' }] });
+const ignored = answer('a2', 'c1', 'My boss was behind me and called me, but I am deaf, so I didn’t hear him.');
 const twenty = answer('a3', 'c3', 'I was gone for five minutes, not twenty. My coworker Maria saw me.');
 const maria: Witness = { id: 'w1', claimId: 'c3', name: 'Maria', words: 'Renee went to the office. She came back a few minutes later and asked me if I had seen the boss.', how: 'typed', date: '2026-12-31' };
 
 const blank: Statement = { worker: EXAMPLE.worker, paper: EXAMPLE.paper, claims: EXAMPLE.claims, answers: [], witnesses: [], example: true, date: '2026-12-31' };
 const waiting = { step: 'waiting', second: 'reading', corrected: [] } as const;
 const wrong = { ...left, ...waiting, corrected: [], line: left.line.replace('Monday', 'Wednesday'), shown: left.line.replace('Monday', 'Wednesday') };
-export const FULL: Statement = { ...blank, answers: [left, ignored, twenty], witnesses: [maria] };
+export const FULL: Statement = { ...blank, answers: [ignored, left, twenty], witnesses: [maria] };
 export const REPLY: Reply = { words: 'Thank you, Renee. I did not know your machine was broken.', meeting: '2027-01-04T14:00', interpreter: 'booked', from: 'Paul, shift supervisor', date: '2026-12-31' };
 export const VIDEOS = { a1: '/sample/left.mp4', a2: '/sample/ignored.mp4', a3: '/sample/twenty.mp4' };
 

@@ -9,7 +9,10 @@ const PAPER = `WRITTEN WARNING
 Employee: Renee Carter, packing, night shift
 Date: 29 December 2026
 
-On Monday 28 December, Renee left her machine without permission. When I called her, Renee ignored me and kept walking. She was gone for twenty minutes.
+Reasons for this warning:
+Renee ignored me when I called her and kept walking.
+On Monday 28 December, she left her machine without permission.
+She was gone for twenty minutes.
 
 Leaving your post without asking is against company rules. Another incident may lead to dismissal.
 
@@ -21,8 +24,8 @@ export const EXAMPLE = {
   paper: PAPER,
   /** Written down, so the example is the same every time. A real letter is read by a model (lib/claims.ts). */
   claims: [
-    line('c1', 'On Monday 28 December, Renee left her machine without permission.', 'you left your machine without permission on Monday 28 December'),
-    line('c2', 'When I called her, Renee ignored me and kept walking.', 'you ignored your boss when he called you, and you kept walking'),
+    line('c1', 'Renee ignored me when I called her and kept walking.', 'you ignored your boss when he called you, and you kept walking'),
+    line('c2', 'On Monday 28 December, she left her machine without permission.', 'you left your machine without permission on Monday 28 December'),
     line('c3', 'She was gone for twenty minutes.', 'you were gone for twenty minutes'),
   ],
   /** Which clip answers which line, the English it was made from, and what to sign after a “no”. */

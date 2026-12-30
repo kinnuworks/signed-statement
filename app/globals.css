@@ -10,6 +10,9 @@ button:disabled { opacity: .5; cursor: default; }
 label { display: block; margin: 12px 0; }
 label input:not([type=file]), textarea, select { display: block; width: 100%; padding: 9px; border: 1px solid #7b868d; border-radius: 8px; }
 label input[type=file] { position: absolute; opacity: 0; width: 1px; }
+
+.lead { font-size: 1.35rem; font-weight: 600; }
+.small { font-size: .85rem; opacity: .75; }
 .start { max-width: 640px; margin: 40px auto; padding: 0 20px; }
 .studio { display: grid; grid-template-columns: minmax(0, 1fr) 440px; min-height: 100vh; }
 .paper { background: #fff; margin: 24px; padding: 28px 34px; box-shadow: 0 2px 14px #0003; }
