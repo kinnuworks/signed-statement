@@ -4,8 +4,9 @@
 import { useEffect, useState } from 'react';
 import QRCode from 'qrcode';
 import { openClip, openHanded, openReply, sendReply, type Handed } from '@/lib/hand-over';
-import { answersTo, type Reply } from '@/lib/statement';
+import { answersTo, witnessesTo, type Reply } from '@/lib/statement';
 import { AnswerCard } from './answer-card';
+import { WitnessCard } from './ask-witness';
 import { Paper } from './paper';
 import { ReplySigned } from './reply-signed';
 
@@ -75,7 +76,8 @@ export function Reader({ id }: { id: string }) {
         side={(claim) => {
           const answers = answersTo(statement, claim.id);
           if (!answers.length) return <p className="none">Not answered here.</p>;
-          return answers.map((answer) => (
+          return [
+            ...answers.map((answer) => (
             <div id={answer.id} key={answer.id}>
               <AnswerCard
                 answer={answer}
@@ -85,7 +87,9 @@ export function Reader({ id }: { id: string }) {
                 {codes[answer.id] && <img className="code" src={codes[answer.id]} alt="Scan to watch this answer signed" />}
               </AnswerCard>
             </div>
-          ));
+            )),
+            ...witnessesTo(statement, claim.id).map((witness) => <WitnessCard key={witness.id} witness={witness} />),
+          ];
         }}
       />
       <div className="buttons no-print">
@@ -107,7 +111,7 @@ function ReplyForm({ name, send }: { name: string; send: (reply: Reply) => Promi
         const form = new FormData(event.currentTarget);
         const value = (key: string) => String(form.get(key) ?? '').trim();
         setNote('Sending…');
-        send({ words: value('words'), meeting: value('meeting'), interpreter: value('interpreter') as Reply['interpreter'], from: value('from'), date: new Date().toISOString().slice(0, 10) }).catch((error) => setNote(error.message));
+        send({ words: value('words'), meeting: value('meeting'), interpreter: value('interpreter') as Reply['interpreter'], from: value('from'), date: new Date().toLocaleDateString('en-CA') }).catch((error) => setNote(error.message));
       }}
     >
       <h2>Reply to {name}</h2>

@@ -6,6 +6,7 @@ const blank: Statement = {
   paper: 'She was gone for twenty minutes.',
   claims: [{ id: 'c1', text: 'She was gone for twenty minutes.', start: 0, toYou: 'you were gone for twenty minutes' }],
   answers: [],
+  witnesses: [],
   example: true,
   date: '2026-12-30',
 };
@@ -61,4 +62,11 @@ describe('a part corrected by hand', () => {
 
 it('does not ask again about a name that was shown large when they said yes', () => {
   expect(readyToHand(run(answered, { type: 'said yes', id: 'a', seen: ['five', 'Mary'] }, agrees)).ready).toBe(true);
+});
+
+it('puts a witness on the page only when the worker keeps their words, and takes them off again', () => {
+  const witness = { id: 'w', claimId: 'c1', name: 'Maria', words: 'I saw Renee come back.', how: 'typed', date: '2026-12-31' } as const;
+  expect(blank.witnesses).toEqual([]);
+  expect(run({ type: 'kept witness', witness }).witnesses).toEqual([witness]);
+  expect(run({ type: 'kept witness', witness }, { type: 'removed witness', id: 'w' }).witnesses).toEqual([]);
 });

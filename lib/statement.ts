@@ -28,11 +28,15 @@ export type Answer = {
   corrected: { from: string; to: string }[];
 };
 
+/** What somebody else saw, in their own words. The worker decides whether it goes on the page. */
+export type Witness = { id: string; claimId: string; name: string; words: string; how: 'typed' | 'spoken'; date: string };
+
 export type Statement = {
   worker: string;
   paper: string;
   claims: Claim[];
   answers: Answer[];
+  witnesses: Witness[];
   /** True for the example, whose signer is an avatar and whose case we wrote. */
   example: boolean;
   date: string;
@@ -50,7 +54,9 @@ export type Change =
   | { type: 'corrected'; id: string; line: string; from: string; to: string }
   | { type: 'chose the other reading'; id: string }
   | { type: 'checked names'; id: string; spelling: Record<string, string> }
-  | { type: 'left out'; id: string };
+  | { type: 'left out'; id: string }
+  | { type: 'kept witness'; witness: Witness }
+  | { type: 'removed witness'; id: string };
 
 /** "Boss" is not a name to spell, even when a model lists it as one. */
 const JOBS = /^(the |my )?(boss|manager|supervisor|co-?worker|colleague|steward|lawyer|owner|security|hr|human resources)$/i;
@@ -63,13 +69,15 @@ const newAnswer = { step: 'waiting', second: 'reading', other: undefined, names:
 export function change(statement: Statement, action: Change): Statement {
   if (action.type === 'answered') return { ...statement, answers: [...statement.answers, { ...action.answer, ...newAnswer }] };
   if (action.type === 'left out') return { ...statement, answers: statement.answers.filter((answer) => answer.id !== action.id) };
+  if (action.type === 'kept witness') return { ...statement, witnesses: [...statement.witnesses.filter((one) => one.id !== action.witness.id), action.witness] };
+  if (action.type === 'removed witness') return { ...statement, witnesses: statement.witnesses.filter((one) => one.id !== action.id) };
   return {
     ...statement,
     answers: statement.answers.map((answer) => (answer.id === action.id ? changeAnswer(answer, action) : answer)),
   };
 }
 
-function changeAnswer(answer: Answer, action: Exclude<Change, { type: 'answered' | 'left out' }>): Answer {
+function changeAnswer(answer: Answer, action: Exclude<Change, { type: 'answered' | 'left out' | 'kept witness' | 'removed witness' }>): Answer {
   switch (action.type) {
     case 'signed again':
       return { ...answer, ...newAnswer, line: action.line };
@@ -122,4 +130,5 @@ export function readyToHand(statement: Statement): { ready: boolean; why: string
   return { ready: true, why: '' };
 }
 
+export const witnessesTo = (statement: Statement, claimId: string) => statement.witnesses.filter((witness) => witness.claimId === claimId);
 export const answersTo = (statement: Statement, claimId: string) => statement.answers.filter((answer) => answer.claimId === claimId);

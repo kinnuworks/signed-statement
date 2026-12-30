@@ -1,0 +1,86 @@
+'use client';
+// What the witness opens, often on a phone: one question, and room for their own words.
+import { useEffect, useRef, useState } from 'react';
+import { openAsk, sendSaid, type Asked, type Said } from '@/lib/witness';
+
+export function WitnessPage({ id }: { id: string }) {
+  const [asked, setAsked] = useState<Asked | null>(null);
+  const [words, setWords] = useState('');
+  const [how, setHow] = useState<Said['how']>('typed');
+  const [state, setState] = useState<'opening' | 'ready' | 'recording' | 'writing' | 'sending' | 'sent' | 'gone'>('opening');
+  const [problem, setProblem] = useState('');
+  const recorder = useRef<MediaRecorder | null>(null);
+
+  useEffect(() => {
+    openAsk(id, location.hash.slice(1))
+      .then((found) => {
+        setAsked(found);
+        setState(found ? 'ready' : 'gone');
+      })
+      .catch(() => setState('gone'));
+  }, [id]);
+
+  async function speak() {
+    setProblem('');
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      const parts: Blob[] = [];
+      const one = (recorder.current = new MediaRecorder(stream));
+      one.ondataavailable = ({ data }) => parts.push(data);
+      one.onstop = async () => {
+        stream.getTracks().forEach((track) => track.stop());
+        setState('writing');
+        try {
+          const form = new FormData();
+          form.set('sound', new Blob(parts, { type: one.mimeType }), 'said');
+          const response = await fetch('/api/speech', { method: 'POST', body: form });
+          const found = await response.json();
+          if (!response.ok) throw new Error(found.error);
+          setWords((before) => [before, found.words].filter(Boolean).join(' '));
+          setHow('spoken');
+        } catch (error) {
+          setProblem((error as Error).message);
+        }
+        setState('ready');
+      };
+      one.start();
+      setState('recording');
+    } catch {
+      setProblem('The microphone is off for this page. You can type instead.');
+    }
+  }
+
+  async function send() {
+    setState('sending');
+    try {
+      await sendSaid(id, location.hash.slice(1), asked!.replyWord, { words: words.trim(), how, date: new Date().toLocaleDateString('en-CA') });
+      setState('sent');
+    } catch (error) {
+      setProblem((error as Error).message);
+      setState('ready');
+    }
+  }
+
+  if (state === 'opening') return <main className="start"><p role="status">Opening…</p></main>;
+  if (!asked) return <main className="start"><p role="alert">Nothing opens here. The link may be cut short, or {''}it was closed.</p></main>;
+  if (state === 'sent') return <main className="start"><h1>Sent to {asked.worker}</h1><p>Your words will be signed to {asked.worker} in ASL. {asked.worker} decides whether they go on the statement.</p></main>;
+  return (
+    <main className="start witness">
+      <h1>{asked.name}, what did you see?</h1>
+      <p>{asked.worker} is answering a warning at work and says you were there. The warning says:</p>
+      <blockquote>{asked.claim}</blockquote>
+      <p>Say only what you saw yourself. You do not have to answer. If you do, your name and your words may be shown to the employer.</p>
+      <label>
+        In your own words
+        <textarea rows={5} maxLength={600} value={words} onChange={(event) => setWords(event.target.value)} />
+      </label>
+      <div className="buttons">
+        {state === 'recording' ? <button onClick={() => recorder.current?.stop()}>Stop, I’m finished</button> : <button disabled={state !== 'ready'} onClick={speak}>{state === 'writing' ? 'Writing it down…' : 'Say it instead'}</button>}
+        <button className="go" disabled={state !== 'ready' || words.trim().length < 3} onClick={send}>
+          {state === 'sending' ? 'Sending…' : `Send to ${asked.worker}`}
+        </button>
+      </div>
+      {problem && <p role="alert">{problem}</p>}
+    </main>
+  );
+}

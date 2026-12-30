@@ -6,11 +6,12 @@ import type { Claim } from '@/lib/claims';
 import type { Comparison } from '@/lib/compare';
 import { EXAMPLE } from '@/lib/example';
 import { CANCELLED, type LiveCall, type Turn } from '@/lib/live-call';
-import { answersTo, change, readyToHand, type Answer, type Statement } from '@/lib/statement';
+import { answersTo, change, readyToHand, witnessesTo, type Answer, type Statement } from '@/lib/statement';
 import { useCall } from '@/lib/use-call';
 import { readVerdict } from '@/lib/yes-no';
 import { findFacts } from '@/lib/facts';
 import { AnswerCard, Marked } from './answer-card';
+import { AskWitness, WitnessCard } from './ask-witness';
 import { Facts } from './facts';
 import { HandOver } from './hand-over';
 import { Names } from './names';
@@ -36,6 +37,7 @@ type Moment =
   | { at: 'asking'; claim: string; words: string }
   | { at: 'answering'; claim: string; words: string; hands: TurnState }
   | { at: 'signing back'; answer: string }
+  | { at: 'witness'; claim: string; name: string }
   | { at: 'deciding'; answer: string; hands: TurnState | 'off'; unclear: boolean };
 
 const TURN_WORDS: Record<TurnState, string> = {
@@ -45,7 +47,7 @@ const TURN_WORDS: Record<TurnState, string> = {
 };
 
 export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words?: string) => void }) {
-  const [statement, dispatch] = useReducer(change, null, (): Statement => ({ ...brought, answers: [], date: new Date().toISOString().slice(0, 10) }));
+  const [statement, dispatch] = useReducer(change, null, (): Statement => ({ ...brought, answers: [], witnesses: [], date: new Date().toLocaleDateString('en-CA') }));
   const [moment, setMoment] = useState<Moment>({ at: 'before' });
   const [problem, setProblem] = useState('');
   const [handing, setHanding] = useState(false);
@@ -273,6 +275,11 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
             {idle && answer.step === 'yes' && <button onClick={() => leaveOut(answer.id)}>Remove</button>}
           </AnswerCard>
         ))}
+        {witnessesTo(statement, claim.id).map((witness) => (
+          <WitnessCard key={witness.id} witness={witness}>
+            {idle && <button onClick={() => dispatch({ type: 'removed witness', id: witness.id })}>Remove</button>}
+          </WitnessCard>
+        ))}
         {idle && (
           <div className="asks">
             {!answers.length ? (
@@ -281,6 +288,11 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
               </button>
             ) : (
               <>
+                {people(answers).filter((name) => !witnessesTo(statement, claim.id).some((one) => one.name === name)).map((name) => (
+                  <button key={name} onClick={() => setMoment({ at: 'witness', claim: claim.id, name })}>
+                    Ask {name} what they saw
+                  </button>
+                ))}
                 <button onClick={() => ask(claim, 'seen')}>{QUESTIONS.seen}</button>
                 <button onClick={() => ask(claim, 'more')}>Say more</button>
               </>
@@ -374,6 +386,17 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
           )}
         </div>
 
+        {moment.at === 'witness' && live.call.current && (
+          <AskWitness
+            worker={statement.worker || 'Your coworker'}
+            claim={claimOf(moment.claim)}
+            name={moment.name}
+            call={live.call.current}
+            stillHere={live.stillHere}
+            onKeep={(witness) => dispatch({ type: 'kept witness', witness })}
+            onClose={() => setMoment({ at: 'choose' })}
+          />
+        )}
         {moment.at === 'answering' && !statement.example && (
           <div className="buttons">
             {moment.hands === 'watching' && <button onClick={() => turn.current?.begin()}>Start now</button>}
@@ -422,6 +445,11 @@ async function readAgain(line: string, from: { clip: Blob } | { second: string }
   if (!response.ok) throw new Error(found.error);
   return found;
 }
+
+/** People named in lines the worker has said yes to, who are not on the page yet. */
+const people = (answers: Answer[]) => [
+  ...new Set(answers.filter((answer) => answer.step === 'yes').flatMap((answer) => findFacts(answer.line).filter((fact) => fact.kind === 'name').map((fact) => fact.text))),
+];
 
 function statusOf(answer: Answer): string {
   if (answer.step === 'yes' && answer.corrected.length) return 'You corrected this, saw it signed back and said yes.';

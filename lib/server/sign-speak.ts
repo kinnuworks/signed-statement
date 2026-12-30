@@ -34,15 +34,17 @@ export function openSession() {
 }
 
 /** Read a recorded answer with IRIS 5 Gaze, the slower and stronger model. */
-export async function readRecording(clip: Buffer, mimeType: string): Promise<string> {
+export const readRecording = (clip: Buffer, mimeType: string) => readFile('/sign/translations', 'iris.5.gaze', clip, mimeType);
+
+/** Write down what a hearing witness said out loud. */
+export const readSpeech = (sound: Buffer, mimeType: string) => readFile('/audio/transcriptions', 'asr.1', sound, mimeType);
+
+async function readFile(path: string, model: string, file: Buffer, mimeType: string): Promise<string> {
   const deadline = Date.now() + 55_000;
-  let job = await call('POST', '/sign/translations', {
-    model: 'iris.5.gaze',
-    input: { data: clip.toString('base64'), mime_type: mimeType },
-  });
+  let job = await call('POST', path, { model, input: { data: file.toString('base64'), mime_type: mimeType } });
   while (!['completed', 'failed'].includes(job.status) && Date.now() < deadline) {
     await new Promise((resolve) => setTimeout(resolve, 1000));
-    job = await call('GET', `/sign/translations/${job.id}`);
+    job = await call('GET', `${path}/${job.id}`);
   }
   if (job.status !== 'completed') throw new Error(`The recording was not read (${job.status})`);
   return String(job.text ?? job.output?.text ?? '').trim();

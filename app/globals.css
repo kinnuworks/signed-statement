@@ -39,6 +39,9 @@ label input[type=file] { position: absolute; opacity: 0; width: 1px; }
 .facts small { display: block; margin-top: 4px; }
 .fixer { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .fixer input { width: 140px; padding: 9px; border: 1px solid #7b868d; border-radius: 8px; }
+.witness-card { border-left: 3px solid #2f6b3f; padding-left: 12px; margin: 10px 0; }
+.witness-card p { margin: 0; }
+blockquote { font: 19px/1.45 Georgia, serif; margin: 0 0 16px; padding-left: 14px; border-left: 3px solid #7b868d; }
 .script { font-size: 15px; color: #44505a; border-left: 3px solid #7b868d; padding-left: 12px; }
 .hands.signing { color: #2f6b3f; font-weight: 600; }
 .hand { position: fixed; inset: 0; margin: auto; max-width: 520px; border: 0; border-radius: 12px; padding: 28px; box-shadow: 0 10px 60px #0006; }
