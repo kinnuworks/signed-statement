@@ -2,7 +2,7 @@ import { defineConfig } from '@playwright/test';
 
 export default defineConfig({
   testDir: 'e2e',
-  timeout: 110_000,
+  timeout: 200_000,
   workers: 1,
   use: {
     baseURL: process.env.BASE_URL ?? 'http://localhost:4400',

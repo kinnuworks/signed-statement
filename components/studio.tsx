@@ -552,7 +552,7 @@ const people = (answers: Answer[]) => [
 ];
 
 function statusOf(answer: Answer): string {
-  if (answer.step === 'yes' && answer.corrected.length) return 'You corrected this, saw it signed back and said yes.';
+  if (answer.step === 'yes' && answer.corrected.length && answer.second !== 'reading') return 'You corrected this, saw it signed back and said yes.';
   if (answer.step === 'waiting') return 'Not on the page until you say yes.';
   if (answer.step === 'doubt') return 'Taken off the page until you choose.';
   if (answer.second === 'reading') return 'You saw this signed back and said yes. Reading your video a second time…';
