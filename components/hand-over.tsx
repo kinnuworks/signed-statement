@@ -24,6 +24,18 @@ export function HandOver({ statement, clips, onSent, onClose }: { statement: Sta
     setBusy(false);
   }
 
+  async function undo() {
+    setBusy(true);
+    try {
+      await takeBack(kept!);
+      setKept(null);
+      setNote('Deleted. The link no longer opens.');
+    } catch (error) {
+      setNote((error as Error).message);
+    }
+    setBusy(false);
+  }
+
   return (
     <dialog open className="hand">
       {!link ? (
@@ -45,18 +57,8 @@ export function HandOver({ statement, clips, onSent, onClose }: { statement: Sta
           <a className="button" href={link} target="_blank" rel="noreferrer">
             Open it and see what they will see
           </a>
-          <button
-            onClick={() =>
-              takeBack(kept).then(
-                () => {
-                  setKept(null);
-                  setNote('Deleted. The link no longer opens.');
-                },
-                (error) => setNote(error.message),
-              )
-            }
-          >
-            Take it back and delete it
+          <button disabled={busy} onClick={undo}>
+            {busy ? 'Deleting…' : 'Take it back and delete it'}
           </button>
         </>
       )}

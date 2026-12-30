@@ -14,17 +14,18 @@ export type Answer = {
   id: string;
   claimId: string;
   question: string;
-  /** English exactly as a model read it, except for a name the worker respelled. */
+  /** English as a model read it, except for the parts the worker corrected. */
   line: string;
   step: Step;
   /** Whether the second model has read the recording yet, and what it made of it. */
   second: 'reading' | 'agrees' | 'differs' | 'failed';
   other?: { line: string; firstPart: string; secondPart: string };
   names: string[];
-  /** A wrong name points at the wrong person, so the worker checks every spelling before handing over. */
+  /** People's names the worker has not had in front of them yet. A wrong name points at the wrong person. */
   namesChecked: boolean;
-  /** Names the worker respelled, as read and as corrected. */
-  respelled: { from: string; to: string }[];
+  seen: string[];
+  /** What the worker corrected by hand, as read and as corrected. The employer sees both. */
+  corrected: { from: string; to: string }[];
 };
 
 export type Statement = {
@@ -44,7 +45,9 @@ export type Change =
   | { type: 'signed again'; id: string; line: string }
   | { type: 'second reading'; id: string; line: string; differ: boolean; firstPart: string; secondPart: string; names: string[]; of: string }
   | { type: 'second reading failed'; id: string; of: string }
-  | { type: 'said yes'; id: string }
+  /** `seen` is what was shown large when they said yes. */
+  | { type: 'said yes'; id: string; seen?: string[] }
+  | { type: 'corrected'; id: string; line: string; from: string; to: string }
   | { type: 'chose the other reading'; id: string }
   | { type: 'checked names'; id: string; spelling: Record<string, string> }
   | { type: 'left out'; id: string };
@@ -52,8 +55,10 @@ export type Change =
 /** "Boss" is not a name to spell, even when a model lists it as one. */
 const JOBS = /^(the |my )?(boss|manager|supervisor|co-?worker|colleague|steward|lawyer|owner|security|hr|human resources)$/i;
 const isName = (name: string) => /^\p{Lu}/u.test(name) && !JOBS.test(name.trim());
+/** Names in the line that the worker has not looked at yet. */
+const unseen = (answer: Answer, names: string[]) => names.filter((name) => isName(name) && answer.line.includes(name) && !answer.seen.includes(name));
 
-const newAnswer = { step: 'waiting', second: 'reading', other: undefined, names: [], namesChecked: false, respelled: [] } satisfies Partial<Answer>;
+const newAnswer = { step: 'waiting', second: 'reading', other: undefined, names: [], namesChecked: false, seen: [], corrected: [] } satisfies Partial<Answer>;
 
 export function change(statement: Statement, action: Change): Statement {
   if (action.type === 'answered') return { ...statement, answers: [...statement.answers, { ...action.answer, ...newAnswer }] };
@@ -73,27 +78,35 @@ function changeAnswer(answer: Answer, action: Exclude<Change, { type: 'answered'
       if (action.of !== answer.line) return answer;
       const other = { line: action.line, firstPart: action.firstPart, secondPart: action.secondPart };
       // A disagreement takes back an earlier yes: the worker said yes before anyone knew.
-      if (action.differ) return { ...answer, step: 'doubt', second: 'differs', other, names: action.names.filter(isName) };
-      return { ...answer, second: 'agrees', other, names: action.names.filter(isName) };
+      // Once they have corrected the line by hand, their word settles it.
+      const names = unseen(answer, action.names);
+      if (action.differ) return { ...answer, step: answer.corrected.length ? answer.step : 'doubt', second: 'differs', other, names };
+      return { ...answer, second: 'agrees', other, names };
     }
     case 'second reading failed':
       return action.of === answer.line ? { ...answer, second: 'failed' } : answer;
     case 'said yes':
-      return { ...answer, step: 'yes' };
+      return { ...answer, step: 'yes', seen: [...answer.seen, ...(action.seen ?? [])], names: answer.names.filter((name) => !action.seen?.includes(name)) };
+    case 'corrected': {
+      const before = answer.corrected.find((one) => one.to === action.from);
+      const corrected = [...answer.corrected.filter((one) => one !== before), { from: before?.from ?? action.from, to: action.to }];
+      // A corrected line is a new line: it is signed back again and needs a new yes.
+      return { ...answer, line: action.line, step: 'waiting', second: 'reading', corrected: corrected.filter((one) => one.from !== one.to) };
+    }
     case 'chose the other reading':
       return answer.other ? { ...answer, line: answer.other.line, step: 'waiting', second: 'agrees' } : answer;
     case 'checked names': {
       let line = answer.line;
-      const respelled: Answer['respelled'] = [];
+      const corrected: Answer['corrected'] = [];
       const names = answer.names.map((name) => {
         const to = action.spelling[name]?.trim() || name;
         if (to !== name) {
           line = line.replaceAll(name, to);
-          respelled.push({ from: name, to });
+          corrected.push({ from: name, to });
         }
         return to;
       });
-      return { ...answer, line, names, respelled: [...answer.respelled, ...respelled], namesChecked: true };
+      return { ...answer, line, names, corrected: [...answer.corrected, ...corrected], namesChecked: true };
     }
   }
 }

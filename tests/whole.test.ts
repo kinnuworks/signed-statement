@@ -1,0 +1,16 @@
+import { expect, it } from 'vitest';
+import { wholeSentences } from '@/lib/whole';
+
+const paper = 'WARNING\n\nEmployee: Renee\n\nWhen I called her, Renee ignored me and kept walking. She was gone for twenty minutes.\n\nHe left and he waved his hand at me.';
+const claim = (text: string) => ({ id: text, text, start: paper.indexOf(text), toYou: '' });
+const texts = (...parts: string[]) => wholeSentences(paper, parts.map(claim)).map((one) => one.text);
+
+it('shows the whole sentence when it holds one accusation', () => {
+  expect(texts('Renee ignored me', 'She was gone for twenty minutes.')).toEqual(['When I called her, Renee ignored me and kept walking.', 'She was gone for twenty minutes.']);
+});
+it('leaves two accusations in one sentence apart', () => {
+  expect(texts('He left', 'he waved his hand at me')).toEqual(['He left', 'he waved his hand at me']);
+});
+it('keeps the exact place in the paper', () => {
+  for (const one of wholeSentences(paper, [claim('Renee ignored me')])) expect(paper.slice(one.start, one.start + one.text.length)).toBe(one.text);
+});

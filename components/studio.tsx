@@ -9,7 +9,9 @@ import { CANCELLED, type LiveCall, type Turn } from '@/lib/live-call';
 import { answersTo, change, readyToHand, type Answer, type Statement } from '@/lib/statement';
 import { useCall } from '@/lib/use-call';
 import { readVerdict } from '@/lib/yes-no';
+import { findFacts } from '@/lib/facts';
 import { AnswerCard, Marked } from './answer-card';
+import { Facts } from './facts';
 import { HandOver } from './hand-over';
 import { Names } from './names';
 import { Paper } from './paper';
@@ -51,6 +53,8 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
   const source = useRef<HTMLVideoElement>(null);
   const turn = useRef<Turn | null>(null);
   const clips = useRef(new Map<string, Blob>());
+  /** The second model's words for each answer, so a correction need not read the video again. */
+  const seconds = useRef(new Map<string, Promise<string>>());
   /** In the example only: the English each clip was made from, so a visitor who does not sign can check the reading. */
   const [scripts, setScripts] = useState<Record<string, string>>({});
   const [videos, setVideos] = useState<Record<string, string>>({});
@@ -147,7 +151,7 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
     setVideos((all) => ({ ...all, [id]: URL.createObjectURL(reading.clip) }));
     if (again) dispatch({ type: 'signed again', id, line });
     else dispatch({ type: 'answered', answer: { id, claimId: claim.id, question, line } });
-    void noteLook(id, line, readAgain(reading.clip, line));
+    void noteLook(id, line, readAgain(line, { clip: reading.clip }));
     await signBack(call, fresh, id, line);
   }
 
@@ -163,6 +167,9 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
   }
 
   async function noteLook(id: string, line: string, look: Promise<Look>) {
+    const words = look.then((found) => found.second);
+    words.catch(() => undefined);
+    seconds.current.set(id, words);
     try {
       const { second, ...found } = await look;
       dispatch({ type: 'second reading', id, of: line, line: second, differ: found.differ, firstPart: found.firstPart, secondPart: found.secondPart, names: found.names });
@@ -170,6 +177,16 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
       dispatch({ type: 'second reading failed', id, of: line });
     }
   }
+
+  /** The worker fixed one part. The corrected line is signed back like any other, and compared again. */
+  const correct = (answer: Answer, line: string, from: string, to: string) =>
+    go(async (call, fresh) => {
+      call.hush();
+      dispatch({ type: 'corrected', id: answer.id, line, from, to });
+      const second = seconds.current.get(answer.id);
+      if (second) void noteLook(answer.id, line, second.then((words) => readAgain(line, { second: words })));
+      await signBack(call, fresh, answer.id, line);
+    });
 
   async function signBack(call: LiveCall, fresh: () => boolean, id: string, line: string) {
     setMoment({ at: 'signing back', answer: id });
@@ -199,7 +216,8 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
   };
   const sayYes = (id: string) => {
     stop();
-    dispatch({ type: 'said yes', id });
+    const line = answerNow.current.answers.find((one) => one.id === id)?.line ?? '';
+    dispatch({ type: 'said yes', id, seen: findFacts(line).map((fact) => fact.text) });
   };
   const answerNow = useRef(statement);
   answerNow.current = statement;
@@ -330,6 +348,20 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
             <>
               <h2>Is this what you said?</h2>
               <p className="words">{inHand.line}</p>
+              <Facts
+                key={inHand.line}
+                line={inHand.line}
+                claim={claimOf(inHand.claimId).text}
+                onOpen={() => {
+                  // Stop signing and listening while they fix it; nothing they do now is a yes or a no.
+                  run.current += 1;
+                  turn.current?.cancel();
+                  turn.current = null;
+                  live.call.current?.hush();
+                  setMoment({ at: 'deciding', answer: inHand.id, hands: 'off', unclear: false });
+                }}
+                onFix={(line, from, to) => correct(inHand, line, from, to)}
+              />
               {scripts[inHand.id] && (
                 <p className="script">
                   If you do not sign: the avatar was given this to sign as {statement.worker.split(' ')[0]}: “{scripts[inHand.id]}” Press No if the reading above got it wrong.
@@ -380,10 +412,11 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
 type Look = Comparison & { first: string; second: string };
 
 /** Have the recording read once more. It is made in the browser, so a slow line does not blur it. */
-async function readAgain(clip: Blob, live: string): Promise<Look> {
+async function readAgain(line: string, from: { clip: Blob } | { second: string }): Promise<Look> {
   const form = new FormData();
-  form.set('first', live);
-  form.set('clip', clip, 'answer');
+  form.set('first', line);
+  if ('clip' in from) form.set('clip', from.clip, 'answer');
+  else form.set('second', from.second);
   const response = await fetch('/api/second-look', { method: 'POST', body: form });
   const found = await response.json();
   if (!response.ok) throw new Error(found.error);
@@ -391,6 +424,7 @@ async function readAgain(clip: Blob, live: string): Promise<Look> {
 }
 
 function statusOf(answer: Answer): string {
+  if (answer.step === 'yes' && answer.corrected.length) return 'You corrected this, saw it signed back and said yes.';
   if (answer.step === 'waiting') return 'Not on the page until you say yes.';
   if (answer.step === 'doubt') return 'Taken off the page until you choose.';
   if (answer.second === 'reading') return 'You saw this signed back and said yes. Reading your video a second time…';

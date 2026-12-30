@@ -8,10 +8,16 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-# For example:
-# npm run typecheck
-# npm test
-# npx playwright test e2e/demo-path.spec.ts   (with video: 'on')
+# These cost nothing and run together.
+npm run --silent typecheck & types=$!
+npm test --silent & tests=$!
+wait $types
+wait $tests
+./heavy.sh npm run --silent build
+
+# The live path (paper, signed answer, name fixed, handed over, signed reply, deleted) uses about
+# 6 paid credits a run, so it runs when asked: LIVE=1 ./check.sh, or BASE_URL=<site> LIVE=1 ./check.sh
+if [ "${LIVE:-}" = 1 ]; then npm run --silent e2e; else echo "check.sh: live path not run (LIVE=1 runs it)"; fi
 
 # Evidence labels: once evidence/EVAL_PLAN.md exists, the public text (README, submission text,
 # video script) must label every evidence claim for its kind.
@@ -19,4 +25,4 @@ if [ -f evidence/EVAL_PLAN.md ] && [ -f evidence_lint.py ]; then
   python3 -I evidence_lint.py
 fi
 
-echo "check.sh: no checks yet"
+echo "check.sh: passed"

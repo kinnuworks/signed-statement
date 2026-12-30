@@ -40,5 +40,25 @@ describe('a second reading that tells other facts', () => {
 it('keeps both spellings of a name the worker corrected', () => {
   const answer = run(answered, agrees, { type: 'checked names', id: 'a', spelling: { Mary: 'Maria' } }).answers[0];
   expect(answer.line).toBe('I was gone for five minutes. Maria saw me.');
-  expect(answer.respelled).toEqual([{ from: 'Mary', to: 'Maria' }]);
+  expect(answer.corrected).toEqual([{ from: 'Mary', to: 'Maria' }]);
+});
+
+describe('a part corrected by hand', () => {
+  const five: Change = { type: 'corrected', id: 'a', line: 'I was gone for six minutes. Mary saw me.', from: 'five', to: 'six' };
+  it('needs a new yes and keeps what was read', () => {
+    const answer = run(answered, agrees, { type: 'said yes', id: 'a' }, five).answers[0];
+    expect([answer.step, answer.second, answer.corrected]).toEqual(['waiting', 'reading', [{ from: 'five', to: 'six' }]]);
+  });
+  it('remembers the first reading when corrected twice', () => {
+    const again: Change = { type: 'corrected', id: 'a', line: 'I was gone for seven minutes. Mary saw me.', from: 'six', to: 'seven' };
+    expect(run(answered, five, again).answers[0].corrected).toEqual([{ from: 'five', to: 'seven' }]);
+  });
+  it('is not overruled by a second reading', () => {
+    const late: Change = { ...differs, of: 'I was gone for six minutes. Mary saw me.' };
+    expect(run(answered, five, { type: 'said yes', id: 'a' }, late).answers[0]).toMatchObject({ step: 'yes', second: 'differs' });
+  });
+});
+
+it('does not ask again about a name that was shown large when they said yes', () => {
+  expect(readyToHand(run(answered, { type: 'said yes', id: 'a', seen: ['five', 'Mary'] }, agrees)).ready).toBe(true);
 });

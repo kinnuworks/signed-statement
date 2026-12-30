@@ -2,19 +2,31 @@
 // It answers one line, not three, because every minute of a live call costs credits.
 import { expect, test } from '@playwright/test';
 
-test('a worker answers a line in ASL, hands it over, and the reply is signed back', async ({ page, browser }) => {
+test('a worker answers a line in ASL, fixes a name, hands it over, and the reply is signed back', async ({ page, browser }) => {
   await page.goto('/answer');
   await page.getByRole('button', { name: 'Open the example' }).click();
   await expect(page.getByText('No statement taken.')).toHaveCount(3, { timeout: 30_000 });
 
   await page.getByRole('button', { name: 'Start the example' }).click();
   await page.getByRole('button', { name: 'Skip' }).click({ timeout: 40_000 });
-  await page.getByRole('button', { name: 'Answer this' }).first().click();
+  await page.getByRole('button', { name: 'Answer this' }).nth(2).click();
   await expect(page.getByText('Is this what you said?')).toBeVisible({ timeout: 75_000 });
   await expect(page.locator('.said')).toHaveCount(0); // nothing is on the page before a yes
 
+  // The sample names Maria, which a signed reading often spells another way. Fix that one word.
+  const name = page.locator('.fact.name').first();
+  await expect(name).toBeVisible();
+  const read = (await name.innerText()).trim();
+  if (read !== 'Maria') {
+    await name.click();
+    await page.getByLabel('The right word').fill('Maria');
+    await page.getByRole('button', { name: 'Change it' }).click();
+  }
+  await expect(page.locator('.now .words')).toContainText('Maria');
+
   await page.getByRole('button', { name: 'Yes, put it on the page' }).click();
   await expect(page.locator('.said, .doubt')).toHaveCount(1);
+  if (read !== 'Maria') await expect(page.getByText(`Read as “${read}”. The signer corrected it to “Maria”.`)).toBeVisible();
   await expect(page.getByText('No statement taken.')).toHaveCount(2);
   await expect(page.getByText('second time…')).toHaveCount(0, { timeout: 45_000 });
 
@@ -47,7 +59,7 @@ test('a worker answers a line in ASL, hands it over, and the reply is signed bac
 
   // Taking it back closes the link for everyone.
   await page.getByRole('button', { name: 'Take it back and delete it' }).click();
-  await expect(page.getByText('Deleted. The link no longer opens.')).toBeVisible();
+  await expect(page.getByText('Deleted. The link no longer opens.')).toBeVisible({ timeout: 15_000 });
   await employer.reload();
   await expect(employer.getByRole('alert').filter({ hasText: 'Nothing opens here' })).toBeVisible({ timeout: 15_000 });
 });

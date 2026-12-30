@@ -80,7 +80,7 @@ export function Reader({ id }: { id: string }) {
               <AnswerCard
                 answer={answer}
                 video={videos[answer.id]}
-                status={answer.second === 'agrees' ? 'Read by two models that agree. Confirmed by the signer.' : answer.second === 'differs' ? 'Two models read this differently. The signer chose this line.' : 'Read by one model. Confirmed by the signer.'}
+                status={answer.corrected.length ? 'Corrected and confirmed by the signer.' : answer.second === 'agrees' ? 'Read by two models that agree. Confirmed by the signer.' : answer.second === 'differs' ? 'Two models read this differently. The signer chose this line.' : 'Read by one model. Confirmed by the signer.'}
               >
                 {codes[answer.id] && <img className="code" src={codes[answer.id]} alt="Scan to watch this answer signed" />}
               </AnswerCard>

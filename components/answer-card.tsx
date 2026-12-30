@@ -22,9 +22,9 @@ export function AnswerCard({ answer, video, status, children }: Props) {
       <div>
         {answer.step === 'yes' ? <p className="said">{answer.line}</p> : null}
         <p className="status">{status}</p>
-        {answer.respelled.map((one) => (
+        {answer.corrected.map((one) => (
           <p key={one.from} className="status">
-            Read as “{one.from}”. Spelling corrected to “{one.to}” by the signer.
+            Read as “{one.from}”. The signer corrected it to “{one.to}”.
           </p>
         ))}
         {children}
