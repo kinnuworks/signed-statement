@@ -1,5 +1,6 @@
 // One live call to Sign-Speak: the worker's camera goes out, IRIS 5's reading comes back as text,
 // and the avatar that signs to the worker comes back as video. Browser only.
+import { withoutCredits } from './credits.ts';
 import { findFace } from './find-face.ts';
 import { frameFor, middle, type Box } from './framing.ts';
 import { InOrder } from './in-order.ts';
@@ -267,8 +268,10 @@ export class LiveCall {
    * The worker's turn. Recording runs from the start. Reading starts when their hands start and ends
    * when they have been still for a moment, so nobody has to reach for a button between signs.
    * The buttons call begin() and done() and always win.
+   * onWords gets the text so far while the hands still move. It is a faster model's first guess (IRIS 5
+   * Glimpse), for showing only: the answer is the reading, never this.
    */
-  turn(onState: (state: 'watching' | 'signing' | 'reading') => void, handsFree = true, restMs = AT_REST_MS): Turn {
+  turn(onState: (state: 'watching' | 'signing' | 'reading') => void, handsFree = true, restMs = AT_REST_MS, onWords?: (soFar: string) => void): Turn {
     const type = ['video/mp4;codecs=avc3.42E01F', 'video/mp4;codecs=avc1.42E01F', 'video/webm;codecs=vp9', 'video/webm'].find((one) => MediaRecorder.isTypeSupported(one));
     const recorder = new MediaRecorder(this.stream, { mimeType: type, videoBitsPerSecond: 1_200_000 });
     const parts: Blob[] = [];
@@ -297,12 +300,14 @@ export class LiveCall {
       window.clearInterval(look);
       window.clearTimeout(still);
       this.listeners.delete(watch);
+      this.listeners.delete(hear);
       if (recorder.state !== 'inactive') recorder.stop();
     };
     const begin = () => {
       if (phase !== 'watching') return;
       phase = 'signing';
       onState('signing');
+      mine = this.order.since();
       this.send({ type: 'slr.start', preroll_frames: PREROLL_FRAMES });
     };
     const done = async (tail = TAIL_MS) => {
@@ -319,7 +324,7 @@ export class LiveCall {
         const [event] = await Promise.all([finished, recorded]);
         end();
         settle.resolve({
-          text: event.text?.trim() ?? '',
+          text: withoutCredits(event.text ?? ''),
           confidence: event.confidence ?? 0,
           noticed,
           clip: new Blob(parts, { type: recorder.mimeType.split(';')[0] }),
@@ -340,6 +345,13 @@ export class LiveCall {
       }
       else if (phase === 'signing') still = window.setTimeout(() => void done(0), STILL_MS);
     };
+    let mine = () => false;
+    const hear = (event: ServerEvent) => {
+      if (event.type !== 'slr.transcript.delta' || !mine()) return;
+      const words = withoutCredits(event.text ?? '');
+      if (words) onWords?.(words);
+    };
+    this.listeners.add(hear);
     if (handsFree) this.listeners.add(watch);
     onState('watching');
     const cancel = () => {

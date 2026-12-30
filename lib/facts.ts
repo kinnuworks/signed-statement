@@ -15,7 +15,8 @@ const RULES: [Fact['kind'], RegExp][] = [
   ['time', new RegExp(`\\b(?:\\d{1,2}:\\d{2}(?: ?[ap]\\.?m\\.?)?|\\d{1,2} ?[ap]\\.?m\\b\\.?|(?:\\d{1,2}|${WORD}) o'clock)`, 'gi')],
   ['day', new RegExp(`\\b(?:${DAYS.join('|')})\\b`, 'g')],
   // "One" is only a number when it counts something: "one hour", but not "no one was there".
-  ['number', new RegExp(`\\b(?:\\d+|(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)-(?:${WORD})|one(?= (?:${UNIT})\\b)|(?!one\\b)(?:${WORD}))\\b`, 'gi')],
+  // "1,000" and "2.5" are one number each.
+  ['number', new RegExp(`\\b(?:\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?|(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)-(?:${WORD})|one(?= (?:${UNIT})\\b)|(?!one\\b)(?:${WORD}))\\b`, 'gi')],
 ];
 /** A capital inside a sentence, or a first word that signed, saw or did something, is taken for a name. */
 const NAME = /(?<=[a-z,;] )\p{Lu}[\p{L}'’-]+|(?<=^|[.!?] )\p{Lu}\p{Ll}+(?= (?:saw|told|said|gave|took|knows|knew|was|is|signed|asked|helped|changed|works)\b)/gu;
@@ -37,7 +38,7 @@ export function findFacts(line: string): Fact[] {
 export const fix = (line: string, fact: Fact, to: string) => line.slice(0, fact.at) + to + line.slice(fact.at + fact.text.length);
 
 export const valueOf = (text: string) => {
-  const [tens, ones] = text.toLowerCase().split('-').map((word) => (/^\d+$/.test(word) ? Number(word) : wordValue(word)));
+  const [tens, ones] = text.toLowerCase().split('-').map((word) => (/^\d/.test(word) ? Number(word.replaceAll(',', '')) : wordValue(word)));
   return tens + (ones ?? 0);
 };
 const wordValue = (word: string) => {
@@ -46,8 +47,9 @@ const wordValue = (word: string) => {
 };
 /** One more or one less, written the way the line writes it. */
 export function step(text: string, by: 1 | -1): string {
-  const value = Math.max(0, valueOf(text) + by);
-  return /^\d/.test(text) || value > 20 ? String(value) : WORDS[value];
+  const value = Math.max(0, Number((valueOf(text) + by).toFixed(3)));
+  if (/^\d/.test(text) || value > 20) return text.includes(',') ? value.toLocaleString('en-US') : String(value);
+  return WORDS[value];
 }
 
 /** What the paper says in the same place, when it is not the same. Either may be right; the worker decides. */

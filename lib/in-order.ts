@@ -9,4 +9,9 @@ export class InOrder {
 
   stopped = () => ++this.stops;
   arrived = () => ++this.transcripts;
+  /** Called when a turn starts. Tells whether words arriving now can be its own: earlier turns must have had theirs. */
+  since = () => {
+    const earlier = this.stops;
+    return () => this.transcripts === earlier;
+  };
 }

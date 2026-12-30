@@ -72,3 +72,5 @@ describe('the signed wording says what the paper says', () => {
     expect(sayToWorker({ id: 'c1', text: 'She was gone.', start: 0, toYou: '' })).toBe('The paper says: She was gone.');
   });
 });
+
+it.each(['no, yes', 'yes, no', "No, that's right."])('%s is neither a yes nor a no', (said) => expect(readVerdict(said)).toBe('unclear'));

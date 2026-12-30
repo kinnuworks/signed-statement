@@ -95,7 +95,7 @@ You need Node 26 and keys for Sign-Speak, Groq or Nebius, and a Vercel Blob stor
 ```sh
 npm install
 npm run dev        # http://localhost:4400
-npm test           # 84 tests of the rules that protect the worker
+npm test           # 90 tests of the rules that protect the worker
 npm run typecheck
 npm run e2e        # walks the whole path in Chrome against the real API; uses credits
 ```

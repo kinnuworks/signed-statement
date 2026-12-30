@@ -11,6 +11,7 @@ const POSITIVE = /^(yes|yeah|yep|right|correct|exactly)\b|\bthat('s| is) (right|
 export function readVerdict(signed: string, sure = true): Verdict {
   const said = signed.replace(/[‘’]/g, "'").trim();
   if (said.split(/\s+/).length > 8) return 'unclear';
+  if (NEGATIVE.test(said) && (/\b(yes|yeah|yep)\b/i.test(said) || WHOLE.test(said))) return 'unclear';
   if (NEGATIVE.test(said)) return /^no\b|\b(wrong|incorrect|not (right|correct|what i said)|isn't right)\b/i.test(said) ? 'no' : 'unclear';
   if (!sure && !WHOLE.test(said)) return 'unclear';
   return POSITIVE.test(said) ? 'yes' : 'unclear';

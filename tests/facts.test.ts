@@ -35,3 +35,11 @@ describe('against the paper', () => {
     expect(says('On Monday I left for 20 minutes with three boxes.')).toEqual([undefined, undefined, undefined]);
   });
 });
+
+it('a number with a comma or a point is one number', () => {
+  expect(findFacts('I packed 1,250 boxes in 2.5 hours for $1,000.').map((fact) => fact.text)).toEqual(['1,250', '2.5', '1,000']);
+  expect(step('1,000', -1)).toBe('999');
+  expect(step('1,250', 1)).toBe('1,251');
+  expect(step('2.3', -1)).toBe('1.3');
+  expect(paperSays(findFacts('I packed 1250 boxes.')[0], 'She packed 1,250 boxes.')).toBeUndefined();
+});
