@@ -1,0 +1,115 @@
+{
+  "id": "A45",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656191,
+    "created_at": 1798656185,
+    "error": null,
+    "id": "slggen_2255457779014d99a4f5db6faebc4aa0",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.425,
+      "expires_at": 1798659791,
+      "file_id": "file_d241a582e8e54e85bc462204ca7bf07c",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.425,
+        "id": "seg_4fb3f4fffd7a402e9d5d69f7aa24b1af",
+        "start": 0,
+        "text": "Last night, I locked the gym at eight. The coach opened it again."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656185,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.425
+    }
+  },
+  "view": {
+    "text": "Last night, I locked the gym at eight o'clock. The boss opened it again.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656232,
+      "confidence": 0.9693048017265972,
+      "created_at": 1798656198,
+      "error": null,
+      "id": "slrtx_0c66f897ce3049eaa4febc979894cd1a",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.933,
+          "id": "seg_36fc7363267442ea9b226349c7d8ff43",
+          "start": 0.3,
+          "text": "Last night, I locked the gym at eight o'clock."
+        },
+        {
+          "end": 4.267,
+          "id": "seg_dca533e67ca5498ebc91cb0bb9143f66",
+          "start": 3.1,
+          "text": "The boss opened it again."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656215,
+      "status": "completed",
+      "text": "Last night, I locked the gym at eight o'clock. The boss opened it again.",
+      "usage": {
+        "input_seconds": 4.433
+      }
+    }
+  },
+  "gaze": {
+    "text": "Last night, I locked up the gym at 8 o'clock. The boss opened it again.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656231,
+      "confidence": 0.9671379886237254,
+      "created_at": 1798656198,
+      "error": null,
+      "id": "slrtx_b120f9ebede946958916f35ca1b4ac91",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.933,
+          "id": "seg_d53e216a9a364e8fb09d25b543d2752d",
+          "start": 0.3,
+          "text": "Last night, I locked up the gym at 8 o'clock."
+        },
+        {
+          "end": 4.267,
+          "id": "seg_81f6d4709fd24926a6b7b6bfb36dce8a",
+          "start": 3.1,
+          "text": "The boss opened it again."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656215,
+      "status": "completed",
+      "text": "Last night, I locked up the gym at 8 o'clock. The boss opened it again.",
+      "usage": {
+        "input_seconds": 4.433
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

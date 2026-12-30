@@ -1,0 +1,103 @@
+{
+  "id": "A16",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655905,
+    "created_at": 1798655891,
+    "error": null,
+    "id": "slggen_588c20af8f1a44099e2b74ce0f91cc7e",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 3.7,
+      "expires_at": 1798659507,
+      "file_id": "file_83e25836a681402a8a824617ac4e3476",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 3.7,
+        "id": "seg_1f43a079b75644dd9c8b500a30c036fc",
+        "start": 0,
+        "text": "Yesterday, I left my cart by the elevator for three minutes."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655899,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 3.7
+    }
+  },
+  "view": {
+    "text": "Yesterday, I left my cart by the elevator for two minutes.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655936,
+      "confidence": 0.998439053188654,
+      "created_at": 1798655911,
+      "error": null,
+      "id": "slrtx_cbef396357ff49d1a180cf07f09f4cfc",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.6,
+          "id": "seg_f2861a579c0e49c19e3dae0bf81bcdbe",
+          "start": 0.3,
+          "text": "Yesterday, I left my cart by the elevator for two minutes."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655921,
+      "status": "completed",
+      "text": "Yesterday, I left my cart by the elevator for two minutes.",
+      "usage": {
+        "input_seconds": 3.7
+      }
+    }
+  },
+  "gaze": {
+    "text": "Yesterday, I left my cart by the elevator for two minutes.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655947,
+      "confidence": 0.998439053188654,
+      "created_at": 1798655911,
+      "error": null,
+      "id": "slrtx_a25aad3ccb214927b9749bca0752f732",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.6,
+          "id": "seg_ff489a5202a0466789dee2d8962e3881",
+          "start": 0.3,
+          "text": "Yesterday, I left my cart by the elevator for two minutes."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655932,
+      "status": "completed",
+      "text": "Yesterday, I left my cart by the elevator for two minutes.",
+      "usage": {
+        "input_seconds": 3.7
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

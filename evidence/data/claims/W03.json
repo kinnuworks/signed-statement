@@ -1,0 +1,17 @@
+{
+  "id": "W03",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "You missed the client report deadline on 8 May,",
+      "start": 159,
+      "toYou": "you missed the client report deadline on 8 May"
+    },
+    {
+      "id": "c2",
+      "text": "you did not tell anyone that the report would be late.",
+      "start": 211,
+      "toYou": "you did not tell anyone that the report would be late"
+    }
+  ]
+}

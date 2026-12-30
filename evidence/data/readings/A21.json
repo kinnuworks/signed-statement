@@ -1,0 +1,105 @@
+{
+  "id": "A21",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655958,
+    "created_at": 1798655939,
+    "error": null,
+    "id": "slggen_676b2b949419413d98debec9f0fe8a3b",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.675,
+      "expires_at": 1798659559,
+      "file_id": "file_2ac512183d1145558d0fa80d5e475298",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.675,
+        "id": "seg_51db0cdc83a64b0788c5061cf744f4a8",
+        "start": 0,
+        "text": "On Wednesday, the doctor asked me to clean her office. The door was open."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655946,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.675
+    }
+  },
+  "view": {
+    "text": "On Wednesday, the doctor asked me to clean his office door.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656010,
+      "confidence": 0.997196093114502,
+      "created_at": 1798655985,
+      "error": null,
+      "id": "slrtx_be27d0cbdc934e2b84e6fb08d6829ac8",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.4,
+          "id": "seg_a4396e0dea784c209fcd63bdbbd35bee",
+          "start": 0.3,
+          "text": "On Wednesday, the doctor asked me to clean his office door."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655992,
+      "status": "completed",
+      "text": "On Wednesday, the doctor asked me to clean his office door.",
+      "usage": {
+        "input_seconds": 4.667
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Wednesday, the doctor asked me to clean his office and open the door.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656015,
+      "confidence": 0.9939223077192204,
+      "created_at": 1798655985,
+      "error": null,
+      "id": "slrtx_f85cb9a1792642d7812fbf6429243ce2",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.533,
+          "id": "seg_9a26610944424da9add14d3480107e4d",
+          "start": 0.3,
+          "text": "On Wednesday, the doctor asked me to clean his office and open the door."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655993,
+      "status": "completed",
+      "text": "On Wednesday, the doctor asked me to clean his office and open the door.",
+      "usage": {
+        "input_seconds": 4.667
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "",
+    "secondPart": "and open the door",
+    "names": [
+      "doctor"
+    ]
+  }
+}

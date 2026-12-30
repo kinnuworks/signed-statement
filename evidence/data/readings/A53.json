@@ -1,0 +1,105 @@
+{
+  "id": "A53",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656286,
+    "created_at": 1798656264,
+    "error": null,
+    "id": "slggen_079fa6afe743426b99e027d56892d8e0",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 3.75,
+      "expires_at": 1798659887,
+      "file_id": "file_955cfe57552141e88c7964ec53f885c9",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 3.75,
+        "id": "seg_b6ac03139b4241a6a90e773e2b3b017b",
+        "start": 0,
+        "text": "I was helping a different guest. Amy helped him after one minute."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656281,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 3.75
+    }
+  },
+  "view": {
+    "text": "I helped a different guest, Sami, and then helped him after a minute.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656308,
+      "confidence": 0.9975305609145462,
+      "created_at": 1798656291,
+      "error": null,
+      "id": "slrtx_cb8cdac97c4f4f74903476f99f4e7673",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.6,
+          "id": "seg_8064bc5b09074e3c9dddcacde2c98c88",
+          "start": 0.3,
+          "text": "I helped a different guest, Sami, and then helped him after a minute."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656293,
+      "status": "completed",
+      "text": "I helped a different guest, Sami, and then helped him after a minute.",
+      "usage": {
+        "input_seconds": 3.767
+      }
+    }
+  },
+  "gaze": {
+    "text": "I helped a different guest, and then Sami helped him after a while.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656308,
+      "confidence": 0.9948331047886602,
+      "created_at": 1798656291,
+      "error": null,
+      "id": "slrtx_8ec6f975539e436791e449ccba90701c",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.6,
+          "id": "seg_0cdde6df4aee4b7fb32e7500c5e9e513",
+          "start": 0.3,
+          "text": "I helped a different guest, and then Sami helped him after a while."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656293,
+      "status": "completed",
+      "text": "I helped a different guest, and then Sami helped him after a while.",
+      "usage": {
+        "input_seconds": 3.767
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "Sami, and then helped him after a minute",
+    "secondPart": "and then Sami helped him after a while",
+    "names": [
+      "Sami"
+    ]
+  }
+}

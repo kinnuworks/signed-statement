@@ -1,0 +1,103 @@
+{
+  "id": "A46",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656203,
+    "created_at": 1798656186,
+    "error": null,
+    "id": "slggen_5d4e66b2bb15435da973da06aa0c562d",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.3,
+      "expires_at": 1798659804,
+      "file_id": "file_8d987b4547d64fa5bc33097949683bd6",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.3,
+        "id": "seg_2b3affeec7ad41279f1971d8b17d959a",
+        "start": 0,
+        "text": "Yesterday, I put sixty chairs in the library. The parents went to the gym."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656198,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.3
+    }
+  },
+  "view": {
+    "text": "Yesterday, I put 60 chairs in the library.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656247,
+      "confidence": 0.993808043525486,
+      "created_at": 1798656210,
+      "error": null,
+      "id": "slrtx_b455f9f2ec6041079015fe84771c1558",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.8,
+          "id": "seg_0e4ea8317124497f8514408d7ef725ca",
+          "start": 0.3,
+          "text": "Yesterday, I put 60 chairs in the library."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656231,
+      "status": "completed",
+      "text": "Yesterday, I put 60 chairs in the library.",
+      "usage": {
+        "input_seconds": 4.3
+      }
+    }
+  },
+  "gaze": {
+    "text": "Yesterday I put 60 chairs in the library.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656254,
+      "confidence": 0.9964715764682596,
+      "created_at": 1798656210,
+      "error": null,
+      "id": "slrtx_04b20db00f5843b7813813bca68f3002",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.8,
+          "id": "seg_81d4f8c6cceb4601a4f148fa58aee1b5",
+          "start": 0.3,
+          "text": "Yesterday I put 60 chairs in the library."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656237,
+      "status": "completed",
+      "text": "Yesterday I put 60 chairs in the library.",
+      "usage": {
+        "input_seconds": 4.3
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

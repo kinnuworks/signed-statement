@@ -1,0 +1,109 @@
+{
+  "id": "A55",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656293,
+    "created_at": 1798656282,
+    "error": null,
+    "id": "slggen_7e6032b8f25d4820bd1b2b9084cf3c4d",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 3.575,
+      "expires_at": 1798659893,
+      "file_id": "file_734d2e8a851c48daa427b4b7e154fef4",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 3.575,
+        "id": "seg_50b481020a75407b8915838773f252fd",
+        "start": 0,
+        "text": "At noon, the lids changed. Nobody told me about the change."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656288,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 3.575
+    }
+  },
+  "gaze": {
+    "text": "In the trees, the leaves change, and no one tells me about the change.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656324,
+      "confidence": 0.9854030112818696,
+      "created_at": 1798656301,
+      "error": null,
+      "id": "slrtx_a5d8d9b149ab441c83807a8a1acf60b8",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.467,
+          "id": "seg_5d758010678f4c038d28f7cc9f9ec07b",
+          "start": 0.3,
+          "text": "In the trees, the leaves change, and no one tells me about the change."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656310,
+      "status": "completed",
+      "text": "In the trees, the leaves change, and no one tells me about the change.",
+      "usage": {
+        "input_seconds": 3.567
+      }
+    }
+  },
+  "view": {
+    "text": "In the trees, the leaves changed. No one told me about the change.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656333,
+      "confidence": 0.9562176873436232,
+      "created_at": 1798656301,
+      "error": null,
+      "id": "slrtx_d9d919d6c3664839aa810869562a699d",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.133,
+          "id": "seg_72442d501dd74b41ba4838f3473e8969",
+          "start": 0.3,
+          "text": "In the trees, the leaves changed."
+        },
+        {
+          "end": 3.467,
+          "id": "seg_4e64036ce72846f5a303ff4804d65782",
+          "start": 2.3,
+          "text": "No one told me about the change."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656320,
+      "status": "completed",
+      "text": "In the trees, the leaves changed. No one told me about the change.",
+      "usage": {
+        "input_seconds": 3.567
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

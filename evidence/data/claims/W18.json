@@ -1,0 +1,17 @@
+{
+  "id": "W18",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "10 August | You talked with a coworker for twenty minutes instead of folding",
+      "start": 166,
+      "toYou": "you talked with a coworker for twenty minutes instead of folding on 10 August"
+    },
+    {
+      "id": "c2",
+      "text": "11 August | You sent out an order with twelve towels missing",
+      "start": 243,
+      "toYou": "you sent out an order with twelve towels missing on 11 August"
+    }
+  ]
+}

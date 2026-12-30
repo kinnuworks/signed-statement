@@ -1,0 +1,109 @@
+{
+  "id": "A24",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655984,
+    "created_at": 1798655974,
+    "error": null,
+    "id": "slggen_05d14dee419143c9a5c0a63ed275b2fc",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.575,
+      "expires_at": 1798659586,
+      "file_id": "file_1bc941f0d12d45909d5371f22d41a415",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.575,
+        "id": "seg_851f690233e44f1eb8f9ee566cc1eaa4",
+        "start": 0,
+        "text": "On Sunday, I closed the shop at six. The sign on the door says six."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655979,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.575
+    }
+  },
+  "view": {
+    "text": "On Sunday, I closed the store at 6:00 p.m. The sign on the door said 6:00.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656030,
+      "confidence": 0.991681850011664,
+      "created_at": 1798655988,
+      "error": null,
+      "id": "slrtx_6510eacd49de44eb87179d5ece246643",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.567,
+          "id": "seg_cb3853250bbb4346aeaa44835b3adab6",
+          "start": 0,
+          "text": "On Sunday, I closed the store at 6:00 p.m. The sign on the door said 6:00."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656011,
+      "status": "completed",
+      "text": "On Sunday, I closed the store at 6:00 p.m. The sign on the door said 6:00.",
+      "usage": {
+        "input_seconds": 4.567
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Sunday, I closed the store at 6:00. The sign on the door said 6:00.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656033,
+      "confidence": 0.9810663594023212,
+      "created_at": 1798655988,
+      "error": null,
+      "id": "slrtx_fa76ca614ffe432398b18ab6ea4bc427",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.933,
+          "id": "seg_3983fa351e5c41a7b02c7923073bb8fe",
+          "start": 0.3,
+          "text": "On Sunday, I closed the store at 6:00."
+        },
+        {
+          "end": 4.4,
+          "id": "seg_3d6f730049e9423098b378ff0fab28db",
+          "start": 3.1,
+          "text": "The sign on the door said 6:00."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656015,
+      "status": "completed",
+      "text": "On Sunday, I closed the store at 6:00. The sign on the door said 6:00.",
+      "usage": {
+        "input_seconds": 4.567
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

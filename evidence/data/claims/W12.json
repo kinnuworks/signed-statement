@@ -1,0 +1,17 @@
+{
+  "id": "W12",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "You didn't show up for your shift on Sunday.",
+      "start": 59,
+      "toYou": "you didn't show up for your shift on Sunday."
+    },
+    {
+      "id": "c2",
+      "text": "You also switched shifts with Leo twice this month without telling me.",
+      "start": 104,
+      "toYou": "you switched shifts with Leo twice this month without telling your boss."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "A42",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656166,
+    "created_at": 1798656146,
+    "error": null,
+    "id": "slggen_22f422dd68f04ae09ef7bb8b44146258",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.125,
+      "expires_at": 1798659767,
+      "file_id": "file_ebf85949430a4bf9adaa02b765ca0537",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.125,
+        "id": "seg_8959f408bf004fad8351b86858c0f821",
+        "start": 0,
+        "text": "On Friday, the woman signed the paper. My boss lost it after that."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656161,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.125
+    }
+  },
+  "view": {
+    "text": "On Friday, a woman at school pressed my boss, and after that she lost her.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656198,
+      "confidence": 0.9692974034825728,
+      "created_at": 1798656170,
+      "error": null,
+      "id": "slrtx_730bb5185082461199d19b4e15112d03",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4,
+          "id": "seg_989140e7ef534580875268357d325f97",
+          "start": 0.3,
+          "text": "On Friday, a woman at school pressed my boss, and after that she lost her."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656182,
+      "status": "completed",
+      "text": "On Friday, a woman at school pressed my boss, and after that she lost her.",
+      "usage": {
+        "input_seconds": 4.133
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Friday, a woman at school, my boss, lost her after that.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656202,
+      "confidence": 0.995810879177729,
+      "created_at": 1798656170,
+      "error": null,
+      "id": "slrtx_7f9ef5774fa6413a8e58ee8197f8c00a",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4,
+          "id": "seg_cc11c945b21d4f14ac60042533f7fff5",
+          "start": 0.3,
+          "text": "On Friday, a woman at school, my boss, lost her after that."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656185,
+      "status": "completed",
+      "text": "On Friday, a woman at school, my boss, lost her after that.",
+      "usage": {
+        "input_seconds": 4.133
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "pressed my boss, and after that she lost her",
+    "secondPart": "my boss, lost her after that",
+    "names": []
+  }
+}

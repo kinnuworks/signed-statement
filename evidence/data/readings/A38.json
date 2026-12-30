@@ -1,0 +1,103 @@
+{
+  "id": "A38",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656124,
+    "created_at": 1798656105,
+    "error": null,
+    "id": "slggen_f0867c7ebab64f53a2d94c0264b79fa5",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.125,
+      "expires_at": 1798659725,
+      "file_id": "file_f524c81f718e4456aca6e6b579a7f0e6",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.125,
+        "id": "seg_819607e32deb4598999ad3768b83d47d",
+        "start": 0,
+        "text": "On Tuesday, I gave the package to an old man at the front door."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656119,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.125
+    }
+  },
+  "view": {
+    "text": "On Tuesday, I gave an old man at the front door.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656161,
+      "confidence": 0.9893275235919404,
+      "created_at": 1798656129,
+      "error": null,
+      "id": "slrtx_339ae249a7a94261ae8c5d98f955d950",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4,
+          "id": "seg_bf144134eba64b689f348455d399b3fa",
+          "start": 0.3,
+          "text": "On Tuesday, I gave an old man at the front door."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656144,
+      "status": "completed",
+      "text": "On Tuesday, I gave an old man at the front door.",
+      "usage": {
+        "input_seconds": 4.133
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Tuesday, I gave an old man a ride to the front door.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656162,
+      "confidence": 0.914837653738482,
+      "created_at": 1798656129,
+      "error": null,
+      "id": "slrtx_b51e2c0dd9fc4113b119570dcb3d7785",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4,
+          "id": "seg_c5711c310f2740038f4d5d57f24c76ea",
+          "start": 0.3,
+          "text": "On Tuesday, I gave an old man a ride to the front door."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656145,
+      "status": "completed",
+      "text": "On Tuesday, I gave an old man a ride to the front door.",
+      "usage": {
+        "input_seconds": 4.133
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "at the front door.",
+    "secondPart": "a ride to the front door.",
+    "names": []
+  }
+}

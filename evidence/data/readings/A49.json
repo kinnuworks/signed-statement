@@ -1,0 +1,115 @@
+{
+  "id": "A49",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656243,
+    "created_at": 1798656219,
+    "error": null,
+    "id": "slggen_f88a8cad61ef44e5abd3f645a06b1f27",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.6,
+      "expires_at": 1798659844,
+      "file_id": "file_428251279467434aabec7047f76c90bf",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.6,
+        "id": "seg_87d1b71f5a294d48a2926523474a3465",
+        "start": 0,
+        "text": "On Sunday, I cleaned fourteen rooms alone. My partner did not come to work."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656237,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.6
+    }
+  },
+  "view": {
+    "text": "On Sunday, I cleaned the outside room by myself. My partner didn't come to work.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656275,
+      "confidence": 0.9540747556783488,
+      "created_at": 1798656249,
+      "error": null,
+      "id": "slrtx_3139207043c646378003d6c6228327dd",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.8,
+          "id": "seg_d1b6d73a4c684430ba4b17b0051116ae",
+          "start": 0.3,
+          "text": "On Sunday, I cleaned the outside room by myself."
+        },
+        {
+          "end": 4.533,
+          "id": "seg_26bbc664292642129c2e56bb0548952c",
+          "start": 2.967,
+          "text": "My partner didn't come to work."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656259,
+      "status": "completed",
+      "text": "On Sunday, I cleaned the outside room by myself. My partner didn't come to work.",
+      "usage": {
+        "input_seconds": 4.6
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Sunday, I cleaned the front room by myself. My partner didn't come to work.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656280,
+      "confidence": 0.9006559966030676,
+      "created_at": 1798656249,
+      "error": null,
+      "id": "slrtx_83d9ea10e1a94c0cb68c1723e0ca1193",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.8,
+          "id": "seg_c114d801dc24493890995b2628dd1d36",
+          "start": 0.3,
+          "text": "On Sunday, I cleaned the front room by myself."
+        },
+        {
+          "end": 4.533,
+          "id": "seg_02ec259beb384589ab00db02b29f82a9",
+          "start": 2.967,
+          "text": "My partner didn't come to work."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656262,
+      "status": "completed",
+      "text": "On Sunday, I cleaned the front room by myself. My partner didn't come to work.",
+      "usage": {
+        "input_seconds": 4.6
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "outside room",
+    "secondPart": "front room",
+    "names": []
+  }
+}

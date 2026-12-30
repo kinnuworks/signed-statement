@@ -1,0 +1,103 @@
+{
+  "id": "A05",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655783,
+    "created_at": 1798655769,
+    "error": null,
+    "id": "slggen_0b1e891b03a242c59dc75471f1360c87",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.2,
+      "expires_at": 1798659383,
+      "file_id": "file_ede55af509364c2db66f0cca91432ae0",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.2,
+        "id": "seg_4a7f5b5163004ae88e3ae6fd14cdcbf3",
+        "start": 0,
+        "text": "On Wednesday, I stayed two extra hours. I did not refuse overtime."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655777,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.2
+    }
+  },
+  "view": {
+    "text": "On Wednesday, I stayed there for two extra hours.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655817,
+      "confidence": 0.9952101422499134,
+      "created_at": 1798655786,
+      "error": null,
+      "id": "slrtx_13e218fdfd314cd28fb1e6172763ff92",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.8,
+          "id": "seg_3a6882db240049819c7d1d60de94e414",
+          "start": 0.3,
+          "text": "On Wednesday, I stayed there for two extra hours."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655800,
+      "status": "completed",
+      "text": "On Wednesday, I stayed there for two extra hours.",
+      "usage": {
+        "input_seconds": 4.2
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Wednesday, I stayed for two extra hours.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655819,
+      "confidence": 0.998052446437495,
+      "created_at": 1798655786,
+      "error": null,
+      "id": "slrtx_4e15d3711c644235afcd5dff82bb301c",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.8,
+          "id": "seg_3699813c61484920a46fbf0a597841e3",
+          "start": 0.3,
+          "text": "On Wednesday, I stayed for two extra hours."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655801,
+      "status": "completed",
+      "text": "On Wednesday, I stayed for two extra hours.",
+      "usage": {
+        "input_seconds": 4.2
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "there",
+    "secondPart": "",
+    "names": []
+  }
+}

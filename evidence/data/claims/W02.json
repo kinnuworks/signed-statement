@@ -1,0 +1,17 @@
+{
+  "id": "W02",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Employee arrived 40 minutes late on 1 March.",
+      "start": 185,
+      "toYou": "you arrived 40 minutes late on 1 March"
+    },
+    {
+      "id": "c2",
+      "text": "Employee did not call or text the kitchen manager.",
+      "start": 230,
+      "toYou": "you did not call or text the kitchen manager"
+    }
+  ]
+}

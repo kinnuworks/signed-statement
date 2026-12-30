@@ -1,0 +1,103 @@
+{
+  "id": "A17",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655914,
+    "created_at": 1798655901,
+    "error": null,
+    "id": "slggen_b61eb15826a54b85a9f4335ddcfb87f1",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.15,
+      "expires_at": 1798659514,
+      "file_id": "file_84a20b5dfc3a4de7bd34ebcaefa7df03",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.15,
+        "id": "seg_08b75678690f418ea638d6e23800b923",
+        "start": 0,
+        "text": "My boss gave me the blue bottle. Nobody showed me a different one."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655909,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.15
+    }
+  },
+  "view": {
+    "text": "My boss gave me a blue bottle to show me something different.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655951,
+      "confidence": 0.9939570842933452,
+      "created_at": 1798655921,
+      "error": null,
+      "id": "slrtx_f37af506071b4d439d4df3deff29b448",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4,
+          "id": "seg_f343a2365a834519994dacbcadfee4c8",
+          "start": 0.3,
+          "text": "My boss gave me a blue bottle to show me something different."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655935,
+      "status": "completed",
+      "text": "My boss gave me a blue bottle to show me something different.",
+      "usage": {
+        "input_seconds": 4.167
+      }
+    }
+  },
+  "gaze": {
+    "text": "My boss gave me a blue bottle to show me the difference.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655953,
+      "confidence": 0.9910203971301388,
+      "created_at": 1798655921,
+      "error": null,
+      "id": "slrtx_2f321bd759be4bf6ba7cb9de47a4a44d",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4,
+          "id": "seg_9e29fc4c52244f508ee82822e4592ede",
+          "start": 0.3,
+          "text": "My boss gave me a blue bottle to show me the difference."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655937,
+      "status": "completed",
+      "text": "My boss gave me a blue bottle to show me the difference.",
+      "usage": {
+        "input_seconds": 4.167
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "something different",
+    "secondPart": "the difference",
+    "names": []
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "A04",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655782,
+    "created_at": 1798655769,
+    "error": null,
+    "id": "slggen_20f5779f20634f10a2090be768d7e7ac",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.95,
+      "expires_at": 1798659383,
+      "file_id": "file_7962f9c0137d424d89f619e6827514d6",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.95,
+        "id": "seg_c3dfb1b76e65466e9e91e54a20f81775",
+        "start": 0,
+        "text": "Last night, I finished forty orders. Six orders were left because we had no labels."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655769,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.95
+    }
+  },
+  "view": {
+    "text": "Last night I finished 40 orders. Six orders were left over because I had no labels.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655835,
+      "confidence": 0.977927963996637,
+      "created_at": 1798655788,
+      "error": null,
+      "id": "slrtx_8cccb2ad7f354e9f873b8f54f6879613",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.267,
+          "id": "seg_597a6a00b8c240808b5bb8fa08935da6",
+          "start": 0.3,
+          "text": "Last night I finished 40 orders."
+        },
+        {
+          "end": 4.8,
+          "id": "seg_cebbfd7b76f941fb903ccb7307875588",
+          "start": 2.433,
+          "text": "Six orders were left over because I had no labels."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655818,
+      "status": "completed",
+      "text": "Last night I finished 40 orders. Six orders were left over because I had no labels.",
+      "usage": {
+        "input_seconds": 4.967
+      }
+    }
+  },
+  "gaze": {
+    "text": "Last night I finished 40 orders, and six are left because I ran out of labels.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655837,
+      "confidence": 0.9861860270987408,
+      "created_at": 1798655788,
+      "error": null,
+      "id": "slrtx_09e7c1bbbf434d8e90d943e6b881bfbf",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.8,
+          "id": "seg_327927d4bb124589aa7c7baa37510396",
+          "start": 0.3,
+          "text": "Last night I finished 40 orders, and six are left because I ran out of labels."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655819,
+      "status": "completed",
+      "text": "Last night I finished 40 orders, and six are left because I ran out of labels.",
+      "usage": {
+        "input_seconds": 4.967
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

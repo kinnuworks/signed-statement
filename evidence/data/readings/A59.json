@@ -1,0 +1,115 @@
+{
+  "id": "A59",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656334,
+    "created_at": 1798656313,
+    "error": null,
+    "id": "slggen_ff9fd98a4809482696573b9c92cc864c",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.25,
+      "expires_at": 1798659935,
+      "file_id": "file_b0395a9ca3fd4e139f4b87da301fcb97",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.25,
+        "id": "seg_cfa976c15d024bb68d20e54ec8786b1b",
+        "start": 0,
+        "text": "Yesterday, I took one break at ten. I did not take a second break."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656327,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.25
+    }
+  },
+  "view": {
+    "text": "Yesterday I took one break at ten. I didn't take a second break.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656361,
+      "confidence": 0.990106641171679,
+      "created_at": 1798656338,
+      "error": null,
+      "id": "slrtx_faa2b4a893e4492aaf2eca0b9d2531e6",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.533,
+          "id": "seg_006c9ed2aafe4482904cf4603e538d1f",
+          "start": 0.3,
+          "text": "Yesterday I took one break at ten."
+        },
+        {
+          "end": 4.133,
+          "id": "seg_1c740c2917114d62a63516b112c88cf1",
+          "start": 2.7,
+          "text": "I didn't take a second break."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656345,
+      "status": "completed",
+      "text": "Yesterday I took one break at ten. I didn't take a second break.",
+      "usage": {
+        "input_seconds": 4.267
+      }
+    }
+  },
+  "gaze": {
+    "text": "Yesterday, I took one break at 10. I didn't take a second break.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656367,
+      "confidence": 0.9896748267486212,
+      "created_at": 1798656338,
+      "error": null,
+      "id": "slrtx_17897966d7ef4f0aacc4344a5b9baa4d",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.533,
+          "id": "seg_6210db228c9c4ea9a762b57bd2cc8870",
+          "start": 0.3,
+          "text": "Yesterday, I took one break at 10."
+        },
+        {
+          "end": 4.133,
+          "id": "seg_61c370ea8f744f22bbe2d0c5250293b7",
+          "start": 2.7,
+          "text": "I didn't take a second break."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656350,
+      "status": "completed",
+      "text": "Yesterday, I took one break at 10. I didn't take a second break.",
+      "usage": {
+        "input_seconds": 4.267
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "ten",
+    "secondPart": "10",
+    "names": []
+  }
+}

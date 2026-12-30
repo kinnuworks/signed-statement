@@ -1,0 +1,17 @@
+{
+  "id": "W01",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On Friday 9 October, you left the loading area without telling your team lead.",
+      "start": 84,
+      "toYou": "you left the loading area without telling your team lead on Friday 9 October."
+    },
+    {
+      "id": "c2",
+      "text": "When the truck arrived, you were not at your post for twenty-five minutes.",
+      "start": 163,
+      "toYou": "you were not at your post for twenty-five minutes when the truck arrived."
+    }
+  ]
+}

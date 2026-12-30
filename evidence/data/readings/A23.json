@@ -1,0 +1,103 @@
+{
+  "id": "A23",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655978,
+    "created_at": 1798655957,
+    "error": null,
+    "id": "slggen_3c05817bb7bc4b4e8f475f1398168cca",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.45,
+      "expires_at": 1798659580,
+      "file_id": "file_e7db38f8018d46fa986725b8bcfcd508",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.45,
+        "id": "seg_e2e45160ab85440abbb3d761d695c775",
+        "start": 0,
+        "text": "The customer talked fast, and I did not understand her. I gave her a pen and paper."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655968,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.45
+    }
+  },
+  "view": {
+    "text": "The client spoke fast and I didn't understand him, so he gave me a pencil and paper.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656021,
+      "confidence": 0.9887738471943076,
+      "created_at": 1798655986,
+      "error": null,
+      "id": "slrtx_176dcc83d7f444928b285cdac63ca394",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.4,
+          "id": "seg_a169f0759f1f4f659d8b6793aa1ba8e2",
+          "start": 0.3,
+          "text": "The client spoke fast and I didn't understand him, so he gave me a pencil and paper."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656004,
+      "status": "completed",
+      "text": "The client spoke fast and I didn't understand him, so he gave me a pencil and paper.",
+      "usage": {
+        "input_seconds": 4.467
+      }
+    }
+  },
+  "gaze": {
+    "text": "The customer spoke fast and I didn't understand, so he gave me a pen and paper.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656028,
+      "confidence": 0.981304748281587,
+      "created_at": 1798655986,
+      "error": null,
+      "id": "slrtx_e2cf5d63dfc044f7a97cec0b71b1d6ca",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.4,
+          "id": "seg_a52ed7744fae4409ad3ec7acaa0e4c37",
+          "start": 0.3,
+          "text": "The customer spoke fast and I didn't understand, so he gave me a pen and paper."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656008,
+      "status": "completed",
+      "text": "The customer spoke fast and I didn't understand, so he gave me a pen and paper.",
+      "usage": {
+        "input_seconds": 4.467
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

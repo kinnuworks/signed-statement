@@ -1,0 +1,109 @@
+{
+  "id": "A31",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656059,
+    "created_at": 1798656048,
+    "error": null,
+    "id": "slggen_5163316a00dc43f49c49b0ca304f20e0",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.575,
+      "expires_at": 1798659659,
+      "file_id": "file_f0e5fbaf655b49ddae0fdbbdef92d100",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.575,
+        "id": "seg_7165f28306e64d20bc2a77b3d24ae332",
+        "start": 0,
+        "text": "Brian changed the numbers after I finished. My report had no mistakes."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656052,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.575
+    }
+  },
+  "gaze": {
+    "text": "The bin changes the number after I'm done. Please report that there are no errors.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656084,
+      "confidence": 0.9889515777203802,
+      "created_at": 1798656062,
+      "error": null,
+      "id": "slrtx_b6ae1907e9e04e08b21953b89bd81652",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.667,
+          "id": "seg_efd6d33cde8940d2b80299d769b642ad",
+          "start": 0.3,
+          "text": "The bin changes the number after I'm done."
+        },
+        {
+          "end": 4.4,
+          "id": "seg_29ed8536689142e79b8739f6e782ef87",
+          "start": 2.833,
+          "text": "Please report that there are no errors."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656066,
+      "status": "completed",
+      "text": "The bin changes the number after I'm done. Please report that there are no errors.",
+      "usage": {
+        "input_seconds": 4.567
+      }
+    }
+  },
+  "view": {
+    "text": "Bin changed the number after I finished, so please report that there are no errors.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656083,
+      "confidence": 0.9941286890844324,
+      "created_at": 1798656062,
+      "error": null,
+      "id": "slrtx_5168dd6d2ade45ad83a0902e5cf45f69",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.4,
+          "id": "seg_465968a5ec784765a6cc4744c737013b",
+          "start": 0.3,
+          "text": "Bin changed the number after I finished, so please report that there are no errors."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656066,
+      "status": "completed",
+      "text": "Bin changed the number after I finished, so please report that there are no errors.",
+      "usage": {
+        "input_seconds": 4.567
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

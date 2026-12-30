@@ -1,0 +1,103 @@
+{
+  "id": "A09",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655844,
+    "created_at": 1798655822,
+    "error": null,
+    "id": "slggen_6fdbcb4764064f9d8bbac725bed2ac22",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.8,
+      "expires_at": 1798659444,
+      "file_id": "file_9ce15fca173b411c95ea088b274705d0",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.8,
+        "id": "seg_e2742902f4b14b7fb876985f74575187",
+        "start": 0,
+        "text": "On Sunday, the chef told me to throw out the old rice. I did not touch the chicken."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655836,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.8
+    }
+  },
+  "view": {
+    "text": "On Sunday, the chef told me that there was a lot of old rice that I didn't touch.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655870,
+      "confidence": 0.9790195287048752,
+      "created_at": 1798655853,
+      "error": null,
+      "id": "slrtx_86a093603a924ad29060298cb6947c7f",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.667,
+          "id": "seg_c2ff491f2eae46a49121fd30a7759b1c",
+          "start": 0.3,
+          "text": "On Sunday, the chef told me that there was a lot of old rice that I didn't touch."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655853,
+      "status": "completed",
+      "text": "On Sunday, the chef told me that there was a lot of old rice that I didn't touch.",
+      "usage": {
+        "input_seconds": 4.8
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Sunday, the chef told me to throw out the old rice, and I didn't touch the chicken.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655871,
+      "confidence": 0.9807573197236858,
+      "created_at": 1798655853,
+      "error": null,
+      "id": "slrtx_48481989b8fb4aeaa7700077015295fb",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.667,
+          "id": "seg_cfb16579917d48ea9c878fb7c7a6ea1d",
+          "start": 0.3,
+          "text": "On Sunday, the chef told me to throw out the old rice, and I didn't touch the chicken."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655853,
+      "status": "completed",
+      "text": "On Sunday, the chef told me to throw out the old rice, and I didn't touch the chicken.",
+      "usage": {
+        "input_seconds": 4.8
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "that there was a lot of old rice that I didn't touch",
+    "secondPart": "to throw out the old rice, and I didn't touch the chicken",
+    "names": []
+  }
+}

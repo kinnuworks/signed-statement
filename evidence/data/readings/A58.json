@@ -1,0 +1,109 @@
+{
+  "id": "A58",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656331,
+    "created_at": 1798656312,
+    "error": null,
+    "id": "slggen_35450ccbb0e54ddba9c5050e02a6f5aa",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 3.9,
+      "expires_at": 1798659932,
+      "file_id": "file_40400ab15b0a4fc5ae563e97c73f4ac8",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 3.9,
+        "id": "seg_ff791d6f99044962addb9de31445ce46",
+        "start": 0,
+        "text": "Last week, I packed two hundred boxes a day. The goal was one hundred fifty."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656326,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 3.9
+    }
+  },
+  "view": {
+    "text": "Last week, I packed 22 boxes. The goal is 150.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656356,
+      "confidence": 0.9899382516491048,
+      "created_at": 1798656336,
+      "error": null,
+      "id": "slrtx_6d9ff28fd442423db23e9c5e0e9c6bed",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.267,
+          "id": "seg_d9590b1af7e14693baff9effbcfb889d",
+          "start": 0.3,
+          "text": "Last week, I packed 22 boxes."
+        },
+        {
+          "end": 3.733,
+          "id": "seg_071973be7bd34e40a57339c2b6263a92",
+          "start": 2.433,
+          "text": "The goal is 150."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656340,
+      "status": "completed",
+      "text": "Last week, I packed 22 boxes. The goal is 150.",
+      "usage": {
+        "input_seconds": 3.9
+      }
+    }
+  },
+  "gaze": {
+    "text": "Last week, I packed 22 boxes, with a goal of 150.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656358,
+      "confidence": 0.9971864207277652,
+      "created_at": 1798656336,
+      "error": null,
+      "id": "slrtx_1315fccaffcb4bc0afe6f2a0bf2b9b6e",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.733,
+          "id": "seg_ea17db59df0542baa3dcebedf39600fa",
+          "start": 0.3,
+          "text": "Last week, I packed 22 boxes, with a goal of 150."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656342,
+      "status": "completed",
+      "text": "Last week, I packed 22 boxes, with a goal of 150.",
+      "usage": {
+        "input_seconds": 3.9
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

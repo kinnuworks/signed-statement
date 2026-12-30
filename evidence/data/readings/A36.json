@@ -1,0 +1,115 @@
+{
+  "id": "A36",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656106,
+    "created_at": 1798656086,
+    "error": null,
+    "id": "slggen_479d7177062a4c8da63b9778ca55459b",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.55,
+      "expires_at": 1798659707,
+      "file_id": "file_b5adc637a9534777aae133f922081243",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.55,
+        "id": "seg_8bc1402527f3415c96ceeb4e08e585db",
+        "start": 0,
+        "text": "The address on the box was wrong. I texted the customer, and she came outside."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656098,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.55
+    }
+  },
+  "gaze": {
+    "text": "I was on the wrong floor. I texted the customer, and he came outside.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656139,
+      "confidence": 0.5182832629370163,
+      "created_at": 1798656112,
+      "error": null,
+      "id": "slrtx_890b6d485c0c415085b9dbc77999a828",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 1.6,
+          "id": "seg_7805294bcaf741138a8bf67ae34afa05",
+          "start": 0.3,
+          "text": "I was on the wrong floor."
+        },
+        {
+          "end": 4.4,
+          "id": "seg_4f8b74895f44419c9e51ff646ebc9502",
+          "start": 1.9,
+          "text": "I texted the customer, and he came outside."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656121,
+      "status": "completed",
+      "text": "I was on the wrong floor. I texted the customer, and he came outside.",
+      "usage": {
+        "input_seconds": 4.567
+      }
+    }
+  },
+  "view": {
+    "text": "I went to the wrong room. I texted the customer and he came outside.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656139,
+      "confidence": 0.7225364872762462,
+      "created_at": 1798656112,
+      "error": null,
+      "id": "slrtx_2e969c6746654897ab5247fce4b2aa4e",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 1.6,
+          "id": "seg_e23eb6269dc14b7dbd91f74207ce459b",
+          "start": 0.3,
+          "text": "I went to the wrong room."
+        },
+        {
+          "end": 4.4,
+          "id": "seg_6cc784c77a1d43339953bce103067776",
+          "start": 1.9,
+          "text": "I texted the customer and he came outside."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656120,
+      "status": "completed",
+      "text": "I went to the wrong room. I texted the customer and he came outside.",
+      "usage": {
+        "input_seconds": 4.567
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "wrong room",
+    "secondPart": "wrong floor",
+    "names": []
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "A20",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655955,
+    "created_at": 1798655935,
+    "error": null,
+    "id": "slggen_d852b29281394a138cd019e70e167640",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.725,
+      "expires_at": 1798659558,
+      "file_id": "file_8581a6e4790b4a44ab4faf609f36bfc6",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.725,
+        "id": "seg_631903d35c5e45228f40e5ad57fb1aec",
+        "start": 0,
+        "text": "This morning, I cleaned eight rooms. I did not sign the sheet for one room."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655946,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.725
+    }
+  },
+  "view": {
+    "text": "This morning I cleaned 8 rooms, but I didn't clean one room.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656002,
+      "confidence": 0.9843945205022976,
+      "created_at": 1798655976,
+      "error": null,
+      "id": "slrtx_6d6b576e94f44325a1328059fccbd077",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4,
+          "id": "seg_d298882daed44312848e146983b7ac9c",
+          "start": 0.3,
+          "text": "This morning I cleaned 8 rooms, but I didn't clean one room."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655982,
+      "status": "completed",
+      "text": "This morning I cleaned 8 rooms, but I didn't clean one room.",
+      "usage": {
+        "input_seconds": 4.733
+      }
+    }
+  },
+  "gaze": {
+    "text": "This morning, I cleaned the room.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656003,
+      "confidence": 0.8721037158484027,
+      "created_at": 1798655976,
+      "error": null,
+      "id": "slrtx_3250089627604960a84029bcac1cad35",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.267,
+          "id": "seg_7f0f33d55e3346d78e7b96715e28b9dd",
+          "start": 0.3,
+          "text": "This morning, I cleaned the room."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655984,
+      "status": "completed",
+      "text": "This morning, I cleaned the room.",
+      "usage": {
+        "input_seconds": 4.733
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "8 rooms, but I didn't clean one room",
+    "secondPart": "the room",
+    "names": []
+  }
+}

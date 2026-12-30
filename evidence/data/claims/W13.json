@@ -1,0 +1,17 @@
+{
+  "id": "W13",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Your packing rate was below the target of 160 boxes for three weeks in a row.",
+      "start": 162,
+      "toYou": "you had a packing rate below the target of 160 boxes for three weeks in a row."
+    },
+    {
+      "id": "c2",
+      "text": "You packed 48 jars with the wrong lids on 10 November.",
+      "start": 240,
+      "toYou": "you packed 48 jars with the wrong lids on 10 November."
+    }
+  ]
+}

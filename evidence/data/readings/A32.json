@@ -1,0 +1,103 @@
+{
+  "id": "A32",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656068,
+    "created_at": 1798656049,
+    "error": null,
+    "id": "slggen_7672dded097f426692e91f5b2ec79c82",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.375,
+      "expires_at": 1798659670,
+      "file_id": "file_0a1c6d5b90ec40359eebf0c601b05dfb",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.375,
+        "id": "seg_4fbfc0a0e7ab411a8c0cab0a96f952a0",
+        "start": 0,
+        "text": "On Friday, I left one hour early because my boss said I could."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656063,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.375
+    }
+  },
+  "view": {
+    "text": "On Monday, I left an hour early because my boss said I could.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656101,
+      "confidence": 0.9967218629367562,
+      "created_at": 1798656074,
+      "error": null,
+      "id": "slrtx_4bb2254f98f44c079f6e1423cb07b75d",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.267,
+          "id": "seg_55e4d726a08946fbbeaec764efde83c0",
+          "start": 0.3,
+          "text": "On Monday, I left an hour early because my boss said I could."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656085,
+      "status": "completed",
+      "text": "On Monday, I left an hour early because my boss said I could.",
+      "usage": {
+        "input_seconds": 4.367
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Monday, I left an hour early because my boss said I could.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656102,
+      "confidence": 0.9967218629367562,
+      "created_at": 1798656074,
+      "error": null,
+      "id": "slrtx_6f558ce057304e5887fbbcbdd7cca3b4",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.267,
+          "id": "seg_3550a06358424dd486386b017ec13796",
+          "start": 0.3,
+          "text": "On Monday, I left an hour early because my boss said I could."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656085,
+      "status": "completed",
+      "text": "On Monday, I left an hour early because my boss said I could.",
+      "usage": {
+        "input_seconds": 4.367
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

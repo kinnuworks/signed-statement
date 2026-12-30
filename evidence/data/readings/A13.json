@@ -1,0 +1,115 @@
+{
+  "id": "A13",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655893,
+    "created_at": 1798655871,
+    "error": null,
+    "id": "slggen_b257c4376f2443bcb0b81a11e66bdceb",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.225,
+      "expires_at": 1798659493,
+      "file_id": "file_4ae25876aed5497c9896b7e3acec2a0a",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.225,
+        "id": "seg_061b3569d5a243b1a36d3ad896a23e66",
+        "start": 0,
+        "text": "On Thursday, I washed dishes for five hours. I never said no."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655888,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.225
+    }
+  },
+  "gaze": {
+    "text": "On Thursday, I washed dishes for about four hours. I never said no.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655919,
+      "confidence": 0.9888874846587256,
+      "created_at": 1798655898,
+      "error": null,
+      "id": "slrtx_458b7161623a4565b4ed4f453fab6251",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.2,
+          "id": "seg_91bb9b002bdd4cf1b9d39eebd1ca972a",
+          "start": 0.3,
+          "text": "On Thursday, I washed dishes for about four hours."
+        },
+        {
+          "end": 4.133,
+          "id": "seg_ec57c0259e4d4132bbd9db871d5e811d",
+          "start": 3.367,
+          "text": "I never said no."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655902,
+      "status": "completed",
+      "text": "On Thursday, I washed dishes for about four hours. I never said no.",
+      "usage": {
+        "input_seconds": 4.233
+      }
+    }
+  },
+  "view": {
+    "text": "On Thursday, I washed the dishes for about four hours. I never said no.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655921,
+      "confidence": 0.9862023314237216,
+      "created_at": 1798655898,
+      "error": null,
+      "id": "slrtx_c71e77eab93b4fdbb34e3f9536cb823f",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.2,
+          "id": "seg_19796c2ad94c4b4992dfec3dc2eed960",
+          "start": 0.3,
+          "text": "On Thursday, I washed the dishes for about four hours."
+        },
+        {
+          "end": 4.133,
+          "id": "seg_60fd1ad31673418eb58b35a3e44bc97a",
+          "start": 3.367,
+          "text": "I never said no."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655905,
+      "status": "completed",
+      "text": "On Thursday, I washed the dishes for about four hours. I never said no.",
+      "usage": {
+        "input_seconds": 4.233
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

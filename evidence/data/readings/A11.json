@@ -1,0 +1,115 @@
+{
+  "id": "A11",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655847,
+    "created_at": 1798655837,
+    "error": null,
+    "id": "slggen_298ce311bf90446aa30a8b7c4e2ec059",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.25,
+      "expires_at": 1798659448,
+      "file_id": "file_aa9bae4f22a44f9f865352b0bad3e492",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.25,
+        "id": "seg_1a25a6575b504916a8bc01fa102494db",
+        "start": 0,
+        "text": "The waiter wrote the wrong table number. I cooked the right food."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655841,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.25
+    }
+  },
+  "view": {
+    "text": "The waiter wrote the wrong number. I cooked the right food.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655895,
+      "confidence": 0.9949037263321628,
+      "created_at": 1798655861,
+      "error": null,
+      "id": "slrtx_c3635f9fedb2416682925dbce20787f5",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.4,
+          "id": "seg_bd5f1ef3bf4544aa9b4829c5c6e3484c",
+          "start": 0.3,
+          "text": "The waiter wrote the wrong number."
+        },
+        {
+          "end": 4.133,
+          "id": "seg_6c38e7c314254a85ba319f4c25e52c67",
+          "start": 3.1,
+          "text": "I cooked the right food."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655880,
+      "status": "completed",
+      "text": "The waiter wrote the wrong number. I cooked the right food.",
+      "usage": {
+        "input_seconds": 4.267
+      }
+    }
+  },
+  "gaze": {
+    "text": "The waiter wrote down the wrong number. I cooked the right food.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655899,
+      "confidence": 0.994718089039252,
+      "created_at": 1798655861,
+      "error": null,
+      "id": "slrtx_52941357f5af4f1ba077c74f27b61408",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.533,
+          "id": "seg_6b985f83a1bd4c0cb79133a8bd0e1fb2",
+          "start": 0.3,
+          "text": "The waiter wrote down the wrong number."
+        },
+        {
+          "end": 4.133,
+          "id": "seg_4be0f796b26d42f799d84c91813caa07",
+          "start": 3.1,
+          "text": "I cooked the right food."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655883,
+      "status": "completed",
+      "text": "The waiter wrote down the wrong number. I cooked the right food.",
+      "usage": {
+        "input_seconds": 4.267
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

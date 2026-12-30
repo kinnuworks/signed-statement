@@ -1,0 +1,105 @@
+{
+  "id": "A08",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655842,
+    "created_at": 1798655806,
+    "error": null,
+    "id": "slggen_3f36cabeb2e74a53ad9d545af4c401c5",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.5,
+      "expires_at": 1798659444,
+      "file_id": "file_7cc899db33934ddaa89cbe1a9883c96f",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.5,
+        "id": "seg_f727a835d07845ad8eaa30e385d078eb",
+        "start": 0,
+        "text": "Last night, I washed the floor at eleven. Kevin used the kitchen after me."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655835,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.5
+    }
+  },
+  "view": {
+    "text": "Last night, I washed the dishes in Kevin's kitchen after dinner.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655867,
+      "confidence": 0.9781688268112616,
+      "created_at": 1798655850,
+      "error": null,
+      "id": "slrtx_0cfd265a7a144e4d921f4b377bf9139a",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.4,
+          "id": "seg_7c132bc8c3524d8dafaad423bfc6c86d",
+          "start": 0.3,
+          "text": "Last night, I washed the dishes in Kevin's kitchen after dinner."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655851,
+      "status": "completed",
+      "text": "Last night, I washed the dishes in Kevin's kitchen after dinner.",
+      "usage": {
+        "input_seconds": 4.5
+      }
+    }
+  },
+  "gaze": {
+    "text": "Last night, I washed the floor in the kitchen, and then Kevin used the kitchen after me.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655868,
+      "confidence": 0.989635629586116,
+      "created_at": 1798655851,
+      "error": null,
+      "id": "slrtx_23905e279c054e979c4ca4929f075fc4",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.4,
+          "id": "seg_8d369b4415e349d090a482966eb19faa",
+          "start": 0.3,
+          "text": "Last night, I washed the floor in the kitchen, and then Kevin used the kitchen after me."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655851,
+      "status": "completed",
+      "text": "Last night, I washed the floor in the kitchen, and then Kevin used the kitchen after me.",
+      "usage": {
+        "input_seconds": 4.5
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "washed the dishes in Kevin's kitchen after dinner.",
+    "secondPart": "washed the floor in the kitchen, and then Kevin used the kitchen after me.",
+    "names": [
+      "Kevin"
+    ]
+  }
+}

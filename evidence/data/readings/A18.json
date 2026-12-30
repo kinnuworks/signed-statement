@@ -1,0 +1,129 @@
+{
+  "id": "A18",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655940,
+    "created_at": 1798655912,
+    "error": null,
+    "id": "slggen_81cc3d22dfc64fa8bd335ca4c4e450f0",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.675,
+      "expires_at": 1798659541,
+      "file_id": "file_6e4a650d774c49b49d3bd24d0f299319",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.675,
+        "id": "seg_f9c6c3d38f00445c8e960e2e160c5ba6",
+        "start": 0,
+        "text": "Last week, my boss moved me to the fourth floor. Carlos cleans the second floor now."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655935,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.675
+    }
+  },
+  "view": {
+    "text": "Last week, my boss moved away. Now I'm the only one left. No Carlos, no veggies.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655968,
+      "confidence": 0.3942565361342741,
+      "created_at": 1798655948,
+      "error": null,
+      "id": "slrtx_4eeb5f07d3e04459bba6dd7c1273e326",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 1.467,
+          "id": "seg_a58e2f60199f47d19bb71a1b00819e2f",
+          "start": 0.3,
+          "text": "Last week, my boss moved away."
+        },
+        {
+          "end": 2.667,
+          "id": "seg_7121c127b1e444159038f796b8849d10",
+          "start": 1.633,
+          "text": "Now I'm the only one left."
+        },
+        {
+          "end": 4.133,
+          "id": "seg_671e1d5972904f07bb359ce2b9438784",
+          "start": 2.833,
+          "text": "No Carlos, no veggies."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655951,
+      "status": "completed",
+      "text": "Last week, my boss moved away. Now I'm the only one left. No Carlos, no veggies.",
+      "usage": {
+        "input_seconds": 4.667
+      }
+    }
+  },
+  "gaze": {
+    "text": "Last week, my boss moved. I'm on the fourth floor now. Carlos is nice, and there are vegetables.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655972,
+      "confidence": 0.8233629218050831,
+      "created_at": 1798655948,
+      "error": null,
+      "id": "slrtx_592e79cb11f842b68901ddd15eba3c03",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 1.733,
+          "id": "seg_547d262123464b10a1ba693048937f69",
+          "start": 0.3,
+          "text": "Last week, my boss moved."
+        },
+        {
+          "end": 3.067,
+          "id": "seg_2a39ae92c1014465995582be0eafa40a",
+          "start": 1.9,
+          "text": "I'm on the fourth floor now."
+        },
+        {
+          "end": 4.267,
+          "id": "seg_5f081b9bfce04e3f893c86be2b5947c5",
+          "start": 3.233,
+          "text": "Carlos is nice, and there are vegetables."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655953,
+      "status": "completed",
+      "text": "Last week, my boss moved. I'm on the fourth floor now. Carlos is nice, and there are vegetables.",
+      "usage": {
+        "input_seconds": 4.667
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "Last week, my boss moved away. Now I'm the only one left. No Carlos, no veggies.",
+    "secondPart": "Last week, my boss moved. I'm on the fourth floor now. Carlos is nice, and there are vegetables.",
+    "names": [
+      "Carlos"
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "A51",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656254,
+    "created_at": 1798656234,
+    "error": null,
+    "id": "slggen_2bee3a323b504a908ff4352de5ce608a",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.95,
+      "expires_at": 1798659855,
+      "file_id": "file_bf79289bf57a4415aa0def21c2ce20e9",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.95,
+        "id": "seg_77146b5d1d474b74a64cf28b0cb82e07",
+        "start": 0,
+        "text": "The guest told me not to come in. I left clean sheets outside the door."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656248,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.95
+    }
+  },
+  "gaze": {
+    "text": "The visitor said, \"I'm not coming in. I'll leave the nice sheets outside the door.\"",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656292,
+      "confidence": 0.9897878012233045,
+      "created_at": 1798656260,
+      "error": null,
+      "id": "slrtx_067c98c25de64f28aaadda0f24ac44b4",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.967,
+          "id": "seg_5a7b9e26515240ed8646423da6fecfcc",
+          "start": 0,
+          "text": "The visitor said, \"I'm not coming in. I'll leave the nice sheets outside the door.\""
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656275,
+      "status": "completed",
+      "text": "The visitor said, \"I'm not coming in. I'll leave the nice sheets outside the door.\"",
+      "usage": {
+        "input_seconds": 4.967
+      }
+    }
+  },
+  "view": {
+    "text": "The visitor said, \"I'm not coming in. Leave the clean sheets outside the door.\"",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656298,
+      "confidence": 0.990803336780611,
+      "created_at": 1798656260,
+      "error": null,
+      "id": "slrtx_e42e4cb6fe144da7b4dd17f50c5c66a1",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.967,
+          "id": "seg_b93cd840a16647f1aea90f1c8e5024a1",
+          "start": 0,
+          "text": "The visitor said, \"I'm not coming in. Leave the clean sheets outside the door.\""
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656280,
+      "status": "completed",
+      "text": "The visitor said, \"I'm not coming in. Leave the clean sheets outside the door.\"",
+      "usage": {
+        "input_seconds": 4.967
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "clean sheets",
+    "secondPart": "nice sheets",
+    "names": []
+  }
+}

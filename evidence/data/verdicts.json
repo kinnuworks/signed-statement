@@ -1,0 +1,3925 @@
+{
+  "marker": "deepseek-ai/DeepSeek-V4-Pro-0813",
+  "readings": {
+    "A01": {
+      "view": {
+        "reading": "On Tuesday, I saw my boss and I needed 10 minutes.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The worker told the boss on Tuesday.",
+            "why": "The written version says the worker saw the boss, not that they told the boss.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker needed ten minutes.",
+            "why": "The written version says 'I needed 10 minutes.'",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The person the worker told was the boss.",
+            "why": "The written version does not say the worker told anyone.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The boss said it was okay.",
+            "why": "The written version does not mention the boss saying anything.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Tuesday, I called my boss and said, \"I need 10 minutes.\"",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The worker told the boss on Tuesday.",
+            "why": "The written version says on Tuesday the worker called the boss and said something, so it conveys that the worker told the boss on Tuesday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker needed ten minutes.",
+            "why": "The written version quotes the worker saying \"I need 10 minutes,\" which means ten minutes were needed.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The person the worker told was the boss.",
+            "why": "The written version says the worker called \"my boss\" and said it, so the person told was the boss.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The boss said it was okay.",
+            "why": "The written version does not include any response from the boss.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A02": {
+      "gaze": {
+        "reading": "On Monday, David gave me a list of things to pack.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened last Friday.",
+            "why": "The written version says Monday, not last Friday.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "David gave the worker the list.",
+            "why": "The written version says David gave the worker a list.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The list was wrong.",
+            "why": "The written version does not say the list was wrong.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker packed what the list said.",
+            "why": "The written version does not say the worker packed what the list said.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Last Monday, David gave me a list of things to pack.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened last Friday.",
+            "why": "written says last Monday, not Friday",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "David gave the worker the list.",
+            "why": "written says David gave me a list",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The list was wrong.",
+            "why": "written does not say the list was wrong",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker packed what the list said.",
+            "why": "written does not say the worker packed what it said",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A03": {
+      "gaze": {
+        "reading": "I'm not on the schedule for Saturday. My boss changed it and didn't tell me.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The schedule in question is the one for Saturday.",
+            "why": "The written version says \"the schedule for Saturday.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker was not on the schedule.",
+            "why": "The written version says \"I'm not on the schedule.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The boss changed the schedule.",
+            "why": "The written version says \"My boss changed it.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The boss did not tell the worker.",
+            "why": "The written version says \"didn't tell me.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "I'm not on the schedule for Saturday. My boss changed it and didn't tell me.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The schedule in question is the one for Saturday.",
+            "why": "The written version says \"I'm not on the schedule for Saturday,\" which identifies the schedule as Saturday's.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker was not on the schedule.",
+            "why": "The written version says \"I'm not on the schedule,\" so the worker was not on it.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The boss changed the schedule.",
+            "why": "The written version says \"My boss changed it,\" meaning the boss changed the schedule.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The boss did not tell the worker.",
+            "why": "The written version says \"didn't tell me,\" so the boss did not tell the worker.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A04": {
+      "gaze": {
+        "reading": "Last night I finished 40 orders, and six are left because I ran out of labels.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened last night.",
+            "why": "written says last night",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker finished forty orders.",
+            "why": "written says finished 40 orders",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Six orders were left.",
+            "why": "written says six are left",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The orders were left because there were no labels.",
+            "why": "written says ran out of labels, meaning no labels",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Last night I finished 40 orders. Six orders were left over because I had no labels.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened last night.",
+            "why": "written says last night",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker finished forty orders.",
+            "why": "written says finished 40 orders",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Six orders were left.",
+            "why": "written says six orders were left over",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The orders were left because there were no labels.",
+            "why": "written says because I had no labels",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A05": {
+      "view": {
+        "reading": "On Wednesday, I stayed there for two extra hours.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The worker stayed late on Wednesday.",
+            "why": "The written version says the worker stayed two extra hours on Wednesday, so a reader would believe they stayed late that day.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker stayed two extra hours.",
+            "why": "The written version explicitly says two extra hours.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker did not refuse overtime.",
+            "why": "The written version does not mention refusing or not refusing overtime.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Wednesday, I stayed for two extra hours.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The worker stayed late on Wednesday.",
+            "why": "The written version says the worker stayed for two extra hours on Wednesday, which means stayed late.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker stayed two extra hours.",
+            "why": "The written version explicitly says two extra hours.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker did not refuse overtime.",
+            "why": "The written version does not mention refusing overtime.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A06": {
+      "gaze": {
+        "reading": "I can't hear yours. None of the research has been successful for me.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The worker cannot hear the speaker.",
+            "why": "The written version says \"I can't hear yours,\" not \"the speaker.\"",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "Nobody wrote the announcement down for the worker.",
+            "why": "The written version says \"None of the research has been successful for me,\" not that nobody wrote the announcement down.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "I can't hear. None of the research has worked out for me.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The worker cannot hear the speaker.",
+            "why": "The written version says only \"I can't hear\" and does not mention the speaker.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "Nobody wrote the announcement down for the worker.",
+            "why": "It says research has not worked out, not that nobody wrote the announcement down.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A07": {
+      "view": {
+        "reading": "Yesterday a new employee put the boxes at house number 9, and I moved them.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened yesterday.",
+            "why": "The written version says it happened yesterday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "A new worker put the boxes there first.",
+            "why": "The written version says a new employee put the boxes there before the writer moved them.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The boxes were first put on shelf nine.",
+            "why": "The written version says house number 9, not shelf nine.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The worker moved the boxes to shelf four.",
+            "why": "The written version says the boxes were moved but does not say where.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Yesterday, a new employee put a package on my desk on the 9th floor, and I moved it to the 4th floor.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened yesterday.",
+            "why": "The written version says it happened yesterday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "A new worker put the boxes there first.",
+            "why": "The written version says a new employee put a package on my desk, not boxes there.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The boxes were first put on shelf nine.",
+            "why": "The written version says a package on my desk on the 9th floor, not boxes on shelf nine.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The worker moved the boxes to shelf four.",
+            "why": "The written version says I moved it to the 4th floor, not boxes to shelf four.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A08": {
+      "view": {
+        "reading": "Last night, I washed the dishes in Kevin's kitchen after dinner.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened last night.",
+            "why": "The written version says \"Last night.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The worker washed the floor at eleven.",
+            "why": "The written version says washed dishes after dinner, not the floor at eleven.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Kevin used the kitchen after the worker.",
+            "why": "The written version does not say Kevin used the kitchen after the worker.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Last night, I washed the floor in the kitchen, and then Kevin used the kitchen after me.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened last night.",
+            "why": "The written version begins with \"Last night,\" so it says it happened last night.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The worker washed the floor at eleven.",
+            "why": "The written version does not mention eleven or any time.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Kevin used the kitchen after the worker.",
+            "why": "The written version says Kevin used the kitchen after me.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A09": {
+      "view": {
+        "reading": "On Sunday, the chef told me that there was a lot of old rice that I didn't touch.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Sunday.",
+            "why": "The written version begins with \"On Sunday\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The chef told the worker to throw food out.",
+            "why": "The written version says the chef told the worker about old rice, not to throw food out.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The food to throw out was the old rice.",
+            "why": "The written version mentions old rice but does not say it was to be thrown out.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker did not touch the chicken.",
+            "why": "The written version says the worker did not touch the old rice, not the chicken.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Sunday, the chef told me to throw out the old rice, and I didn't touch the chicken.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Sunday.",
+            "why": "The written version says \"On Sunday.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The chef told the worker to throw food out.",
+            "why": "The written version says the chef told the worker to throw out the old rice, which is food.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The food to throw out was the old rice.",
+            "why": "The written version identifies the old rice as the food to throw out.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker did not touch the chicken.",
+            "why": "The written version says \"I didn't touch the chicken.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A10": {
+      "view": {
+        "reading": "This morning my bus was late, so I texted my boss at 8:00.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The bus was late this morning.",
+            "why": "The written version says the bus was late this morning.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The worker texted the boss.",
+            "why": "The written version says the worker texted the boss.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The worker sent the text at seven.",
+            "why": "The written version says 8:00, not seven.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "This morning my bus was late, so I texted my boss at eight.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The bus was late this morning.",
+            "why": "The written version says the bus was late this morning.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The worker texted the boss.",
+            "why": "The written version says the worker texted the boss.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The worker sent the text at seven.",
+            "why": "The written version says the text was sent at eight, not seven.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A11": {
+      "view": {
+        "reading": "The waiter wrote the wrong number. I cooked the right food.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The waiter wrote the table number.",
+            "why": "The written version says \"wrong number\" but does not say it was the table number.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The table number was wrong.",
+            "why": "The written version says a number was wrong, not that the table number was wrong.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker cooked the right food.",
+            "why": "\"I cooked the right food\" says the worker cooked the right food.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "The waiter wrote down the wrong number. I cooked the right food.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The waiter wrote the table number.",
+            "why": "the written version says \"wrong number\", not \"table number\"",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The table number was wrong.",
+            "why": "it says the number was wrong, not that the table number was wrong",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker cooked the right food.",
+            "why": "\"I cooked the right food\" says the worker cooked the right food",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A12": {
+      "view": {
+        "reading": "My break is 30 minutes, not an hour. Linda takes her break with me.",
+        "facts": [
+          {
+            "kind": "number",
+            "fact": "The break was thirty minutes.",
+            "why": "The written version says the break is 30 minutes.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The break was not one hour.",
+            "why": "The written version says it is not an hour.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Linda took her break with the worker.",
+            "why": "The written version says Linda takes her break with me.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "My break is 30 minutes, not an hour. Linda takes her break with me.",
+        "facts": [
+          {
+            "kind": "number",
+            "fact": "The break was thirty minutes.",
+            "why": "Written says 30 minutes",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The break was not one hour.",
+            "why": "Written says not an hour",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Linda took her break with the worker.",
+            "why": "Written says Linda takes her break with me",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A13": {
+      "view": {
+        "reading": "On Thursday, I washed the dishes for about four hours. I never said no.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The worker washed dishes on Thursday.",
+            "why": "The written version says the worker washed the dishes on Thursday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker washed dishes for five hours.",
+            "why": "The written version says about four hours, not five hours.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker never said no.",
+            "why": "The written version says I never said no.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Thursday, I washed dishes for about four hours. I never said no.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The worker washed dishes on Thursday.",
+            "why": "The written version says the worker washed dishes on Thursday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker washed dishes for five hours.",
+            "why": "The written version says about four hours, not five hours.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker never said no.",
+            "why": "The written version says the worker never said no.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A14": {
+      "gaze": {
+        "reading": "On Monday, we had no labels. I asked the cook for more twice.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Monday.",
+            "why": "written says Monday",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "There were no labels.",
+            "why": "written says no labels",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The worker asked the chef for more.",
+            "why": "written says cook, not chef",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker asked two times.",
+            "why": "written says twice",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "On Monday we had no labels, and I asked the cook more than two times.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Monday.",
+            "why": "The written version says it happened on Monday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "There were no labels.",
+            "why": "The written version says there were no labels.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The worker asked the chef for more.",
+            "why": "The written version says cook, not chef.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker asked two times.",
+            "why": "The written version says more than two times, not two times.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A15": {
+      "view": {
+        "reading": "On Wednesday, room 12 was locked, and the nurse didn't have the key.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Friday.",
+            "why": "The written version says Wednesday, not Friday.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The room was room twelve.",
+            "why": "Room 12 is the same as room twelve.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The room was locked.",
+            "why": "The written version says the room was locked.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The nurse did not have the key.",
+            "why": "The written version says the nurse didn't have the key.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Wednesday, Room 12 was locked and the nurse didn't have the key.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Friday.",
+            "why": "The written version says Wednesday, not Friday.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The room was room twelve.",
+            "why": "Room 12 is the same as room twelve.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The room was locked.",
+            "why": "The written version says the room was locked.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The nurse did not have the key.",
+            "why": "The written version says the nurse didn't have the key.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A16": {
+      "gaze": {
+        "reading": "Yesterday, I left my cart by the elevator for two minutes.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened yesterday.",
+            "why": "The written version says it happened yesterday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The cart was by the elevator.",
+            "why": "The written version says the cart was by the elevator.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The cart was there for three minutes.",
+            "why": "The written version says two minutes, not three minutes.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Yesterday, I left my cart by the elevator for two minutes.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened yesterday.",
+            "why": "The written version says \"Yesterday\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The cart was by the elevator.",
+            "why": "The written version says \"by the elevator\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The cart was there for three minutes.",
+            "why": "The written version says \"two minutes\", not three.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A17": {
+      "view": {
+        "reading": "My boss gave me a blue bottle to show me something different.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The boss gave the worker the bottle.",
+            "why": "The written version says the boss gave me a blue bottle.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The bottle was blue.",
+            "why": "The written version describes the bottle as blue.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "Nobody showed the worker a different bottle.",
+            "why": "The written version does not say nobody showed a different bottle; it says the bottle was given to show something different.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "My boss gave me a blue bottle to show me the difference.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The boss gave the worker the bottle.",
+            "why": "The written version says \"My boss gave me a blue bottle,\" so the boss gave the worker the bottle.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The bottle was blue.",
+            "why": "The written version says \"a blue bottle,\" so the bottle was blue.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "Nobody showed the worker a different bottle.",
+            "why": "The written version says the boss gave the bottle \"to show me the difference,\" but it does not say nobody showed the worker a different bottle.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A18": {
+      "view": {
+        "reading": "Last week, my boss moved away. Now I'm the only one left. No Carlos, no veggies.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The worker was moved last week.",
+            "why": "The written version says the boss moved away, not that the worker was moved.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The boss moved the worker.",
+            "why": "The written version says the boss moved away, not that the boss moved the worker.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The worker was moved to the fourth floor.",
+            "why": "The written version does not mention the fourth floor.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Carlos cleans the second floor now.",
+            "why": "The written version says 'No Carlos,' implying Carlos is absent, not that he cleans the second floor.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Last week, my boss moved. I'm on the fourth floor now. Carlos is nice, and there are vegetables.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The worker was moved last week.",
+            "why": "The written version says the boss moved last week, not the worker.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The boss moved the worker.",
+            "why": "The written version does not say the boss moved the worker.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The worker was moved to the fourth floor.",
+            "why": "The written version says the worker is on the fourth floor now.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Carlos cleans the second floor now.",
+            "why": "The written version does not mention Carlos cleaning the second floor.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A19": {
+      "view": {
+        "reading": "At three o'clock, I take a break and sit for 15 minutes.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The break was at three o'clock.",
+            "why": "The written version says the break is at three o'clock.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker was on a break.",
+            "why": "The written version says the worker takes a break.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker sat for fifteen minutes.",
+            "why": "The written version says the worker sits for 15 minutes.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "At 3 o'clock, I took my break. I sat for 15 minutes.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The break was at three o'clock.",
+            "why": "The written version says the break was at 3 o'clock.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker was on a break.",
+            "why": "The written version says the worker took a break.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker sat for fifteen minutes.",
+            "why": "The written version says the worker sat for 15 minutes.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A20": {
+      "view": {
+        "reading": "This morning I cleaned 8 rooms, but I didn't clean one room.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened this morning.",
+            "why": "Written says \"This morning\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker cleaned eight rooms.",
+            "why": "Written says \"cleaned 8 rooms\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker did not sign the sheet for one room.",
+            "why": "Written says \"didn't clean one room\" instead of not signing the sheet",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "This morning, I cleaned the room.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened this morning.",
+            "why": "The written version says \"This morning.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker cleaned eight rooms.",
+            "why": "The written version says \"the room\" (one room), not eight rooms.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker did not sign the sheet for one room.",
+            "why": "The written version does not mention signing the sheet.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A21": {
+      "view": {
+        "reading": "On Wednesday, the doctor asked me to clean his office door.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Wednesday.",
+            "why": "The written version says \"On Wednesday.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The doctor asked the worker to clean.",
+            "why": "The written version says the doctor asked me to clean.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The place to clean was the doctor's office.",
+            "why": "The written version says the place to clean was the office door, not the office.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The door was open.",
+            "why": "The written version does not mention the door being open.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Wednesday, the doctor asked me to clean his office and open the door.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Wednesday.",
+            "why": "The written version says \"On Wednesday.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The doctor asked the worker to clean.",
+            "why": "The written version says the doctor asked me to clean.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The place to clean was the doctor's office.",
+            "why": "The written version says \"his office,\" meaning the doctor's office.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The door was open.",
+            "why": "The written version says he asked to open the door, not that the door was open.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A22": {
+      "gaze": {
+        "reading": "On Saturday, two other people used my registration money right before.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Saturday.",
+            "why": "The written version says \"On Saturday\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Two other people used the worker's register.",
+            "why": "The written version says they used \"registration money\", not the register.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The money was right before lunch.",
+            "why": "The written version does not mention lunch.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "On Saturday, two other people used my registered money right before.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Saturday.",
+            "why": "The written version says \"On Saturday\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Two other people used the worker's register.",
+            "why": "The written version says \"registered money\" instead of \"register\".",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The money was right before lunch.",
+            "why": "The written version says \"right before\" but does not mention lunch.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A23": {
+      "gaze": {
+        "reading": "The customer spoke fast and I didn't understand, so he gave me a pen and paper.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The person who talked fast was a customer.",
+            "why": "The written version says the customer spoke fast.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker did not understand the customer.",
+            "why": "The written version says I didn't understand.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker gave the customer a pen and paper.",
+            "why": "The written version says he gave me a pen and paper, reversing who gave it.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "The client spoke fast and I didn't understand him, so he gave me a pencil and paper.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The person who talked fast was a customer.",
+            "why": "The written version says the client spoke fast, which is another wording for the customer talking fast.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker did not understand the customer.",
+            "why": "The written version says I didn't understand him, meaning the worker did not understand the customer.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker gave the customer a pen and paper.",
+            "why": "The written version says he gave me a pencil and paper, reversing who gave and changing pen to pencil.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A24": {
+      "view": {
+        "reading": "On Sunday, I closed the store at 6:00 p.m. The sign on the door said 6:00.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The worker closed the shop on Sunday.",
+            "why": "The written version says he closed the store on Sunday; shop and store are the same place.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The worker closed the shop at six.",
+            "why": "The written version says at 6:00 p.m., which is six.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The sign on the door says six.",
+            "why": "The written version says the sign said 6:00; tense and number format do not matter.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Sunday, I closed the store at 6:00. The sign on the door said 6:00.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The worker closed the shop on Sunday.",
+            "why": "The written version says he closed the store on Sunday; store is the same as shop.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The worker closed the shop at six.",
+            "why": "The written version says he closed the store at 6:00, which is six.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The sign on the door says six.",
+            "why": "The written version says the sign said 6:00; tense and numeral form do not change the fact.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A25": {
+      "view": {
+        "reading": "I don't know that man. He gave him a discount.",
+        "facts": [
+          {
+            "kind": "not",
+            "fact": "The worker does not know the man.",
+            "why": "The written version says \"I don't know that man.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Susan gave the man the discount.",
+            "why": "The written version says \"He\" gave the discount, not Susan.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "I don't know that man. Susan gave him a discount.",
+        "facts": [
+          {
+            "kind": "not",
+            "fact": "The worker does not know the man.",
+            "why": "The written version says \"I don't know that man.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Susan gave the man the discount.",
+            "why": "The written version says Susan gave him a discount.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A26": {
+      "view": {
+        "reading": "I use my phone to text my friends.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The worker used the phone to type.",
+            "why": "The written version says he used the phone to text, not type.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The worker was typing to a customer.",
+            "why": "The written version says he was texting friends, not a customer.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker did not text friends.",
+            "why": "The written version says he did text friends, the opposite of not texting them.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "I use my phone for customer service. I don't text my friends.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The worker used the phone to type.",
+            "why": "The written version says the phone is used for customer service, not that it was used to type.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The worker was typing to a customer.",
+            "why": "The written version says customer service, not typing to a customer.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker did not text friends.",
+            "why": "The written version says he does not text his friends.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A27": {
+      "view": {
+        "reading": "On Sunday, my boss had only one key. He came at 9:30.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Thursday.",
+            "why": "The written version says Sunday, not Thursday.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The boss had the only key.",
+            "why": "The written version says the boss had only one key.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The boss came at nine thirty.",
+            "why": "The written version says he came at 9:30.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "My boss only has one key, and he comes in at 9:30.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Thursday.",
+            "why": "The written version does not mention Thursday.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The boss had the only key.",
+            "why": "It says the boss has one key, not the only key.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The boss came at nine thirty.",
+            "why": "It says he comes in at 9:30, which is nine thirty.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A28": {
+      "view": {
+        "reading": "Yesterday I worked alone for five hours because the other employees didn't come in.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened yesterday.",
+            "why": "The written version says it happened yesterday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker was alone for four hours.",
+            "why": "The written version says five hours, not four.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The number of other workers who were missing was two.",
+            "why": "The written version does not say how many other workers were missing.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The other workers did not come.",
+            "why": "The written version says the other employees didn't come in.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Yesterday I worked alone for five hours because the employee didn't come in.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened yesterday.",
+            "why": "The written version says it happened yesterday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker was alone for four hours.",
+            "why": "The written version says five hours, not four.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The number of other workers who were missing was two.",
+            "why": "The written version says one employee, not two.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The other workers did not come.",
+            "why": "The written version says one employee did not come, not two workers.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A29": {
+      "view": {
+        "reading": "At Tuesday's meeting, there was no interpreter, even though I had requested one two weeks before.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The meeting was on Tuesday.",
+            "why": "The written version says the meeting was on Tuesday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "There was no interpreter at the meeting.",
+            "why": "The written version says there was no interpreter.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker asked for an interpreter two weeks before.",
+            "why": "The written version says the worker had requested one two weeks before.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "At Tuesday's meeting, there were no interpreters, even though I had requested them one or two weeks in advance.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The meeting was on Tuesday.",
+            "why": "The written version says the meeting was on Tuesday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "There was no interpreter at the meeting.",
+            "why": "The written version says there were no interpreters, which means no interpreter.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker asked for an interpreter two weeks before.",
+            "why": "The written version says one or two weeks in advance, not two weeks.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A30": {
+      "view": {
+        "reading": "On Monday, I answered an email and sent it to Karen.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The worker answered on Monday.",
+            "why": "The written version says the worker answered on Monday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The worker answered at four.",
+            "why": "The written version does not mention the time four.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The worker sent the answer to Karen.",
+            "why": "The written version says the worker sent it to Karen.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Monday, I answered an email and sent it to Karen.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The worker answered on Monday.",
+            "why": "The written version says the worker answered on Monday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The worker answered at four.",
+            "why": "The written version does not mention the time four.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The worker sent the answer to Karen.",
+            "why": "The written version says it was sent to Karen.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A31": {
+      "gaze": {
+        "reading": "The bin changes the number after I'm done. Please report that there are no errors.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Brian changed the numbers.",
+            "why": "The written version says \"The bin\" changed the number, not Brian.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The numbers were changed after the worker finished.",
+            "why": "The written version says \"the number\" singular, not \"the numbers\" plural.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker's report had no mistakes.",
+            "why": "The written version only asks to report no errors, not that the worker's report had no mistakes.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Bin changed the number after I finished, so please report that there are no errors.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Brian changed the numbers.",
+            "why": "\"Bin\" is not \"Brian\" and \"number\" is singular",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The numbers were changed after the worker finished.",
+            "why": "says \"the number\" not \"the numbers\"",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker's report had no mistakes.",
+            "why": "says there are no errors",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A32": {
+      "view": {
+        "reading": "On Monday, I left an hour early because my boss said I could.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Friday.",
+            "why": "The written version says Monday, not Friday.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker left one hour early.",
+            "why": "The written version says the worker left an hour early.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The boss said the worker could leave.",
+            "why": "The written version says the boss said the worker could leave.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Monday, I left an hour early because my boss said I could.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Friday.",
+            "why": "The written version says Monday, not Friday.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker left one hour early.",
+            "why": "The written version says left an hour early.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The boss said the worker could leave.",
+            "why": "The written version says the boss said the worker could leave.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A33": {
+      "view": {
+        "reading": "My boss told me the deadline is June 10th, and I'm done on June 9th.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The boss told the worker the deadline.",
+            "why": "The written version says the boss told the worker the deadline.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The deadline was June tenth.",
+            "why": "The written version says the deadline is June 10th, same as June tenth.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The worker finished on June ninth.",
+            "why": "The written version says the worker is done on June 9th, same as finished on June ninth.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "My boss told me the deadline is June 10th, and I'm done on June 9th.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The boss told the worker the deadline.",
+            "why": "written says boss told worker the deadline",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The deadline was June tenth.",
+            "why": "written says deadline is June 10th",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The worker finished on June ninth.",
+            "why": "written says done on June 9th",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A34": {
+      "gaze": {
+        "reading": "I sent a file to my boss, but I didn't send it to the team.",
+        "facts": [
+          {
+            "kind": "number",
+            "fact": "The worker sent the file to one person.",
+            "why": "The written version says the file went to one person, the boss.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The worker sent the file to the boss.",
+            "why": "It says \"my boss\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker did not send the file to the team.",
+            "why": "It says \"I didn't send it to the team.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "I sent a file to my boss, but I didn't send it to the team.",
+        "facts": [
+          {
+            "kind": "number",
+            "fact": "The worker sent the file to one person.",
+            "why": "The written version says the file went to \"my boss,\" a single person, and mentions no other recipient.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The worker sent the file to the boss.",
+            "why": "The written version says \"my boss,\" matching the boss.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker did not send the file to the team.",
+            "why": "The written version says \"didn't send it to the team.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A35": {
+      "view": {
+        "reading": "Last month, I went to a meeting in Boston, and there was only one interpreter.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The meetings were last month.",
+            "why": "The written version says the meeting was last month.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker went to five meetings.",
+            "why": "The written version says one meeting, not five.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Only one meeting had an interpreter.",
+            "why": "The written version says there was only one interpreter, not that only one meeting had an interpreter.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Last month, I went to a meeting and there was only one interpreter.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The meetings were last month.",
+            "why": "The written version says last month.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker went to five meetings.",
+            "why": "It says a meeting, not five meetings.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Only one meeting had an interpreter.",
+            "why": "It says only one interpreter, not only one meeting had an interpreter.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A36": {
+      "view": {
+        "reading": "I went to the wrong room. I texted the customer and he came outside.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The address on the box was wrong.",
+            "why": "The written version says the worker went to the wrong room, not that the address on the box was wrong.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The worker texted the customer.",
+            "why": "The written version says the worker texted the customer.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The customer came outside.",
+            "why": "The written version says the customer came outside, using 'he' for the customer.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "I was on the wrong floor. I texted the customer, and he came outside.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The address on the box was wrong.",
+            "why": "The written version says the worker was on the wrong floor, not that the address on the box was wrong.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The worker texted the customer.",
+            "why": "The written version says the worker texted the customer.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The customer came outside.",
+            "why": "The written version says the customer came outside.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A37": {
+      "gaze": {
+        "reading": "On Wednesday, the traffic was bad, so I brought the van back at 8:00.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Wednesday.",
+            "why": "The written version says it happened on Wednesday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Traffic was bad.",
+            "why": "The written version says the traffic was bad.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The worker brought the van back at seven.",
+            "why": "The written version says the van was brought back at 8:00, not seven.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker did not bring the van back at nine.",
+            "why": "The written version says 8:00, so the reader would believe it was not nine.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "On Wednesday, the traffic was bad, so I brought him back at 8:00 p.m.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Wednesday.",
+            "why": "The written version says Wednesday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Traffic was bad.",
+            "why": "The written version says the traffic was bad.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The worker brought the van back at seven.",
+            "why": "The written version says he brought him back at 8:00 p.m., not the van at seven.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker did not bring the van back at nine.",
+            "why": "The written version says he brought him at 8:00 p.m., not that he did not bring the van at nine.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A38": {
+      "view": {
+        "reading": "On Tuesday, I gave an old man at the front door.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Tuesday.",
+            "why": "The written version says \"On Tuesday.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The worker gave the package to an old man.",
+            "why": "The written version does not mention the package.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It happened at the front door.",
+            "why": "The written version says \"at the front door.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Tuesday, I gave an old man a ride to the front door.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Tuesday.",
+            "why": "written says Tuesday",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The worker gave the package to an old man.",
+            "why": "written says gave a ride, not the package",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It happened at the front door.",
+            "why": "written says to the front door, not at the front door",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A39": {
+      "view": {
+        "reading": "Yesterday I had 30 boxes, and I delivered all of them before the afternoon.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened yesterday.",
+            "why": "The written version says \"Yesterday\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker had thirty packages.",
+            "why": "The written version says \"boxes\" instead of \"packages\".",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker delivered all of the packages.",
+            "why": "The written version says \"delivered all of them\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The worker finished before five.",
+            "why": "The written version says \"before the afternoon\" instead of \"before five\".",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Yesterday I had 30 boxes, and I brought all of them before 5:00.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened yesterday.",
+            "why": "written says \"Yesterday\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker had thirty packages.",
+            "why": "\"30 boxes\" means the thirty packages",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker delivered all of the packages.",
+            "why": "\"brought all of them\" means delivered all packages",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The worker finished before five.",
+            "why": "written says \"before 5:00\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A40": {
+      "view": {
+        "reading": "I knocked and waited, but nothing happened. The door didn't open.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The worker knocked.",
+            "why": "The written version says \"I knocked\"; kept.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker waited three minutes.",
+            "why": "The written version says waited but does not mention three minutes; missing.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "Nobody opened the door.",
+            "why": "The written version says the door didn't open, so nobody opened it; kept.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "I knocked and waited a few minutes, but nobody came to open the door.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The worker knocked.",
+            "why": "The written version says \"I knocked.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker waited three minutes.",
+            "why": "The written version says \"a few minutes\" instead of \"three minutes.\"",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "Nobody opened the door.",
+            "why": "The written version says nobody came to open the door.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A41": {
+      "view": {
+        "reading": "I'm not taking a van home. I might have parked it behind the store.",
+        "facts": [
+          {
+            "kind": "not",
+            "fact": "The worker did not take the van home.",
+            "why": "The written version says the worker is not taking a van home.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The worker parked the van behind the store.",
+            "why": "The written version only says he might have parked it, not that he parked it.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "I'm not taking the van home. I'm going to park it behind the store.",
+        "facts": [
+          {
+            "kind": "not",
+            "fact": "The worker did not take the van home.",
+            "why": "The written version says the worker is not taking the van home, which matches the fact aside from tense.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The worker parked the van behind the store.",
+            "why": "The written version says the worker is going to park it behind the store, putting the past event in the future.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A42": {
+      "view": {
+        "reading": "On Friday, a woman at school pressed my boss, and after that she lost her.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The paper was signed on Friday.",
+            "why": "The written version does not mention a paper being signed, only that something happened on Friday.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "A woman signed the paper.",
+            "why": "The written version says a woman pressed the boss, not that she signed the paper.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The boss lost the paper.",
+            "why": "The written version says she lost her, not that the boss lost the paper.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Friday, a woman at school, my boss, lost her after that.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The paper was signed on Friday.",
+            "why": "The written version does not mention the paper being signed on Friday.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "A woman signed the paper.",
+            "why": "The written version says a woman lost someone, not that she signed the paper.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The boss lost the paper.",
+            "why": "The written version says the boss lost her, not the paper.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A43": {
+      "view": {
+        "reading": "On Monday, Mrs. Green watched the class for me while I was gone for two minutes.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Monday.",
+            "why": "The written version says it happened on Monday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Mrs. Green watched the class.",
+            "why": "The written version says Mrs. Green watched the class.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker was gone two minutes.",
+            "why": "The written version says the worker was gone for two minutes.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Monday, Mrs. Green watched my class for me while I was gone for two minutes.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Monday.",
+            "why": "The written version says \"On Monday.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Mrs. Green watched the class.",
+            "why": "The written version says \"Mrs. Green watched my class.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker was gone two minutes.",
+            "why": "The written version says \"while I was gone for two minutes.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A44": {
+      "view": {
+        "reading": "No one told me about the practice emails that went to my old address.",
+        "facts": [
+          {
+            "kind": "not",
+            "fact": "Nobody told the worker about the training.",
+            "why": "written says no one told about practice emails, not training",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The email went to the worker's old address.",
+            "why": "written says multiple practice emails went to old address, not the email",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "No one told me about practice emails going to my old address.",
+        "facts": [
+          {
+            "kind": "not",
+            "fact": "Nobody told the worker about the training.",
+            "why": "written says no one told about practice emails, not training",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The email went to the worker's old address.",
+            "why": "written says practice emails going to old address, not the email went",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A45": {
+      "view": {
+        "reading": "Last night, I locked the gym at eight o'clock. The boss opened it again.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened last night.",
+            "why": "The written version says \"Last night\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The worker locked the gym at eight.",
+            "why": "The written version says \"I locked the gym at eight o'clock\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The place was the gym.",
+            "why": "The written version says \"gym\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The coach opened the gym again.",
+            "why": "The written version says \"boss\" instead of \"coach\"",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Last night, I locked up the gym at 8 o'clock. The boss opened it again.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened last night.",
+            "why": "The written version says it happened last night.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The worker locked the gym at eight.",
+            "why": "The written version says the worker locked the gym at eight.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The place was the gym.",
+            "why": "The written version says the place was the gym.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The coach opened the gym again.",
+            "why": "The written version says the boss opened it, not the coach.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A46": {
+      "view": {
+        "reading": "Yesterday, I put 60 chairs in the library.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened yesterday.",
+            "why": "The written version says it happened yesterday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker put out sixty chairs.",
+            "why": "The written version says the worker put 60 chairs.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The worker put the chairs in the library.",
+            "why": "The written version says the chairs were put in the library.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The parents went to the gym.",
+            "why": "The written version does not mention the parents or the gym.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Yesterday I put 60 chairs in the library.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened yesterday.",
+            "why": "The written version says \"Yesterday\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker put out sixty chairs.",
+            "why": "The written version says \"put 60 chairs\"; \"sixty\" and \"60\" are the same number.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The worker put the chairs in the library.",
+            "why": "The written version says \"in the library\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The parents went to the gym.",
+            "why": "The written version does not mention the parents or the gym.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A47": {
+      "view": {
+        "reading": "This morning, Dad showed me his badge in front of the house.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened this morning.",
+            "why": "The written version says \"This morning.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The person with the badge was the father.",
+            "why": "\"Dad\" means the father.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The father showed his badge.",
+            "why": "It says Dad showed me his badge.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It happened at the front desk.",
+            "why": "It says \"in front of the house,\" not the front desk.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "This morning, my father showed me his police badge in front of the house.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened this morning.",
+            "why": "The written version says this morning.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The person with the badge was the father.",
+            "why": "The written version says my father had the badge.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The father showed his badge.",
+            "why": "The written version says the father showed his police badge.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It happened at the front desk.",
+            "why": "The written version says in front of the house, not at the front desk.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A48": {
+      "view": {
+        "reading": "In September, I asked for a text message because I couldn't hear.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The worker asked in September.",
+            "why": "The written version says the asking happened in September.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker asked for text messages.",
+            "why": "The written version says one text message, not text messages.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker cannot hear a radio.",
+            "why": "The written version says the worker could not hear, but does not mention a radio.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "In September, I asked for a text message because I couldn't hear.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The worker asked in September.",
+            "why": "The written version says the asking happened in September.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker asked for text messages.",
+            "why": "The written version says a text message, not text messages.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker cannot hear a radio.",
+            "why": "The written version says couldn't hear but does not mention a radio.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A49": {
+      "view": {
+        "reading": "On Sunday, I cleaned the outside room by myself. My partner didn't come to work.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Sunday.",
+            "why": "The written version says \"On Sunday.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker cleaned fourteen rooms.",
+            "why": "The written version says \"the outside room,\" not fourteen rooms.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The person missing was the worker's partner.",
+            "why": "The written version says \"My partner didn't come to work,\" identifying the partner as the missing person.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The partner did not come to work.",
+            "why": "The written version says \"My partner didn't come to work.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Sunday, I cleaned the front room by myself. My partner didn't come to work.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Sunday.",
+            "why": "The written version says \"On Sunday\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker cleaned fourteen rooms.",
+            "why": "The written version says \"the front room\" (one room), not fourteen rooms.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The person missing was the worker's partner.",
+            "why": "The written version says \"My partner didn't come to work\", so the missing person is the partner.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The partner did not come to work.",
+            "why": "The written version says \"My partner didn't come to work.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A50": {
+      "view": {
+        "reading": "I didn't take the ten dollars that was on the table for me.",
+        "facts": [
+          {
+            "kind": "not",
+            "fact": "The worker did not take money.",
+            "why": "The written version says \"I didn't take the ten dollars,\" so it says the worker did not take money.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The guest left the money for the worker.",
+            "why": "The written version does not mention the guest leaving the money.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The guest left ten dollars.",
+            "why": "The written version mentions ten dollars but does not say the guest left it.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The money was on the table.",
+            "why": "The written version says the ten dollars was on the table.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "I didn't take the money that the visitor left on the table for me.",
+        "facts": [
+          {
+            "kind": "not",
+            "fact": "The worker did not take money.",
+            "why": "Written says \"I didn't take the money\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The guest left the money for the worker.",
+            "why": "Written says the visitor left it for me, conveying the guest left it for the worker",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The guest left ten dollars.",
+            "why": "Written only says \"the money\", not ten dollars",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The money was on the table.",
+            "why": "Written says it was left \"on the table\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A51": {
+      "gaze": {
+        "reading": "The visitor said, \"I'm not coming in. I'll leave the nice sheets outside the door.\"",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The guest spoke to the worker.",
+            "why": "The written version says the visitor said something but does not say they spoke to the worker.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The guest told the worker not to come in.",
+            "why": "The written version says the visitor said they themselves were not coming in, not that they told the worker not to come in.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker left clean sheets.",
+            "why": "The written version says the visitor would leave the sheets, not the worker.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The sheets were left outside the door.",
+            "why": "The written version says the sheets will be left outside the door, not that they were left.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "The visitor said, \"I'm not coming in. Leave the clean sheets outside the door.\"",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The guest spoke to the worker.",
+            "why": "The written version says the visitor said something but does not say the guest spoke to the worker.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The guest told the worker not to come in.",
+            "why": "The written version says the visitor is not coming in, not that the guest told the worker not to come in.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker left clean sheets.",
+            "why": "The written version only instructs to leave clean sheets, not that the worker left them.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The sheets were left outside the door.",
+            "why": "The written version only instructs to leave sheets outside the door, not that they were left there.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A52": {
+      "gaze": {
+        "reading": "My uniform is in the wash, so my boss gave me a black shirt.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Thursday.",
+            "why": "No day is mentioned in the written version.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The uniform was in the wash.",
+            "why": "It says the uniform is in the wash; tense difference is ignored.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The boss gave the worker a shirt.",
+            "why": "It says the boss gave me a shirt.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The shirt was black.",
+            "why": "It says the shirt was black.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Because my uniform was in the wash, my boss gave me a black shirt.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Thursday.",
+            "why": "The written version does not mention Thursday.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The uniform was in the wash.",
+            "why": "It says the uniform was in the wash.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The boss gave the worker a shirt.",
+            "why": "It says the boss gave a shirt.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The shirt was black.",
+            "why": "It says the shirt was black.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A53": {
+      "view": {
+        "reading": "I helped a different guest, Sami, and then helped him after a minute.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The worker was helping a different guest.",
+            "why": "The written version says the worker helped a different guest.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Amy helped the guest who was waiting.",
+            "why": "The written version says the worker, not Amy, helped him.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The guest got help after one minute.",
+            "why": "The written version says he was helped after a minute.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "I helped a different guest, and then Sami helped him after a while.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The worker was helping a different guest.",
+            "why": "The written version says the worker helped a different guest.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Amy helped the guest who was waiting.",
+            "why": "The written version says Sami helped, not Amy.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The guest got help after one minute.",
+            "why": "The written version says after a while, not one minute.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A54": {
+      "gaze": {
+        "reading": "Last Saturday, I put the keys in the top drawer, and three people used the car.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened last Saturday.",
+            "why": "The written version says it happened last Saturday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker put the key away.",
+            "why": "The written version says keys (plural), not the key.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The key went in the top drawer.",
+            "why": "The written version says keys went in the top drawer, not the key.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Three people use the drawer.",
+            "why": "The written version says three people used the car, not the drawer.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Last Saturday, I put the keys in the top drawer, and three people used the car.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened last Saturday.",
+            "why": "The written version says \"Last Saturday,\" matching the fact.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker put the key away.",
+            "why": "The written version says \"keys\" (plural), not \"the key\" (singular).",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The key went in the top drawer.",
+            "why": "The written version says \"keys\" (plural) went in the drawer, not \"the key.\"",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Three people use the drawer.",
+            "why": "The written version says they used the car, not the drawer.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A55": {
+      "view": {
+        "reading": "In the trees, the leaves changed. No one told me about the change.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The lids changed at noon.",
+            "why": "The written version says leaves changed, not lids, and does not mention noon.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The lids changed.",
+            "why": "The written version says leaves changed, not lids.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "Nobody told the worker about the change.",
+            "why": "The written version says no one told me about the change, which matches the worker not being told.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "In the trees, the leaves change, and no one tells me about the change.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "The lids changed at noon.",
+            "why": "The written version says the leaves changed, not the lids, and gives no time of noon.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The lids changed.",
+            "why": "The written version says the leaves changed, not the lids.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "Nobody told the worker about the change.",
+            "why": "The written version says no one tells me about the change.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A56": {
+      "view": {
+        "reading": "On Tuesday, James covered my desk, and I went to get more space.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Tuesday.",
+            "why": "The written version says it happened on Tuesday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "James covered the worker's table.",
+            "why": "The written version says James covered a desk, not a table.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker went to get more tape.",
+            "why": "The written version says the worker went to get more space, not tape.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Tuesday, James covered my desk, and I went to get more space.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Tuesday.",
+            "why": "The written version says Tuesday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "James covered the worker's table.",
+            "why": "The written version says desk, not table.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker went to get more tape.",
+            "why": "The written version says space, not tape.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A57": {
+      "view": {
+        "reading": "This morning, Daniel asked me where the package we were looking for was.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened this morning.",
+            "why": "The written version says \"This morning.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Daniel asked the worker a question.",
+            "why": "The written version says Daniel asked \"me\" a question.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Daniel asked where the boxes were.",
+            "why": "The written version says \"package,\" not \"boxes.\"",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "They signed for one minute.",
+            "why": "The written version does not mention signing or one minute.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "This morning, Daniel asked me where the package we were looking for was.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened this morning.",
+            "why": "The written version says \"This morning.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Daniel asked the worker a question.",
+            "why": "The written version says Daniel asked the worker a question.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Daniel asked where the boxes were.",
+            "why": "The written version says \"the package we were looking for,\" not \"the boxes.\"",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "They signed for one minute.",
+            "why": "The written version does not mention signing or one minute.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A58": {
+      "view": {
+        "reading": "Last week, I packed 22 boxes. The goal is 150.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened last week.",
+            "why": "The written version says \"Last week\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker packed two hundred boxes a day.",
+            "why": "The written version says 22 boxes, not two hundred boxes a day.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The goal was one hundred fifty boxes.",
+            "why": "The written version says the goal is 150, which is one hundred fifty; tense alone does not matter.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Last week, I packed 22 boxes, with a goal of 150.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened last week.",
+            "why": "The written version says \"Last week\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker packed two hundred boxes a day.",
+            "why": "The written version says 22 boxes, not two hundred boxes a day.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The goal was one hundred fifty boxes.",
+            "why": "The written version says a goal of 150, which is one hundred fifty.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A59": {
+      "gaze": {
+        "reading": "Yesterday, I took one break at 10. I didn't take a second break.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened yesterday.",
+            "why": "The written version says \"Yesterday\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The break was at ten.",
+            "why": "The written version says \"at 10\", same as ten",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker took one break.",
+            "why": "The written version says \"took one break\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker did not take a second break.",
+            "why": "The written version says \"didn't take a second break\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Yesterday I took one break at ten. I didn't take a second break.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened yesterday.",
+            "why": "The written version says it happened yesterday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The break was at ten.",
+            "why": "The written version says the break was at ten.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The worker took one break.",
+            "why": "The written version says the worker took one break.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The worker did not take a second break.",
+            "why": "The written version says the worker did not take a second break.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "A60": {
+      "view": {
+        "reading": "On Monday, the clock wasn't working, so I wrote my time on paper and gave it to Rosa.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Friday.",
+            "why": "Written says Monday, not Friday.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The clock was not working.",
+            "why": "Written says the clock wasn't working.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker wrote the time on paper.",
+            "why": "Written says I wrote my time on paper.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Rosa signed the paper.",
+            "why": "Written only says gave it to Rosa, not that she signed.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Monday, the clock didn't work, so I wrote my time on a piece of paper and gave it to Rosa.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It happened on Friday.",
+            "why": "The written version says Monday, not Friday.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The clock was not working.",
+            "why": "The written version says the clock didn't work.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The worker wrote the time on paper.",
+            "why": "The written version says the worker wrote the time on paper.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Rosa signed the paper.",
+            "why": "The written version only says the paper was given to Rosa, not that she signed it.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    }
+  }
+}

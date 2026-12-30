@@ -1,0 +1,103 @@
+{
+  "id": "A01",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655777,
+    "created_at": 1798655769,
+    "error": null,
+    "id": "slggen_e8dda342e46646c691e3f0213c128dee",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4,
+      "expires_at": 1798659378,
+      "file_id": "file_9eb951ad8723451db6bffbbc463272f6",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4,
+        "id": "seg_6527a7496da94ba7aae82e3a5a0f152d",
+        "start": 0,
+        "text": "On Tuesday, I told my boss I needed ten minutes. He said okay."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655769,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4
+    }
+  },
+  "view": {
+    "text": "On Tuesday, I saw my boss and I needed 10 minutes.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655800,
+      "confidence": 0.9920890997966776,
+      "created_at": 1798655783,
+      "error": null,
+      "id": "slrtx_2fa650102b3b42bfae679f60d1ae93a1",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.067,
+          "id": "seg_cbb812a79c6c49a787be600151cf9b49",
+          "start": 0.3,
+          "text": "On Tuesday, I saw my boss and I needed 10 minutes."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655783,
+      "status": "completed",
+      "text": "On Tuesday, I saw my boss and I needed 10 minutes.",
+      "usage": {
+        "input_seconds": 4
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Tuesday, I called my boss and said, \"I need 10 minutes.\"",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655801,
+      "confidence": 0.9809757998018668,
+      "created_at": 1798655783,
+      "error": null,
+      "id": "slrtx_99a0c23c8d814303818888b3d0f31bf7",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4,
+          "id": "seg_4e2a4c3de4cf4fefb8de59cb0da253ab",
+          "start": 0,
+          "text": "On Tuesday, I called my boss and said, \"I need 10 minutes.\""
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655784,
+      "status": "completed",
+      "text": "On Tuesday, I called my boss and said, \"I need 10 minutes.\"",
+      "usage": {
+        "input_seconds": 4
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "saw my boss and I needed 10 minutes.",
+    "secondPart": "called my boss and said, \"I need 10 minutes.\"",
+    "names": []
+  }
+}

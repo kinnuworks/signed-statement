@@ -1,0 +1,103 @@
+{
+  "id": "A48",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656237,
+    "created_at": 1798656203,
+    "error": null,
+    "id": "slggen_1501e8e275dd4000bde858418f83711a",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 5.1,
+      "expires_at": 1798659837,
+      "file_id": "file_0dca03ca05b34760a2a76f567d2699f6",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 5.1,
+        "id": "seg_dd3e126d2c9b4b5e832805bd70474b3b",
+        "start": 0,
+        "text": "In September, I asked for text messages. I can't hear a radio."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656231,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 5.1
+    }
+  },
+  "view": {
+    "text": "In September, I asked for a text message because I couldn't hear.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656265,
+      "confidence": 0.9728457497876972,
+      "created_at": 1798656243,
+      "error": null,
+      "id": "slrtx_70b7c0f481f346279dae7de3b638f261",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.533,
+          "id": "seg_f4f4a76cbb42410f8f44e02b8e23f907",
+          "start": 0.3,
+          "text": "In September, I asked for a text message because I couldn't hear."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656248,
+      "status": "completed",
+      "text": "In September, I asked for a text message because I couldn't hear.",
+      "usage": {
+        "input_seconds": 5.1
+      }
+    }
+  },
+  "gaze": {
+    "text": "In September, I asked for a text message because I couldn't hear.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656272,
+      "confidence": 0.9728457497876972,
+      "created_at": 1798656244,
+      "error": null,
+      "id": "slrtx_1c433797dfef4161b300c9690f4f4df8",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.533,
+          "id": "seg_8bb5a60a46a84667ac7d5b53a9409bca",
+          "start": 0.3,
+          "text": "In September, I asked for a text message because I couldn't hear."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656254,
+      "status": "completed",
+      "text": "In September, I asked for a text message because I couldn't hear.",
+      "usage": {
+        "input_seconds": 5.1
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

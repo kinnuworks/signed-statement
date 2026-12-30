@@ -1,0 +1,23 @@
+{
+  "id": "W04",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "You did not clean the third floor on 17 June",
+      "start": 130,
+      "toYou": "you did not clean the third floor on 17 June"
+    },
+    {
+      "id": "c2",
+      "text": "You left your cart in front of the elevator overnight",
+      "start": 177,
+      "toYou": "you left your cart in front of the elevator overnight"
+    },
+    {
+      "id": "c3",
+      "text": "You did not sign the cleaning sheet on 17, 18 or 19 June",
+      "start": 233,
+      "toYou": "you did not sign the cleaning sheet on 17, 18 or 19 June"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "W08",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On 14 September you left a parcel in the rain at 60 Mill Lane.",
+      "start": 123,
+      "toYou": "you left a parcel in the rain at 60 Mill Lane on 14 September."
+    },
+    {
+      "id": "c2",
+      "text": "On 15 September you marked six parcels as delivered when they were still in the van.",
+      "start": 186,
+      "toYou": "you marked six parcels as delivered when they were still in the van on 15 September."
+    }
+  ]
+}

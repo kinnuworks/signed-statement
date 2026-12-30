@@ -1,0 +1,109 @@
+{
+  "id": "A14",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655895,
+    "created_at": 1798655875,
+    "error": null,
+    "id": "slggen_7c75fb252fa9408481f27211db5fb89c",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.675,
+      "expires_at": 1798659495,
+      "file_id": "file_f5955cef207044ba9efa09508b9190e7",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.675,
+        "id": "seg_505742bd22d64b228b32805b939a300f",
+        "start": 0,
+        "text": "On Monday, we had no labels. I asked the chef for more two times."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655889,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.675
+    }
+  },
+  "view": {
+    "text": "On Monday we had no labels, and I asked the cook more than two times.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655928,
+      "confidence": 0.9961336890595802,
+      "created_at": 1798655901,
+      "error": null,
+      "id": "slrtx_ea1b30f784ac49e0ba6cb49fa98e0aec",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.533,
+          "id": "seg_9488ca299c514eecb4eeb25285200914",
+          "start": 0.3,
+          "text": "On Monday we had no labels, and I asked the cook more than two times."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655910,
+      "status": "completed",
+      "text": "On Monday we had no labels, and I asked the cook more than two times.",
+      "usage": {
+        "input_seconds": 4.667
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Monday, we had no labels. I asked the cook for more twice.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655932,
+      "confidence": 0.9890077941214211,
+      "created_at": 1798655901,
+      "error": null,
+      "id": "slrtx_33b758b0e859441f9ba1d1e57df187c7",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.133,
+          "id": "seg_b2ce4c54000445e99b5cba9cb7606007",
+          "start": 0.3,
+          "text": "On Monday, we had no labels."
+        },
+        {
+          "end": 4.533,
+          "id": "seg_568a86ca2836422da3980fc4a0ea31e7",
+          "start": 2.3,
+          "text": "I asked the cook for more twice."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655914,
+      "status": "completed",
+      "text": "On Monday, we had no labels. I asked the cook for more twice.",
+      "usage": {
+        "input_seconds": 4.667
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "more than two times",
+    "secondPart": "twice",
+    "names": []
+  }
+}

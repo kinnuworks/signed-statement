@@ -1,0 +1,109 @@
+{
+  "id": "A27",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656026,
+    "created_at": 1798656007,
+    "error": null,
+    "id": "slggen_ad7a33d4f88942ebb9ee4540f1aa6574",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.375,
+      "expires_at": 1798659627,
+      "file_id": "file_c10e848c5fca4619b4fa2e27c8740636",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.375,
+        "id": "seg_69c583a9802a49f58d0e6efc1087b3ca",
+        "start": 0,
+        "text": "On Thursday, my boss had the only key. He came at nine thirty."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656021,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.375
+    }
+  },
+  "gaze": {
+    "text": "My boss only has one key, and he comes in at 9:30.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656062,
+      "confidence": 0.9906474988482604,
+      "created_at": 1798656037,
+      "error": null,
+      "id": "slrtx_0b78f27e834149c1941807bcb5e2cac5",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.267,
+          "id": "seg_37d1750dcc5f4cc89740ea9ac86cbb70",
+          "start": 0.3,
+          "text": "My boss only has one key, and he comes in at 9:30."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656045,
+      "status": "completed",
+      "text": "My boss only has one key, and he comes in at 9:30.",
+      "usage": {
+        "input_seconds": 4.367
+      }
+    }
+  },
+  "view": {
+    "text": "On Sunday, my boss had only one key. He came at 9:30.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656063,
+      "confidence": 0.9935810303679072,
+      "created_at": 1798656037,
+      "error": null,
+      "id": "slrtx_b07d88b9c0874e8b925ccc3bbb070fdf",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.933,
+          "id": "seg_47ceea76631343ddbf2f9f07725cd534",
+          "start": 0.3,
+          "text": "On Sunday, my boss had only one key."
+        },
+        {
+          "end": 4.267,
+          "id": "seg_424cafde20d84b87bfb6a55776bad436",
+          "start": 3.1,
+          "text": "He came at 9:30."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656047,
+      "status": "completed",
+      "text": "On Sunday, my boss had only one key. He came at 9:30.",
+      "usage": {
+        "input_seconds": 4.367
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "On Sunday",
+    "secondPart": "",
+    "names": []
+  }
+}

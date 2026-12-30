@@ -1,0 +1,103 @@
+{
+  "id": "A52",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656280,
+    "created_at": 1798656257,
+    "error": null,
+    "id": "slggen_2f163a26e8cd4a638b2be3e8c76e88ae",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.375,
+      "expires_at": 1798659882,
+      "file_id": "file_671b33d71d0a407ba80976b5d06ea685",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.375,
+        "id": "seg_6361bf466123416aa0e5283decc196d2",
+        "start": 0,
+        "text": "On Thursday, my uniform was in the wash. My boss gave me a black shirt."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656275,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.375
+    }
+  },
+  "view": {
+    "text": "Because my uniform was in the wash, my boss gave me a black shirt.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656309,
+      "confidence": 0.994645569069751,
+      "created_at": 1798656287,
+      "error": null,
+      "id": "slrtx_cc9fa8607ffa476b8fb83bee932b821c",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.267,
+          "id": "seg_c26eaa67daf04fdc80ff225007767b2f",
+          "start": 0.3,
+          "text": "Because my uniform was in the wash, my boss gave me a black shirt."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656292,
+      "status": "completed",
+      "text": "Because my uniform was in the wash, my boss gave me a black shirt.",
+      "usage": {
+        "input_seconds": 4.367
+      }
+    }
+  },
+  "gaze": {
+    "text": "My uniform is in the wash, so my boss gave me a black shirt.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656309,
+      "confidence": 0.9924100403145356,
+      "created_at": 1798656287,
+      "error": null,
+      "id": "slrtx_feef876c4635497c9bfba81ed30591e7",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.267,
+          "id": "seg_a6959e747ce946d3b2eadb038023a796",
+          "start": 0.3,
+          "text": "My uniform is in the wash, so my boss gave me a black shirt."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656293,
+      "status": "completed",
+      "text": "My uniform is in the wash, so my boss gave me a black shirt.",
+      "usage": {
+        "input_seconds": 4.367
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

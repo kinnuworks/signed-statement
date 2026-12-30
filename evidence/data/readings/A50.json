@@ -1,0 +1,103 @@
+{
+  "id": "A50",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656248,
+    "created_at": 1798656220,
+    "error": null,
+    "id": "slggen_94260026043b4658b89545b5e0d6d3be",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 3.975,
+      "expires_at": 1798659848,
+      "file_id": "file_a83c69e197544a42806f64cbdbf6f52d",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 3.975,
+        "id": "seg_24f2a9e9b5b74c7b80547064ac61f741",
+        "start": 0,
+        "text": "I did not take money. The guest left ten dollars on the table for me."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656243,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 3.975
+    }
+  },
+  "view": {
+    "text": "I didn't take the ten dollars that was on the table for me.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656281,
+      "confidence": 0.8700251850949322,
+      "created_at": 1798656251,
+      "error": null,
+      "id": "slrtx_1ec16abd9e6048a9b3a9d60df39186b9",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.867,
+          "id": "seg_cd475029a37a4a729d109634485dda20",
+          "start": 0.3,
+          "text": "I didn't take the ten dollars that was on the table for me."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656266,
+      "status": "completed",
+      "text": "I didn't take the ten dollars that was on the table for me.",
+      "usage": {
+        "input_seconds": 3.967
+      }
+    }
+  },
+  "gaze": {
+    "text": "I didn't take the money that the visitor left on the table for me.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656288,
+      "confidence": 0.978434346620656,
+      "created_at": 1798656251,
+      "error": null,
+      "id": "slrtx_efc9b77c46594a22855f29e79c586f39",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.867,
+          "id": "seg_b9894fd930ba4be9b1afcb97f1da463e",
+          "start": 0.3,
+          "text": "I didn't take the money that the visitor left on the table for me."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656272,
+      "status": "completed",
+      "text": "I didn't take the money that the visitor left on the table for me.",
+      "usage": {
+        "input_seconds": 3.967
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "ten dollars that was",
+    "secondPart": "money that the visitor left",
+    "names": []
+  }
+}

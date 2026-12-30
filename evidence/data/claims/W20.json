@@ -1,0 +1,23 @@
+{
+  "id": "W20",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "At 6:10 PM you walked out of the stockroom while I was talking to you.",
+      "start": 102,
+      "toYou": "you walked out of the stockroom at 6:10 PM"
+    },
+    {
+      "id": "c2",
+      "text": "I called your name and you refused to come back.",
+      "start": 173,
+      "toYou": "you refused to come back after your boss called your name"
+    },
+    {
+      "id": "c3",
+      "text": "The next day you did not come to the meeting that I had set for 10 AM.",
+      "start": 222,
+      "toYou": "you did not come to the meeting your boss had set for 10 AM the next day"
+    }
+  ]
+}

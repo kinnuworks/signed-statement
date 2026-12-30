@@ -1,0 +1,35 @@
+{
+  "id": "W15",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "You gave a guest the key to the wrong room on 29 December",
+      "start": 227,
+      "toYou": "you gave a guest the key to the wrong room on 29 December"
+    },
+    {
+      "id": "c2",
+      "text": "You left the front desk empty for thirty minutes on 31 December",
+      "start": 287,
+      "toYou": "you left the front desk empty for thirty minutes on 31 December"
+    },
+    {
+      "id": "c3",
+      "text": "You ignored a guest who asked you for help",
+      "start": 353,
+      "toYou": "you ignored a guest who asked you for help"
+    },
+    {
+      "id": "c4",
+      "text": "You did not write down two late arrivals",
+      "start": 398,
+      "toYou": "you did not write down two late arrivals"
+    },
+    {
+      "id": "c5",
+      "text": "You wore a jacket that is not part of the uniform",
+      "start": 441,
+      "toYou": "you wore a jacket that is not part of the uniform"
+    }
+  ]
+}

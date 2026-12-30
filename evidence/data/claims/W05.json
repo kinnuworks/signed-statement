@@ -1,0 +1,23 @@
+{
+  "id": "W05",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "You went on your break at the busiest time without asking me",
+      "start": 246,
+      "toYou": "you went on your break at the busiest time without asking your boss"
+    },
+    {
+      "id": "c2",
+      "text": "you argued with a customer about a return",
+      "start": 387,
+      "toYou": "you argued with a customer about a return"
+    },
+    {
+      "id": "c3",
+      "text": "she wrote to the owner about it",
+      "start": 434,
+      "toYou": "you had a customer write to the owner about it"
+    }
+  ]
+}

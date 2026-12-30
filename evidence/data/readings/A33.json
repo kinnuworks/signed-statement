@@ -1,0 +1,103 @@
+{
+  "id": "A33",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656085,
+    "created_at": 1798656065,
+    "error": null,
+    "id": "slggen_1b54d72d22d24e65bd8655841e7ec98a",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.3,
+      "expires_at": 1798659686,
+      "file_id": "file_3388958bd256495c9f04ae62efcfee5d",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.3,
+        "id": "seg_9cba26c24f614a6884b8c47133877c72",
+        "start": 0,
+        "text": "My boss told me the deadline was June tenth. I finished on June ninth."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656079,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.3
+    }
+  },
+  "view": {
+    "text": "My boss told me the deadline is June 10th, and I'm done on June 9th.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656113,
+      "confidence": 0.9681952234858164,
+      "created_at": 1798656090,
+      "error": null,
+      "id": "slrtx_7fbf4a198a9544e5aec7a5bec2646813",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.133,
+          "id": "seg_6fba7007a4fa44ecb1772afe325944a7",
+          "start": 0.3,
+          "text": "My boss told me the deadline is June 10th, and I'm done on June 9th."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656098,
+      "status": "completed",
+      "text": "My boss told me the deadline is June 10th, and I'm done on June 9th.",
+      "usage": {
+        "input_seconds": 4.3
+      }
+    }
+  },
+  "gaze": {
+    "text": "My boss told me the deadline is June 10th, and I'm done on June 9th.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656121,
+      "confidence": 0.9681952234858164,
+      "created_at": 1798656090,
+      "error": null,
+      "id": "slrtx_ae9ae2545d9743eeac840c680da1fe1f",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.133,
+          "id": "seg_86e8a675a4974f938b8900fe33767348",
+          "start": 0.3,
+          "text": "My boss told me the deadline is June 10th, and I'm done on June 9th."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656103,
+      "status": "completed",
+      "text": "My boss told me the deadline is June 10th, and I'm done on June 9th.",
+      "usage": {
+        "input_seconds": 4.3
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

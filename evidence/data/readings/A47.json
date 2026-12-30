@@ -1,0 +1,103 @@
+{
+  "id": "A47",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656222,
+    "created_at": 1798656202,
+    "error": null,
+    "id": "slggen_eff38a37c11740de990abf4081139589",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 3.75,
+      "expires_at": 1798659822,
+      "file_id": "file_d2fd885b98e6485a913c37ada480f846",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 3.75,
+        "id": "seg_6e1deca33c80461dbb62329035332af6",
+        "start": 0,
+        "text": "This morning, the father showed me his badge at the front desk."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656217,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 3.75
+    }
+  },
+  "view": {
+    "text": "This morning, Dad showed me his badge in front of the house.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656259,
+      "confidence": 0.9941738928491212,
+      "created_at": 1798656227,
+      "error": null,
+      "id": "slrtx_1261aebb043743f3b70a648395eca4cf",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.6,
+          "id": "seg_974a8b932a2949b18335c803de52b9c7",
+          "start": 0.3,
+          "text": "This morning, Dad showed me his badge in front of the house."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656245,
+      "status": "completed",
+      "text": "This morning, Dad showed me his badge in front of the house.",
+      "usage": {
+        "input_seconds": 3.767
+      }
+    }
+  },
+  "gaze": {
+    "text": "This morning, my father showed me his police badge in front of the house.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656262,
+      "confidence": 0.978762640806781,
+      "created_at": 1798656227,
+      "error": null,
+      "id": "slrtx_28d6a1ed59b94a3d861d9407a7cbe23e",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.6,
+          "id": "seg_ae8964123ecd40e48e3dc561223d7cf0",
+          "start": 0.3,
+          "text": "This morning, my father showed me his police badge in front of the house."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656247,
+      "status": "completed",
+      "text": "This morning, my father showed me his police badge in front of the house.",
+      "usage": {
+        "input_seconds": 3.767
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "badge",
+    "secondPart": "police badge",
+    "names": []
+  }
+}

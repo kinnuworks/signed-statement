@@ -1,0 +1,105 @@
+{
+  "id": "A57",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656342,
+    "created_at": 1798656302,
+    "error": null,
+    "id": "slggen_e4383a8598c84326b4d14fdf1a7dc7cd",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.6,
+      "expires_at": 1798659943,
+      "file_id": "file_741ee6beca3c43389744fb278e57a862",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.6,
+        "id": "seg_af776876bc0b43e885dd6798e906a36a",
+        "start": 0,
+        "text": "This morning, Daniel asked me where the boxes were. We signed for one minute."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656324,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.6
+    }
+  },
+  "view": {
+    "text": "This morning, Daniel asked me where the package we were looking for was.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656377,
+      "confidence": 0.9983694911922336,
+      "created_at": 1798656346,
+      "error": null,
+      "id": "slrtx_c47b24f187de44d9b2d315fa93a4bc85",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.533,
+          "id": "seg_bb215c09e67b485aaccc8c9898f0675c",
+          "start": 0.3,
+          "text": "This morning, Daniel asked me where the package we were looking for was."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656362,
+      "status": "completed",
+      "text": "This morning, Daniel asked me where the package we were looking for was.",
+      "usage": {
+        "input_seconds": 4.6
+      }
+    }
+  },
+  "gaze": {
+    "text": "This morning, Daniel asked me where the package we were looking for was.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656385,
+      "confidence": 0.9983694911922336,
+      "created_at": 1798656346,
+      "error": null,
+      "id": "slrtx_de7ee7f8fed940f59e5ebd02a822a224",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.533,
+          "id": "seg_cdf36c82492f46679eec4a74c1b6e7d0",
+          "start": 0.3,
+          "text": "This morning, Daniel asked me where the package we were looking for was."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656367,
+      "status": "completed",
+      "text": "This morning, Daniel asked me where the package we were looking for was.",
+      "usage": {
+        "input_seconds": 4.6
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": [
+      "Daniel"
+    ]
+  }
+}

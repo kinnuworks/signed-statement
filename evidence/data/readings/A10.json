@@ -1,0 +1,103 @@
+{
+  "id": "A10",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655844,
+    "created_at": 1798655823,
+    "error": null,
+    "id": "slggen_aa3b5be1c4cb4a02966f683c605130da",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.1,
+      "expires_at": 1798659446,
+      "file_id": "file_56d6afab6c9f4459b54b269ca7ab4bff",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.1,
+        "id": "seg_65408bc85e8b4cc4b75a3975aa71d7ad",
+        "start": 0,
+        "text": "This morning, my bus was late. I texted my boss at seven."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655837,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.1
+    }
+  },
+  "gaze": {
+    "text": "This morning my bus was late, so I texted my boss at eight.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655909,
+      "confidence": 0.9980966016574766,
+      "created_at": 1798655876,
+      "error": null,
+      "id": "slrtx_decdb1f5754045c7a635073fd675d8ae",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4,
+          "id": "seg_60efd99d63ad49deb6e802358f91e692",
+          "start": 0.3,
+          "text": "This morning my bus was late, so I texted my boss at eight."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655894,
+      "status": "completed",
+      "text": "This morning my bus was late, so I texted my boss at eight.",
+      "usage": {
+        "input_seconds": 4.1
+      }
+    }
+  },
+  "view": {
+    "text": "This morning my bus was late, so I texted my boss at 8:00.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655910,
+      "confidence": 0.9962405103083458,
+      "created_at": 1798655876,
+      "error": null,
+      "id": "slrtx_ed097af0800f4e9daa12fb496abda75c",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4,
+          "id": "seg_405f8825face443a98d18dcf5d65ca90",
+          "start": 0.3,
+          "text": "This morning my bus was late, so I texted my boss at 8:00."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655895,
+      "status": "completed",
+      "text": "This morning my bus was late, so I texted my boss at 8:00.",
+      "usage": {
+        "input_seconds": 4.1
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "8:00",
+    "secondPart": "eight",
+    "names": []
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "A34",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656089,
+    "created_at": 1798656068,
+    "error": null,
+    "id": "slggen_c13e4fb8a7aa4baf824b31938d21c810",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.2,
+      "expires_at": 1798659689,
+      "file_id": "file_8f8c5c00a84f4993a07088bde81c5214",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.2,
+        "id": "seg_c0690f0ba43f4f71bd167ed12ebf67e5",
+        "start": 0,
+        "text": "I sent the file to one person, my boss. I did not send it to the team."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656084,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.2
+    }
+  },
+  "view": {
+    "text": "I sent a file to my boss, but I didn't send it to the team.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656119,
+      "confidence": 0.9407696519660876,
+      "created_at": 1798656093,
+      "error": null,
+      "id": "slrtx_4351a17d0a3a4252b9f00173de0e39c1",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.133,
+          "id": "seg_dcf747d27a6742b89add3aee9b9dcb0d",
+          "start": 0.3,
+          "text": "I sent a file to my boss, but I didn't send it to the team."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656103,
+      "status": "completed",
+      "text": "I sent a file to my boss, but I didn't send it to the team.",
+      "usage": {
+        "input_seconds": 4.2
+      }
+    }
+  },
+  "gaze": {
+    "text": "I sent a file to my boss, but I didn't send it to the team.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656122,
+      "confidence": 0.9407696519660876,
+      "created_at": 1798656093,
+      "error": null,
+      "id": "slrtx_1c037642078d4d79931fed7ef93404bb",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.133,
+          "id": "seg_610dc3ca021a4ccda4aba7f40141d29f",
+          "start": 0.3,
+          "text": "I sent a file to my boss, but I didn't send it to the team."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656106,
+      "status": "completed",
+      "text": "I sent a file to my boss, but I didn't send it to the team.",
+      "usage": {
+        "input_seconds": 4.2
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

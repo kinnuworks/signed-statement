@@ -1,0 +1,17 @@
+{
+  "id": "W16",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In the team meeting on Thursday 16 April, you looked at your laptop and did not pay attention to the speaker.",
+      "start": 162,
+      "toYou": "you looked at your laptop in the team meeting on Thursday 16 April."
+    },
+    {
+      "id": "c2",
+      "text": "When the director asked you a question, you did not answer.",
+      "start": 272,
+      "toYou": "you did not answer when your boss asked you a question."
+    }
+  ]
+}

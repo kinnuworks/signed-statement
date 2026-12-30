@@ -1,0 +1,17 @@
+{
+  "id": "W17",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Last week I looked in the back room and you had thrown away returned items that should have gone back to the supplier.",
+      "start": 190,
+      "toYou": "you had thrown away returned items that should have gone back to the supplier last week."
+    },
+    {
+      "id": "c2",
+      "text": "And then I find out that you told the other staff that the new rules do not matter.",
+      "start": 394,
+      "toYou": "you told the other staff that the new rules do not matter."
+    }
+  ]
+}

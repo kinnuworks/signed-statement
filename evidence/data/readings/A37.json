@@ -1,0 +1,103 @@
+{
+  "id": "A37",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656120,
+    "created_at": 1798656101,
+    "error": null,
+    "id": "slggen_8334b0f5acd944c4b628ae9da92a8cd7",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.875,
+      "expires_at": 1798659721,
+      "file_id": "file_5b513f4f64c44e058053c98360d5c86b",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.875,
+        "id": "seg_ed7a42aac8624f94a2afd1d94ef0b05b",
+        "start": 0,
+        "text": "On Wednesday, traffic was bad. I brought the van back at seven, not nine."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656114,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.875
+    }
+  },
+  "view": {
+    "text": "On Wednesday, the traffic was bad, so I brought him back at 8:00 p.m.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656156,
+      "confidence": 0.9845444197766332,
+      "created_at": 1798656126,
+      "error": null,
+      "id": "slrtx_a636a8559dd145f1b9e2ae145a6c1729",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.867,
+          "id": "seg_4d8478e276414232977312ff0c5b9f77",
+          "start": 0,
+          "text": "On Wednesday, the traffic was bad, so I brought him back at 8:00 p.m."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656139,
+      "status": "completed",
+      "text": "On Wednesday, the traffic was bad, so I brought him back at 8:00 p.m.",
+      "usage": {
+        "input_seconds": 4.867
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Wednesday, the traffic was bad, so I brought the van back at 8:00.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656162,
+      "confidence": 0.9949134650047436,
+      "created_at": 1798656126,
+      "error": null,
+      "id": "slrtx_ca4672148bc1420bab241f8cc5a307fb",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.533,
+          "id": "seg_27b0b911d6a1447eb5d10c3d2fcd32a2",
+          "start": 0.3,
+          "text": "On Wednesday, the traffic was bad, so I brought the van back at 8:00."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656143,
+      "status": "completed",
+      "text": "On Wednesday, the traffic was bad, so I brought the van back at 8:00.",
+      "usage": {
+        "input_seconds": 4.867
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "him",
+    "secondPart": "the van",
+    "names": []
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "W07",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Employee ignored a direct instruction from the shift lead.",
+      "start": 278,
+      "toYou": "you ignored a direct instruction from your boss."
+    },
+    {
+      "id": "c2",
+      "text": "Employee walked away while the shift lead was speaking.",
+      "start": 337,
+      "toYou": "you walked away while your boss was speaking."
+    },
+    {
+      "id": "c3",
+      "text": "Employee returned from break fifteen minutes late.",
+      "start": 393,
+      "toYou": "you returned from break fifteen minutes late."
+    }
+  ]
+}

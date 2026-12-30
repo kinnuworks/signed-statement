@@ -1,0 +1,23 @@
+{
+  "id": "W14",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "in September you were late for work on five days.",
+      "start": 243,
+      "toYou": "you were late for work on five days in September."
+    },
+    {
+      "id": "c2",
+      "text": "On 24 September you left before the end of your shift without permission.",
+      "start": 293,
+      "toYou": "you left before the end of your shift without permission on 24 September."
+    },
+    {
+      "id": "c3",
+      "text": "On 25 September you told the cook that you had permission to leave when you did not.",
+      "start": 367,
+      "toYou": "you told the cook that you had permission to leave when you did not on 25 September."
+    }
+  ]
+}

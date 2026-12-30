@@ -1,0 +1,103 @@
+{
+  "id": "A22",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655965,
+    "created_at": 1798655949,
+    "error": null,
+    "id": "slggen_b77d95be77374b02b1e07de3ffd8b3f2",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.35,
+      "expires_at": 1798659565,
+      "file_id": "file_28b38d8260874c80ad85a6c43f5fa2c4",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.35,
+        "id": "seg_d45a106d14ca4fce8ecba50ef52a49a6",
+        "start": 0,
+        "text": "On Saturday, two other people used my register. The money was right before lunch."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655956,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.35
+    }
+  },
+  "view": {
+    "text": "On Saturday, two other people used my registered money right before.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655991,
+      "confidence": 0.9994865625365108,
+      "created_at": 1798655972,
+      "error": null,
+      "id": "slrtx_356cda1c4d55461b85e9e5879832e4cb",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.133,
+          "id": "seg_0d167cfa990e4c23a80ec87a25997e27",
+          "start": 0.3,
+          "text": "On Saturday, two other people used my registered money right before."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655972,
+      "status": "completed",
+      "text": "On Saturday, two other people used my registered money right before.",
+      "usage": {
+        "input_seconds": 4.367
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Saturday, two other people used my registration money right before.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655993,
+      "confidence": 0.9997137649360588,
+      "created_at": 1798655972,
+      "error": null,
+      "id": "slrtx_1ffbfe04c8144f85959c599605847498",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.133,
+          "id": "seg_b70323b6665a429cbe380de806e90b27",
+          "start": 0.3,
+          "text": "On Saturday, two other people used my registration money right before."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655972,
+      "status": "completed",
+      "text": "On Saturday, two other people used my registration money right before.",
+      "usage": {
+        "input_seconds": 4.367
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "registered money",
+    "secondPart": "registration money",
+    "names": []
+  }
+}

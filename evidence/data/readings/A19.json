@@ -1,0 +1,109 @@
+{
+  "id": "A19",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655946,
+    "created_at": 1798655923,
+    "error": null,
+    "id": "slggen_62072cc451494d778470017c03688ad2",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 3.75,
+      "expires_at": 1798659548,
+      "file_id": "file_63701d4d662f4f479041d5f49ea95024",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 3.75,
+        "id": "seg_5c1c51c7a6f14febbdbb629cda97aecf",
+        "start": 0,
+        "text": "At three o'clock, I was on my break. I sat for fifteen minutes."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655940,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 3.75
+    }
+  },
+  "view": {
+    "text": "At three o'clock, I take a break and sit for 15 minutes.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655971,
+      "confidence": 0.979081786668808,
+      "created_at": 1798655952,
+      "error": null,
+      "id": "slrtx_200b96b854754a96baae4eb449f0e7b2",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.6,
+          "id": "seg_00e68cb727734fff975b90f387f98b11",
+          "start": 0.3,
+          "text": "At three o'clock, I take a break and sit for 15 minutes."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655956,
+      "status": "completed",
+      "text": "At three o'clock, I take a break and sit for 15 minutes.",
+      "usage": {
+        "input_seconds": 3.767
+      }
+    }
+  },
+  "gaze": {
+    "text": "At 3 o'clock, I took my break. I sat for 15 minutes.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655982,
+      "confidence": 0.9777111896686428,
+      "created_at": 1798655952,
+      "error": null,
+      "id": "slrtx_e343f6ab127f47c59542c347a64ed786",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.4,
+          "id": "seg_325487eb28a849b8b4ccef75a748f29a",
+          "start": 0.3,
+          "text": "At 3 o'clock, I took my break."
+        },
+        {
+          "end": 3.6,
+          "id": "seg_fc024c5b395b4e318525d4e0835f478a",
+          "start": 2.567,
+          "text": "I sat for 15 minutes."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655965,
+      "status": "completed",
+      "text": "At 3 o'clock, I took my break. I sat for 15 minutes.",
+      "usage": {
+        "input_seconds": 3.767
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

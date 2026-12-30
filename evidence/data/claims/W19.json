@@ -1,0 +1,11 @@
+{
+  "id": "W19",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "You took a company van home on November 27 without permission.",
+      "start": 71,
+      "toYou": "you took a company van home on November 27 without permission."
+    }
+  ]
+}

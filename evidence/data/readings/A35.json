@@ -1,0 +1,103 @@
+{
+  "id": "A35",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656106,
+    "created_at": 1798656082,
+    "error": null,
+    "id": "slggen_c8120077040844168343e7b45894ca56",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.275,
+      "expires_at": 1798659707,
+      "file_id": "file_3edcc2645de843eba2f3c1d4f4812def",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.275,
+        "id": "seg_93eaeb2b354c48f489a18aa3ba897d2d",
+        "start": 0,
+        "text": "Last month, I went to five meetings. Only one meeting had an interpreter."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656097,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.275
+    }
+  },
+  "view": {
+    "text": "Last month, I went to a meeting in Boston, and there was only one interpreter.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656139,
+      "confidence": 0.8645070969585592,
+      "created_at": 1798656117,
+      "error": null,
+      "id": "slrtx_c380dc8a429544479c36b83d9feaded4",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.133,
+          "id": "seg_07d8f569e8de4f39b196501fca24b39d",
+          "start": 0.3,
+          "text": "Last month, I went to a meeting in Boston, and there was only one interpreter."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656122,
+      "status": "completed",
+      "text": "Last month, I went to a meeting in Boston, and there was only one interpreter.",
+      "usage": {
+        "input_seconds": 4.267
+      }
+    }
+  },
+  "gaze": {
+    "text": "Last month, I went to a meeting and there was only one interpreter.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656143,
+      "confidence": 0.8703414836164608,
+      "created_at": 1798656117,
+      "error": null,
+      "id": "slrtx_e0ab42e6d24149ef89a8a4b8dbef7e0b",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.133,
+          "id": "seg_07d060e70eab40ac9dd4c07787951f1c",
+          "start": 0.3,
+          "text": "Last month, I went to a meeting and there was only one interpreter."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656124,
+      "status": "completed",
+      "text": "Last month, I went to a meeting and there was only one interpreter.",
+      "usage": {
+        "input_seconds": 4.267
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "in Boston",
+    "secondPart": "",
+    "names": []
+  }
+}

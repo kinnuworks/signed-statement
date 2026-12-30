@@ -1,0 +1,103 @@
+{
+  "id": "A44",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656185,
+    "created_at": 1798656166,
+    "error": null,
+    "id": "slggen_21485d489a314daa9fe4b3c005a52f08",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 3.725,
+      "expires_at": 1798659786,
+      "file_id": "file_9940112f60564107bc2b64c974183379",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 3.725,
+        "id": "seg_6f3a381dd5f041cbbbfd5162919a21b0",
+        "start": 0,
+        "text": "Nobody told me about the training. The email went to my old address."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656180,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 3.725
+    }
+  },
+  "view": {
+    "text": "No one told me about the practice emails that went to my old address.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656217,
+      "confidence": 0.9890947901044088,
+      "created_at": 1798656192,
+      "error": null,
+      "id": "slrtx_21657ad87e9c4a9d8a342cd22666e107",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.6,
+          "id": "seg_1b52c6de249e4c65b4f588fe6fe2c997",
+          "start": 0.3,
+          "text": "No one told me about the practice emails that went to my old address."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656203,
+      "status": "completed",
+      "text": "No one told me about the practice emails that went to my old address.",
+      "usage": {
+        "input_seconds": 3.733
+      }
+    }
+  },
+  "gaze": {
+    "text": "No one told me about practice emails going to my old address.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656219,
+      "confidence": 0.9963438039816536,
+      "created_at": 1798656192,
+      "error": null,
+      "id": "slrtx_e721f46cab2a45e8a9b80b9289273df2",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.6,
+          "id": "seg_9c7dae8aa49342039d21e397eeeeafe9",
+          "start": 0.3,
+          "text": "No one told me about practice emails going to my old address."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656203,
+      "status": "completed",
+      "text": "No one told me about practice emails going to my old address.",
+      "usage": {
+        "input_seconds": 3.733
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

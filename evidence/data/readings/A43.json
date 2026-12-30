@@ -1,0 +1,117 @@
+{
+  "id": "A43",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656182,
+    "created_at": 1798656164,
+    "error": null,
+    "id": "slggen_098aa57f3ee54e9988a178bebd061a06",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.225,
+      "expires_at": 1798659783,
+      "file_id": "file_576cf69f2eb6445f87c0b39b332f52fa",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.225,
+        "id": "seg_807dc882f8ec4e7ba993a4fe95d969f2",
+        "start": 0,
+        "text": "On Monday, Mrs. Green watched the class for me. I was gone two minutes."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656177,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.225
+    }
+  },
+  "view": {
+    "text": "On Monday, Mrs. Green watched the class for me while I was gone for two minutes.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656215,
+      "confidence": 0.9908623142130212,
+      "created_at": 1798656188,
+      "error": null,
+      "id": "slrtx_c4e3dd1c76024825bb1b08c9d638f6f1",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 1.333,
+          "id": "seg_4a24be7dbbad42c0964aa158b382da7d",
+          "start": 0.3,
+          "text": "On Monday, Mrs."
+        },
+        {
+          "end": 4.133,
+          "id": "seg_09cc606cf16e492982f8ace9afac46f5",
+          "start": 1.5,
+          "text": "Green watched the class for me while I was gone for two minutes."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656199,
+      "status": "completed",
+      "text": "On Monday, Mrs. Green watched the class for me while I was gone for two minutes.",
+      "usage": {
+        "input_seconds": 4.233
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Monday, Mrs. Green watched my class for me while I was gone for two minutes.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656215,
+      "confidence": 0.9879368889167516,
+      "created_at": 1798656188,
+      "error": null,
+      "id": "slrtx_3740465082b34f7e818b50a33dc7d3cc",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 1.333,
+          "id": "seg_77ecdfdb71ca4cb6ae65ab695fa7af91",
+          "start": 0.3,
+          "text": "On Monday, Mrs."
+        },
+        {
+          "end": 4.133,
+          "id": "seg_0fd85c0df801408a9eaf23dd48f3afc4",
+          "start": 1.5,
+          "text": "Green watched my class for me while I was gone for two minutes."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656198,
+      "status": "completed",
+      "text": "On Monday, Mrs. Green watched my class for me while I was gone for two minutes.",
+      "usage": {
+        "input_seconds": 4.233
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "the class",
+    "secondPart": "my class",
+    "names": [
+      "Mrs. Green"
+    ]
+  }
+}

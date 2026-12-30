@@ -1,0 +1,109 @@
+{
+  "id": "A26",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656019,
+    "created_at": 1798655996,
+    "error": null,
+    "id": "slggen_ac87eec720214606b49495dc50f5e122",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 3.45,
+      "expires_at": 1798659619,
+      "file_id": "file_a6e4874127b1478e86d19f7aa8923678",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 3.45,
+        "id": "seg_bd9828bdc24e4f3b921ee8a45e5d8f86",
+        "start": 0,
+        "text": "I used my phone to type to a customer. I did not text my friends."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656015,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 3.45
+    }
+  },
+  "gaze": {
+    "text": "I use my phone for customer service. I don't text my friends.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656046,
+      "confidence": 0.8854339809580877,
+      "created_at": 1798656023,
+      "error": null,
+      "id": "slrtx_481015b218ed42328529357536c3e391",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.133,
+          "id": "seg_50a35dde21274e99a711f6e8b05bae5c",
+          "start": 0.3,
+          "text": "I use my phone for customer service."
+        },
+        {
+          "end": 3.333,
+          "id": "seg_0f2c9e601111479bb21c04708a82a06a",
+          "start": 2.3,
+          "text": "I don't text my friends."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656030,
+      "status": "completed",
+      "text": "I use my phone for customer service. I don't text my friends.",
+      "usage": {
+        "input_seconds": 3.467
+      }
+    }
+  },
+  "view": {
+    "text": "I use my phone to text my friends.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656047,
+      "confidence": 0.8572998521829905,
+      "created_at": 1798656023,
+      "error": null,
+      "id": "slrtx_2a41c45ce5c248d893195858fe8b6af5",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.333,
+          "id": "seg_f8ed673c31124c08bcb064b4bb8a6832",
+          "start": 0.3,
+          "text": "I use my phone to text my friends."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656034,
+      "status": "completed",
+      "text": "I use my phone to text my friends.",
+      "usage": {
+        "input_seconds": 3.467
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "to text my friends.",
+    "secondPart": "for customer service. I don't text my friends.",
+    "names": []
+  }
+}

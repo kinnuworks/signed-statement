@@ -1,0 +1,115 @@
+{
+  "id": "A06",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655774,
+    "created_at": 1798655769,
+    "error": null,
+    "id": "slggen_c12746d2f23c48dca38687fb0b741dfd",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.225,
+      "expires_at": 1798659376,
+      "file_id": "file_b971e0f2ff3a4f6abb423d854a1bdea2",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.225,
+        "id": "seg_4e5d29863a914c55b1dc12753a0e6772",
+        "start": 0,
+        "text": "I can't hear the speaker. Nobody wrote the announcement down for me."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655769,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.225
+    }
+  },
+  "view": {
+    "text": "I can't hear. None of the research has worked out for me.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655801,
+      "confidence": 0.9482307330804745,
+      "created_at": 1798655783,
+      "error": null,
+      "id": "slrtx_c411bb74386c4005807c8a303de84d72",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 1.2,
+          "id": "seg_5d7dd1cd449f477d8f88c8e3bc067aff",
+          "start": 0.3,
+          "text": "I can't hear."
+        },
+        {
+          "end": 4.133,
+          "id": "seg_7cb37be9f3c84617a87ded4b19c10f04",
+          "start": 1.9,
+          "text": "None of the research has worked out for me."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655783,
+      "status": "completed",
+      "text": "I can't hear. None of the research has worked out for me.",
+      "usage": {
+        "input_seconds": 4.233
+      }
+    }
+  },
+  "gaze": {
+    "text": "I can't hear yours. None of the research has been successful for me.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655801,
+      "confidence": 0.922203831674762,
+      "created_at": 1798655783,
+      "error": null,
+      "id": "slrtx_906ad8fc024f4437867538cf339f80d4",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 1.867,
+          "id": "seg_b970caf2d58845f3bdb38d1aae66cf8c",
+          "start": 0.3,
+          "text": "I can't hear yours."
+        },
+        {
+          "end": 4.133,
+          "id": "seg_d5dfa86c31674929b9338249c0adce3d",
+          "start": 2.033,
+          "text": "None of the research has been successful for me."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655783,
+      "status": "completed",
+      "text": "I can't hear yours. None of the research has been successful for me.",
+      "usage": {
+        "input_seconds": 4.233
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "I can't hear.",
+    "secondPart": "I can't hear yours.",
+    "names": []
+  }
+}

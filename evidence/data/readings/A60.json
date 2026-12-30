@@ -1,0 +1,105 @@
+{
+  "id": "A60",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656340,
+    "created_at": 1798656329,
+    "error": null,
+    "id": "slggen_bea5c767416a48cd8a023c8f5a182452",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 5.525,
+      "expires_at": 1798659940,
+      "file_id": "file_2fb7236283474dde8973bfb099d8d32a",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 5.525,
+        "id": "seg_0fda2d39c4cd43899147233ce22e3047",
+        "start": 0,
+        "text": "On Friday, the clock was not working. I wrote my time on paper, and Rosa signed it."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656334,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 5.525
+    }
+  },
+  "view": {
+    "text": "On Monday, the clock wasn't working, so I wrote my time on paper and gave it to Rosa.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656374,
+      "confidence": 0.9796242520699462,
+      "created_at": 1798656343,
+      "error": null,
+      "id": "slrtx_7506d78466d9411b9dd5c6a2692f67e6",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.8,
+          "id": "seg_b2d42b59453843eb88d3b2b08811f1a5",
+          "start": 0.3,
+          "text": "On Monday, the clock wasn't working, so I wrote my time on paper and gave it to Rosa."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656356,
+      "status": "completed",
+      "text": "On Monday, the clock wasn't working, so I wrote my time on paper and gave it to Rosa.",
+      "usage": {
+        "input_seconds": 5.533
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Monday, the clock didn't work, so I wrote my time on a piece of paper and gave it to Rosa.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656378,
+      "confidence": 0.9661319604911712,
+      "created_at": 1798656344,
+      "error": null,
+      "id": "slrtx_fdeb7a4582304881acb8560d03ba7af3",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.933,
+          "id": "seg_cae11c7090594857918383ce4a54092c",
+          "start": 0.3,
+          "text": "On Monday, the clock didn't work, so I wrote my time on a piece of paper and gave it to Rosa."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656358,
+      "status": "completed",
+      "text": "On Monday, the clock didn't work, so I wrote my time on a piece of paper and gave it to Rosa.",
+      "usage": {
+        "input_seconds": 5.533
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": [
+      "Rosa"
+    ]
+  }
+}

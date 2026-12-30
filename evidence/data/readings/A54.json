@@ -1,0 +1,103 @@
+{
+  "id": "A54",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656291,
+    "created_at": 1798656275,
+    "error": null,
+    "id": "slggen_678a02185f694366bcc326a59112f7bd",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.8,
+      "expires_at": 1798659893,
+      "file_id": "file_8fc65591b690418b8439f0cf1905183e",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.8,
+        "id": "seg_1674da2834b24a62bde10660b31ca97b",
+        "start": 0,
+        "text": "Last Saturday, I put the key in the top drawer. Three people use that drawer."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656286,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.8
+    }
+  },
+  "view": {
+    "text": "Last Saturday, I put the keys in the top drawer, and three people used the car.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656326,
+      "confidence": 0.9972151983306934,
+      "created_at": 1798656298,
+      "error": null,
+      "id": "slrtx_04617e5c077947478ed84de9a4e5cee7",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.667,
+          "id": "seg_79c19730e57d460e9c51e9dbfae2f0cd",
+          "start": 0.3,
+          "text": "Last Saturday, I put the keys in the top drawer, and three people used the car."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656308,
+      "status": "completed",
+      "text": "Last Saturday, I put the keys in the top drawer, and three people used the car.",
+      "usage": {
+        "input_seconds": 4.8
+      }
+    }
+  },
+  "gaze": {
+    "text": "Last Saturday, I put the keys in the top drawer, and three people used the car.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656326,
+      "confidence": 0.9972151983306934,
+      "created_at": 1798656298,
+      "error": null,
+      "id": "slrtx_f5f0768f389345d1a1c5623feb700f07",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.667,
+          "id": "seg_c161732b498f4152bece7d2b3ac4a759",
+          "start": 0.3,
+          "text": "Last Saturday, I put the keys in the top drawer, and three people used the car."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656309,
+      "status": "completed",
+      "text": "Last Saturday, I put the keys in the top drawer, and three people used the car.",
+      "usage": {
+        "input_seconds": 4.8
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

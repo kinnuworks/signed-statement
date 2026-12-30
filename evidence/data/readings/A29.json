@@ -1,0 +1,103 @@
+{
+  "id": "A29",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656044,
+    "created_at": 1798656030,
+    "error": null,
+    "id": "slggen_c20f84045a4541aaa38ee5e6cb0e9887",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.6,
+      "expires_at": 1798659646,
+      "file_id": "file_5136a28137a548cfbc2684e6f52f90e0",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.6,
+        "id": "seg_b05b0759b9ff4f50beda74a3e60378e8",
+        "start": 0,
+        "text": "On Tuesday, the meeting had no interpreter. I asked for one two weeks before."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656036,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.6
+    }
+  },
+  "view": {
+    "text": "At Tuesday's meeting, there was no interpreter, even though I had requested one two weeks before.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656097,
+      "confidence": 0.9592615473051148,
+      "created_at": 1798656063,
+      "error": null,
+      "id": "slrtx_0c8e2055bac24f60bbfa92dba98a4169",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.533,
+          "id": "seg_a1609a05ce9c47c3bfb2e0c0413cab1f",
+          "start": 0.3,
+          "text": "At Tuesday's meeting, there was no interpreter, even though I had requested one two weeks before."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656079,
+      "status": "completed",
+      "text": "At Tuesday's meeting, there was no interpreter, even though I had requested one two weeks before.",
+      "usage": {
+        "input_seconds": 4.6
+      }
+    }
+  },
+  "gaze": {
+    "text": "At Tuesday's meeting, there were no interpreters, even though I had requested them one or two weeks in advance.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656097,
+      "confidence": 0.9465505630664348,
+      "created_at": 1798656063,
+      "error": null,
+      "id": "slrtx_04cccd049380462ebf71033de434dbbb",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.533,
+          "id": "seg_cf175709b24c468d99c43cb08d373398",
+          "start": 0.3,
+          "text": "At Tuesday's meeting, there were no interpreters, even though I had requested them one or two weeks in advance."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656079,
+      "status": "completed",
+      "text": "At Tuesday's meeting, there were no interpreters, even though I had requested them one or two weeks in advance.",
+      "usage": {
+        "input_seconds": 4.6
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "no interpreter, even though I had requested one two weeks before",
+    "secondPart": "no interpreters, even though I had requested them one or two weeks in advance",
+    "names": []
+  }
+}

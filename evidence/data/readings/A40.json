@@ -1,0 +1,109 @@
+{
+  "id": "A40",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656144,
+    "created_at": 1798656124,
+    "error": null,
+    "id": "slggen_1ed6e79a433143abaac811a111a53621",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.025,
+      "expires_at": 1798659745,
+      "file_id": "file_e4c7a1d83705451690ed8bd9c8325f37",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.025,
+        "id": "seg_a1e40dfbcecd4b62abac69a3b853f395",
+        "start": 0,
+        "text": "I knocked and waited three minutes. Nobody opened the door."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656139,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.025
+    }
+  },
+  "view": {
+    "text": "I knocked and waited, but nothing happened. The door didn't open.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656176,
+      "confidence": 0.6724884132859545,
+      "created_at": 1798656150,
+      "error": null,
+      "id": "slrtx_c047e9f512eb4fc2b1c7bc453d18fe54",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.067,
+          "id": "seg_9da838185a6b4a99bd1de42019756dc5",
+          "start": 0.3,
+          "text": "I knocked and waited, but nothing happened."
+        },
+        {
+          "end": 3.867,
+          "id": "seg_a8670e3240894ecc94a9e6c893481422",
+          "start": 3.767,
+          "text": "The door didn't open."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656162,
+      "status": "completed",
+      "text": "I knocked and waited, but nothing happened. The door didn't open.",
+      "usage": {
+        "input_seconds": 4.033
+      }
+    }
+  },
+  "gaze": {
+    "text": "I knocked and waited a few minutes, but nobody came to open the door.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656180,
+      "confidence": 0.9789364809461988,
+      "created_at": 1798656150,
+      "error": null,
+      "id": "slrtx_edb8d70a3579416d97c1e57ddc923e80",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.867,
+          "id": "seg_d840cebc0a0343f799b60581967b1b4d",
+          "start": 0.3,
+          "text": "I knocked and waited a few minutes, but nobody came to open the door."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656163,
+      "status": "completed",
+      "text": "I knocked and waited a few minutes, but nobody came to open the door.",
+      "usage": {
+        "input_seconds": 4.033
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "nothing happened. The door didn't open.",
+    "secondPart": "a few minutes, but nobody came to open the door.",
+    "names": []
+  }
+}

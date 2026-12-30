@@ -1,0 +1,11 @@
+{
+  "id": "W11",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "you shared a customer list with a person outside the company on 30 June.",
+      "start": 272,
+      "toYou": "you shared a customer list with a person outside the company on 30 June."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "A41",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656161,
+    "created_at": 1798656141,
+    "error": null,
+    "id": "slggen_df03470d723b45e193d229db4deed444",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.3,
+      "expires_at": 1798659761,
+      "file_id": "file_db599a6a220f4438a3003e3eceea4cfc",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.3,
+        "id": "seg_93c4b9c8207040a39c424c19ae019041",
+        "start": 0,
+        "text": "I did not take the van home. I parked it behind the store."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656156,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.3
+    }
+  },
+  "gaze": {
+    "text": "I'm not taking the van home. I'm going to park it behind the store.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656198,
+      "confidence": 0.966328936532889,
+      "created_at": 1798656168,
+      "error": null,
+      "id": "slrtx_b6366caa32e948abb6dc2402dbf77276",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.133,
+          "id": "seg_e13e11d3a3b840a79a2006a5b21c3365",
+          "start": 0.3,
+          "text": "I'm not taking the van home."
+        },
+        {
+          "end": 4.133,
+          "id": "seg_a59dea18f0f849f3a996a4e0c5bc91d4",
+          "start": 2.3,
+          "text": "I'm going to park it behind the store."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656180,
+      "status": "completed",
+      "text": "I'm not taking the van home. I'm going to park it behind the store.",
+      "usage": {
+        "input_seconds": 4.3
+      }
+    }
+  },
+  "view": {
+    "text": "I'm not taking a van home. I might have parked it behind the store.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656199,
+      "confidence": 0.947122024028934,
+      "created_at": 1798656168,
+      "error": null,
+      "id": "slrtx_6428b65246954eac9e3f7a71e1b10998",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 2.133,
+          "id": "seg_9921cb15a3694a08b6c15204f7d5cb29",
+          "start": 0.3,
+          "text": "I'm not taking a van home."
+        },
+        {
+          "end": 4.133,
+          "id": "seg_cc97eb5d05d44205af33cfebc0b3cca3",
+          "start": 2.3,
+          "text": "I might have parked it behind the store."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656182,
+      "status": "completed",
+      "text": "I'm not taking a van home. I might have parked it behind the store.",
+      "usage": {
+        "input_seconds": 4.3
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": []
+  }
+}

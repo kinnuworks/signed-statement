@@ -1,0 +1,103 @@
+{
+  "id": "A07",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655840,
+    "created_at": 1798655804,
+    "error": null,
+    "id": "slggen_5dd44d9b772b41968d29205bf981225b",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 5.125,
+      "expires_at": 1798659442,
+      "file_id": "file_82b07c1dc8574663a37fd6bdba7f0b75",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 5.125,
+        "id": "seg_2d6d9b4e54dd43f7b27988801c88c47b",
+        "start": 0,
+        "text": "Yesterday, a new worker put the boxes on shelf nine. I moved them to shelf four."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655833,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 5.125
+    }
+  },
+  "view": {
+    "text": "Yesterday a new employee put the boxes at house number 9, and I moved them.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655888,
+      "confidence": 0.9983068731654428,
+      "created_at": 1798655859,
+      "error": null,
+      "id": "slrtx_7a1af9eec4964543981b840f1bb59482",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.4,
+          "id": "seg_fa98fcc9555f4187bb9b5e51fe5a6f38",
+          "start": 0.3,
+          "text": "Yesterday a new employee put the boxes at house number 9, and I moved them."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655870,
+      "status": "completed",
+      "text": "Yesterday a new employee put the boxes at house number 9, and I moved them.",
+      "usage": {
+        "input_seconds": 5.133
+      }
+    }
+  },
+  "gaze": {
+    "text": "Yesterday, a new employee put a package on my desk on the 9th floor, and I moved it to the 4th floor.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655889,
+      "confidence": 0.9205190069382748,
+      "created_at": 1798655860,
+      "error": null,
+      "id": "slrtx_077135ee9cc541e69890c1038d4ca6bd",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 5.067,
+          "id": "seg_c3167a7659564d56888cfc2baf87cf01",
+          "start": 0.3,
+          "text": "Yesterday, a new employee put a package on my desk on the 9th floor, and I moved it to the 4th floor."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655871,
+      "status": "completed",
+      "text": "Yesterday, a new employee put a package on my desk on the 9th floor, and I moved it to the 4th floor.",
+      "usage": {
+        "input_seconds": 5.133
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "put the boxes at house number 9, and I moved them.",
+    "secondPart": "put a package on my desk on the 9th floor, and I moved it to the 4th floor.",
+    "names": []
+  }
+}

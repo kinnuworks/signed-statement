@@ -1,0 +1,105 @@
+{
+  "id": "A02",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798655780,
+    "created_at": 1798655769,
+    "error": null,
+    "id": "slggen_a1f15ed7459148c1a8c864de3af675a0",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.825,
+      "expires_at": 1798659381,
+      "file_id": "file_8f484435b5fd449ba23fc9b70f0e849c",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.825,
+        "id": "seg_449cc407c8b3400ca9a13f6adfba6b82",
+        "start": 0,
+        "text": "Last Friday, David gave me the wrong list. I packed what the list said."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798655774,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.825
+    }
+  },
+  "gaze": {
+    "text": "On Monday, David gave me a list of things to pack.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655819,
+      "confidence": 0.9361968377477384,
+      "created_at": 1798655788,
+      "error": null,
+      "id": "slrtx_c93be1ef19d3477996e654fd49512096",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.867,
+          "id": "seg_a406436b8ead492581ce2739b80ca914",
+          "start": 0.3,
+          "text": "On Monday, David gave me a list of things to pack."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655802,
+      "status": "completed",
+      "text": "On Monday, David gave me a list of things to pack.",
+      "usage": {
+        "input_seconds": 4.833
+      }
+    }
+  },
+  "view": {
+    "text": "Last Monday, David gave me a list of things to pack.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798655819,
+      "confidence": 0.959720852246442,
+      "created_at": 1798655788,
+      "error": null,
+      "id": "slrtx_f520e9eeedbd44d4980724579119fbdb",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.867,
+          "id": "seg_13835accc78c441fbac3870275b81e08",
+          "start": 0.3,
+          "text": "Last Monday, David gave me a list of things to pack."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798655801,
+      "status": "completed",
+      "text": "Last Monday, David gave me a list of things to pack.",
+      "usage": {
+        "input_seconds": 4.833
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "Last Monday",
+    "secondPart": "On Monday",
+    "names": [
+      "David"
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "A28",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656036,
+    "created_at": 1798656019,
+    "error": null,
+    "id": "slggen_d9523b735c2a461da01f852d81e886c7",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 3.825,
+      "expires_at": 1798659637,
+      "file_id": "file_75df19342bda4012ae7e9890375dff3e",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 3.825,
+        "id": "seg_74966c7344d243ea98840aa1cf91ebf9",
+        "start": 0,
+        "text": "Yesterday, I worked alone for four hours. Two workers did not come."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656030,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 3.825
+    }
+  },
+  "gaze": {
+    "text": "Yesterday I worked alone for five hours because the employee didn't come in.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656062,
+      "confidence": 0.9900032837245047,
+      "created_at": 1798656040,
+      "error": null,
+      "id": "slrtx_1947912802074d3ba93e5329a18ba504",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.733,
+          "id": "seg_1798a1c071d2486a9c706cc539cf4a5e",
+          "start": 0.3,
+          "text": "Yesterday I worked alone for five hours because the employee didn't come in."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656047,
+      "status": "completed",
+      "text": "Yesterday I worked alone for five hours because the employee didn't come in.",
+      "usage": {
+        "input_seconds": 3.833
+      }
+    }
+  },
+  "view": {
+    "text": "Yesterday I worked alone for five hours because the other employees didn't come in.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656066,
+      "confidence": 0.979218752567153,
+      "created_at": 1798656040,
+      "error": null,
+      "id": "slrtx_bbc2dc94cbde4d62a603caf22e689390",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.733,
+          "id": "seg_8c84f76ad31e4ae8b5abae2eae848efa",
+          "start": 0.3,
+          "text": "Yesterday I worked alone for five hours because the other employees didn't come in."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656052,
+      "status": "completed",
+      "text": "Yesterday I worked alone for five hours because the other employees didn't come in.",
+      "usage": {
+        "input_seconds": 3.833
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "the other employees",
+    "secondPart": "the employee",
+    "names": []
+  }
+}

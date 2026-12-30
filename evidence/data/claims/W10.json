@@ -1,0 +1,29 @@
+{
+  "id": "W10",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "You put the wrong price labels on the garden shelves on 8 April.",
+      "start": 162,
+      "toYou": "you put the wrong price labels on the garden shelves on 8 April"
+    },
+    {
+      "id": "c2",
+      "text": "You did not finish the stock count on 15 April.",
+      "start": 230,
+      "toYou": "you did not finish the stock count on 15 April"
+    },
+    {
+      "id": "c3",
+      "text": "You used your personal phone on the shop floor on three occasions.",
+      "start": 281,
+      "toYou": "you used your personal phone on the shop floor on three occasions"
+    },
+    {
+      "id": "c4",
+      "text": "You refused to help a coworker unload a delivery on 23 April.",
+      "start": 351,
+      "toYou": "you refused to help a coworker unload a delivery on 23 April"
+    }
+  ]
+}

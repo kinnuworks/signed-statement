@@ -1,0 +1,117 @@
+{
+  "id": "A25",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-2",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656008,
+    "created_at": 1798655985,
+    "error": null,
+    "id": "slggen_49e04f24898249b4b4b5e2b5c538e5fe",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 3.65,
+      "expires_at": 1798659608,
+      "file_id": "file_df3395afc48f416381d7ee1e2f5d7162",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 3.65,
+        "id": "seg_35160b9d3ebf4d19a1787b4c553f4cdb",
+        "start": 0,
+        "text": "I don't know that man. Susan gave him the discount."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656003,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 3.65
+    }
+  },
+  "view": {
+    "text": "I don't know that man. He gave him a discount.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656034,
+      "confidence": 0.9858722536979933,
+      "created_at": 1798656013,
+      "error": null,
+      "id": "slrtx_70fa1afd860349b797385f4ecbd9cef6",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 1.867,
+          "id": "seg_9fd00d052e2e4dc3a1edd43831ba77b1",
+          "start": 0.3,
+          "text": "I don't know that man."
+        },
+        {
+          "end": 3.6,
+          "id": "seg_c0cd119088514760bfadd3105ff7d7de",
+          "start": 2.033,
+          "text": "He gave him a discount."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656021,
+      "status": "completed",
+      "text": "I don't know that man. He gave him a discount.",
+      "usage": {
+        "input_seconds": 3.667
+      }
+    }
+  },
+  "gaze": {
+    "text": "I don't know that man. Susan gave him a discount.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656044,
+      "confidence": 0.9888599790229092,
+      "created_at": 1798656013,
+      "error": null,
+      "id": "slrtx_732384724b67409bb0a6caae0fca96e1",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 1.867,
+          "id": "seg_714db69f8db741819a2d82f363698146",
+          "start": 0.3,
+          "text": "I don't know that man."
+        },
+        {
+          "end": 3.6,
+          "id": "seg_c1cf6450362b4cfc8f4db0b3e0ddfcb7",
+          "start": 2.033,
+          "text": "Susan gave him a discount."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656028,
+      "status": "completed",
+      "text": "I don't know that man. Susan gave him a discount.",
+      "usage": {
+        "input_seconds": 3.667
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "He",
+    "secondPart": "Susan",
+    "names": [
+      "Susan"
+    ]
+  }
+}

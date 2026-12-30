@@ -1,0 +1,105 @@
+{
+  "id": "A56",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "avatar": "v2-subject-3",
+    "background": "original",
+    "background_color": null,
+    "completed_at": 1798656320,
+    "created_at": 1798656292,
+    "error": null,
+    "id": "slggen_a0fefb2be4b241c1bbdb3fdc3ab29bee",
+    "metadata": null,
+    "model": "slg.3.md",
+    "object": "sign.generation",
+    "output": {
+      "duration_sec": 4.05,
+      "expires_at": 1798659920,
+      "file_id": "file_10f673bc06ee4e51bc33cefda57a4351",
+      "mime_type": "video/mp4"
+    },
+    "segments": [
+      {
+        "end": 4.05,
+        "id": "seg_b56da319550149389c00968b2d7bc986",
+        "start": 0,
+        "text": "On Tuesday, James covered my table. I went to get more tape."
+      }
+    ],
+    "size": "720p",
+    "started_at": 1798656308,
+    "status": "completed",
+    "usage": {
+      "input_seconds": 4.05
+    }
+  },
+  "view": {
+    "text": "On Tuesday, James covered my desk, and I went to get more space.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656345,
+      "confidence": 0.9977760672158597,
+      "created_at": 1798656325,
+      "error": null,
+      "id": "slrtx_beec6fc5a80a4ec3aecc7b66c864b22a",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4,
+          "id": "seg_f1b0529ad944482c99aba0b6b4ccdb46",
+          "start": 0.3,
+          "text": "On Tuesday, James covered my desk, and I went to get more space."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656331,
+      "status": "completed",
+      "text": "On Tuesday, James covered my desk, and I went to get more space.",
+      "usage": {
+        "input_seconds": 4.067
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Tuesday, James covered my desk, and I went to get more space.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798656349,
+      "confidence": 0.9977760672158597,
+      "created_at": 1798656325,
+      "error": null,
+      "id": "slrtx_935664ebfe6a49cf90361756e0ad2d0b",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4,
+          "id": "seg_41d26d80d90f4ad3ba419bed14299529",
+          "start": 0.3,
+          "text": "On Tuesday, James covered my desk, and I went to get more space."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798656333,
+      "status": "completed",
+      "text": "On Tuesday, James covered my desk, and I went to get more space.",
+      "usage": {
+        "input_seconds": 4.067
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "names": [
+      "James"
+    ]
+  }
+}
