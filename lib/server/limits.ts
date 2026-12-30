@@ -3,7 +3,9 @@
 const seen = new Map<string, number[]>();
 
 export function tooMany(request: Request, what: string, most: number, perMinutes: number): boolean {
-  const visitor = request.headers.get('x-forwarded-for')?.split(',')[0].trim() ?? 'local';
+  // Vercel sets this one itself, so a caller cannot make up a new address for every request.
+  // Without it (another host, a local run) everybody shares one count.
+  const visitor = request.headers.get('x-vercel-forwarded-for')?.split(',')[0].trim() ?? 'local';
   const key = `${what}:${visitor}`;
   const since = Date.now() - perMinutes * 60_000;
   const recent = (seen.get(key) ?? []).filter((time) => time > since);
