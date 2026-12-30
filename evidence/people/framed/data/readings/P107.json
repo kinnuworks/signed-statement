@@ -1,0 +1,121 @@
+{
+  "id": "P107",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_107_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 536,
+      "y": 121,
+      "width": 153,
+      "height": 153
+    },
+    "sent": {
+      "x": 132.5,
+      "y": 0,
+      "width": 960,
+      "height": 720
+    }
+  },
+  "view": {
+    "text": "The results will be posted on the public website.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666655,
+      "confidence": 0.2071547998707261,
+      "created_at": 1798666612,
+      "error": null,
+      "id": "slrtx_ff27ca0f7a3649c88873974d39295419",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 6.1,
+          "id": "seg_249439b59df8475f91f238950e38d645",
+          "start": 2.267,
+          "text": "The results will be posted on the public website."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666630,
+      "status": "completed",
+      "text": "The results will be posted on the public website.",
+      "usage": {
+        "input_seconds": 14.833
+      }
+    }
+  },
+  "gaze": {
+    "text": "The results of the analysis will be posted on a public website.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666659,
+      "confidence": 0.9815533447712282,
+      "created_at": 1798666614,
+      "error": null,
+      "id": "slrtx_1c060dafb1084fbbb4ea92bff55ff007",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 11.033,
+          "id": "seg_91d86d2e7af5483381b64c0fe35f76d7",
+          "start": 2.267,
+          "text": "The results of the analysis will be posted on a public website."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666632,
+      "status": "completed",
+      "text": "The results of the analysis will be posted on a public website.",
+      "usage": {
+        "input_seconds": 14.833
+      }
+    }
+  },
+  "before": {
+    "text": "The results will be posted on the public website.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666671,
+      "confidence": 0.18677470251432848,
+      "created_at": 1798666616,
+      "error": null,
+      "id": "slrtx_1840756ba3224df1994dce98fa0370aa",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 6.1,
+          "id": "seg_370eb5673d36450288b1e1c31d9b6b01",
+          "start": 2.267,
+          "text": "The results will be posted on the public website."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666646,
+      "status": "completed",
+      "text": "The results will be posted on the public website.",
+      "usage": {
+        "input_seconds": 14.833
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "the",
+    "secondPart": "",
+    "compared": "The results of the analysis will be posted on a public website.",
+    "names": []
+  }
+}

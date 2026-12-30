@@ -1,0 +1,114 @@
+{
+  "id": "P217",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_217_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 556,
+      "y": 184,
+      "width": 87,
+      "height": 87
+    },
+    "sent": {
+      "x": 323.30952380952385,
+      "y": 115.64285714285714,
+      "width": 552.3809523809523,
+      "height": 414.2857142857143
+    }
+  },
+  "view": {
+    "text": "The Chinese news agency Xinhua was the first to report that the plane had been hijacked.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666204,
+      "confidence": 0.9664506848646818,
+      "created_at": 1798666176,
+      "error": null,
+      "id": "slrtx_d455644db5f34b94a3e167769503884e",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.667,
+          "id": "seg_79a94e6d542c4ca497642fbdef8e6a3f",
+          "start": 1.2,
+          "text": "The Chinese news agency Xinhua was the first to report that the plane had been hijacked."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666176,
+      "status": "completed",
+      "text": "The Chinese news agency Xinhua was the first to report that the plane had been hijacked.",
+      "usage": {
+        "input_seconds": 11.9
+      }
+    }
+  },
+  "before": {
+    "text": "",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666205,
+      "confidence": null,
+      "created_at": 1798666185,
+      "error": null,
+      "id": "slrtx_9a05ab18ed444d0f840a2489ed247fdf",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [],
+      "sign_language": "ase",
+      "started_at": 1798666185,
+      "status": "completed",
+      "text": "",
+      "usage": {
+        "input_seconds": 11.9
+      }
+    }
+  },
+  "gaze": {
+    "text": "The earliest report came from China's Xinhua News Agency, which reported that a plane had been hijacked.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666206,
+      "confidence": 0.9436769383700506,
+      "created_at": 1798666182,
+      "error": null,
+      "id": "slrtx_372312235deb4516b2f86269683593e6",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.667,
+          "id": "seg_32c74c147c9d406d9f4ff9a016349f38",
+          "start": 1.2,
+          "text": "The earliest report came from China's Xinhua News Agency, which reported that a plane had been hijacked."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666183,
+      "status": "completed",
+      "text": "The earliest report came from China's Xinhua News Agency, which reported that a plane had been hijacked.",
+      "usage": {
+        "input_seconds": 11.9
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "The earliest report came from China's Xinhua News Agency, which reported that a plane had been hijacked.",
+    "names": []
+  }
+}

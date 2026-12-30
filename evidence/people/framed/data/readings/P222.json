@@ -1,0 +1,121 @@
+{
+  "id": "P222",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_222_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 509,
+      "y": 166,
+      "width": 104,
+      "height": 104
+    },
+    "sent": {
+      "x": 230.84126984126988,
+      "y": 84.28571428571428,
+      "width": 660.3174603174602,
+      "height": 495.23809523809524
+    }
+  },
+  "view": {
+    "text": "Earlier this week, a police helicopter crashed, killing three people and injuring three more.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666917,
+      "confidence": 0.9970696654530729,
+      "created_at": 1798666857,
+      "error": null,
+      "id": "slrtx_85464c9c11fc4e2485ceb2e9809225d2",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.533,
+          "id": "seg_7a6057dbf8d24a8fabb1c410b88e421b",
+          "start": 1.9,
+          "text": "Earlier this week, a police helicopter crashed, killing three people and injuring three more."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666893,
+      "status": "completed",
+      "text": "Earlier this week, a police helicopter crashed, killing three people and injuring three more.",
+      "usage": {
+        "input_seconds": 11.233
+      }
+    }
+  },
+  "gaze": {
+    "text": "Earlier this week, a police helicopter crashed, killing three people and injuring three more.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666933,
+      "confidence": 0.9970696654530729,
+      "created_at": 1798666858,
+      "error": null,
+      "id": "slrtx_3aa5e00f61744e9c8d3a279a7b26a886",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.533,
+          "id": "seg_bd58db00fcdb4533bca0e6e71574cd89",
+          "start": 1.9,
+          "text": "Earlier this week, a police helicopter crashed, killing three people and injuring three more."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666907,
+      "status": "completed",
+      "text": "Earlier this week, a police helicopter crashed, killing three people and injuring three more.",
+      "usage": {
+        "input_seconds": 11.233
+      }
+    }
+  },
+  "before": {
+    "text": "Earlier this week, a police helicopter crashed, killing three people and injuring three more.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666932,
+      "confidence": 0.9971011983303356,
+      "created_at": 1798666858,
+      "error": null,
+      "id": "slrtx_d1ed893dbe6b49a59cdc3b6c3d586741",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.5,
+          "id": "seg_eea8f8276270481c95bf39241cc03e5c",
+          "start": 1.867,
+          "text": "Earlier this week, a police helicopter crashed, killing three people and injuring three more."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666907,
+      "status": "completed",
+      "text": "Earlier this week, a police helicopter crashed, killing three people and injuring three more.",
+      "usage": {
+        "input_seconds": 11.233
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Earlier this week, a police helicopter crashed, killing three people and injuring three more.",
+    "names": []
+  }
+}

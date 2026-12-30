@@ -1,0 +1,114 @@
+{
+  "id": "P225",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_225_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 528,
+      "y": 183,
+      "width": 100,
+      "height": 100
+    },
+    "sent": {
+      "x": 260.53968253968253,
+      "y": 104.42857142857142,
+      "width": 634.9206349206349,
+      "height": 476.1904761904762
+    }
+  },
+  "before": {
+    "text": "",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666264,
+      "confidence": null,
+      "created_at": 1798666232,
+      "error": null,
+      "id": "slrtx_e252b31a4df9447f9e6c7f7ff831c560",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [],
+      "sign_language": "ase",
+      "started_at": 1798666243,
+      "status": "completed",
+      "text": "",
+      "usage": {
+        "input_seconds": 9.233
+      }
+    }
+  },
+  "view": {
+    "text": "Aerosmith has cancelled the remaining concerts on tour.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666265,
+      "confidence": 0.9997708530415712,
+      "created_at": 1798666231,
+      "error": null,
+      "id": "slrtx_ad6b7d1b49534099b74c13ab7078ded2",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.633,
+          "id": "seg_a12b38600d7449b189dc1cbdda1813cf",
+          "start": 1.533,
+          "text": "Aerosmith has cancelled the remaining concerts on tour."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666241,
+      "status": "completed",
+      "text": "Aerosmith has cancelled the remaining concerts on tour.",
+      "usage": {
+        "input_seconds": 9.233
+      }
+    }
+  },
+  "gaze": {
+    "text": "Aerosmith has canceled the remaining concerts on their tour.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666289,
+      "confidence": 0.9996801026059378,
+      "created_at": 1798666233,
+      "error": null,
+      "id": "slrtx_43de077f73554e75a9a02f96e2dda738",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.633,
+          "id": "seg_828489a6a4964724bccdb06037f6ac55",
+          "start": 1.533,
+          "text": "Aerosmith has canceled the remaining concerts on their tour."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666262,
+      "status": "completed",
+      "text": "Aerosmith has canceled the remaining concerts on their tour.",
+      "usage": {
+        "input_seconds": 9.233
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Aerosmith has canceled the remaining concerts on their tour.",
+    "names": []
+  }
+}

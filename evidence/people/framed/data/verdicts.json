@@ -1,0 +1,3133 @@
+{
+  "marker": "deepseek-ai/DeepSeek-V4-Pro-0813",
+  "readings": {
+    "P838": {
+      "view": {
+        "reading": "Curry can be either dry or wet, depending on how much liquid it contains.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about curry.",
+            "why": "The written version mentions curry.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It can be dry or wet.",
+            "why": "The written version says it can be dry or wet.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It depends on how much liquid there is.",
+            "why": "The written version says it depends on how much liquid it contains.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "Curry can be either dry or wet, depending on how much liquid it contains.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about curry.",
+            "why": "The written version is about curry.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It can be dry or wet.",
+            "why": "The written version says it can be either dry or wet.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It depends on how much liquid there is.",
+            "why": "The written version says it depends on how much liquid it contains.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Curry can be either dry or wet, depending on how much liquid is used.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about curry.",
+            "why": "The written version is about curry.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It can be dry or wet.",
+            "why": "It says curry can be either dry or wet.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It depends on how much liquid there is.",
+            "why": "It says it depends on how much liquid is used.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P221": {
+      "view": {
+        "reading": "Airports cannot be purchased due to international regulations.",
+        "facts": [
+          {
+            "kind": "not",
+            "fact": "New aircraft cannot be bought.",
+            "why": "The written version says airports cannot be purchased, not new aircraft.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The reason is international sanctions or rules.",
+            "why": "The written version says the reason is international regulations, which are rules.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "Airports cannot be purchased due to international regulations.",
+        "facts": [
+          {
+            "kind": "not",
+            "fact": "New aircraft cannot be bought.",
+            "why": "The written version says airports cannot be purchased, not new aircraft.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The reason is international sanctions or rules.",
+            "why": "The written version says the reason is international regulations, which are rules.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Pilots cannot buy new planes because of international restrictions.",
+        "facts": [
+          {
+            "kind": "not",
+            "fact": "New aircraft cannot be bought.",
+            "why": "The written version says new planes cannot be bought.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The reason is international sanctions or rules.",
+            "why": "The written version says because of international restrictions.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P22": {
+      "before": {
+        "reading": "Gosling and Stone were nominated for Best Actor and Best Actress, respectively.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Gosling and Stone were nominated.",
+            "why": "The written version says Gosling and Stone were nominated.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Gosling was nominated for Best Actor.",
+            "why": "The written version says Gosling was nominated for Best Actor.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Stone was nominated for Best Actress.",
+            "why": "The written version says Stone was nominated for Best Actress.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Gosling and Stone were nominated for Best Actor and Best Actress, respectively.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Gosling and Stone were nominated.",
+            "why": "The written version says Gosling and Stone were nominated.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Gosling was nominated for Best Actor.",
+            "why": "With 'respectively', the written version pairs Gosling with Best Actor.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Stone was nominated for Best Actress.",
+            "why": "With 'respectively', the written version pairs Stone with Best Actress.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Gosling and Stone were nominated for Best Actor and Best Actress.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Gosling and Stone were nominated.",
+            "why": "The written version says both were nominated.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Gosling was nominated for Best Actor.",
+            "why": "The written version pairs Gosling with Best Actor.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Stone was nominated for Best Actress.",
+            "why": "The written version pairs Stone with Best Actress.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P400": {
+      "view": {
+        "reading": "The man found new land, but the native Eskimo had already been living there for a long time.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Eskimo people already lived there.",
+            "why": "The written version says the native Eskimo had already been living there.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "A man discovered or found the place.",
+            "why": "The written version says the man found new land.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "The man \"discovered\" the land, but the native Eskimos had already been living there for a long time.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Eskimo people already lived there.",
+            "why": "The written version says native Eskimos had already been living there.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "A man discovered or found the place.",
+            "why": "The written version says the man \"discovered\" the land.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "The man found a new land, but the native Eskimo had already been living there for a long time.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Eskimo people already lived there.",
+            "why": "The written version says native Eskimo had already been living there.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "A man discovered or found the place.",
+            "why": "The written version says the man found a new land.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P665": {
+      "view": {
+        "reading": "Virtual team members usually work as a point of contact (POC) for their physical groups.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about members of virtual teams.",
+            "why": "The written version says \"Virtual team members usually work...\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They are the point of contact for their physical group.",
+            "why": "The written version says they work as a point of contact for their physical groups",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "Virtual team members usually work as a point of contact for their physical group.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about members of virtual teams.",
+            "why": "The written version says \"Virtual team members...\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They are the point of contact for their physical group.",
+            "why": "The written version says they work as a point of contact for their physical group",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Virtual team members usually function as a point of contact for their physical group.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about members of virtual teams.",
+            "why": "The written version mentions virtual team members.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They are the point of contact for their physical group.",
+            "why": "The written version says they are a point of contact for their physical group.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P877": {
+      "gaze": {
+        "reading": "In the interior, during their seasons, they often experience severe weather, such as blizzards, snowstorms, ice storms, and dust storms.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Blizzards are included.",
+            "why": "The written version lists blizzards among the severe weather examples.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Ice storms are included.",
+            "why": "The written version lists ice storms among the severe weather examples.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Dust storms are included.",
+            "why": "The written version lists dust storms among the severe weather examples.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "In this region, during their seasons, they often experience severe weather such as blizzards, snowstorms, ice storms, and dust storms.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Blizzards are included.",
+            "why": "The written version lists blizzards among the severe weather phenomena.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Ice storms are included.",
+            "why": "The written version lists ice storms among the severe weather phenomena.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Dust storms are included.",
+            "why": "The written version lists dust storms among the severe weather phenomena.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "In this region, during the winter season, they frequently experience severe weather such as blizzards, snowstorms, ice storms, and dust storms.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Blizzards are included.",
+            "why": "The written version lists blizzards among the severe weather phenomena.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Ice storms are included.",
+            "why": "The written version lists ice storms among the severe weather phenomena.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Dust storms are included.",
+            "why": "The written version lists dust storms among the severe weather phenomena.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P187": {
+      "view": {
+        "reading": "Croatia and Denmark appear to have cases of H5N1, but they have not been confirmed.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about H5N1.",
+            "why": "The written version mentions H5N1.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The cases are in Croatia and Denmark.",
+            "why": "The written version names Croatia and Denmark.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The cases are not confirmed.",
+            "why": "The written version says they have not been confirmed.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Croatia and Denmark seem to have cases of H5N1, but it has not been confirmed.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about H5N1.",
+            "why": "The written version mentions H5N1.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The cases are in Croatia and Denmark.",
+            "why": "The written version names Croatia and Denmark.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The cases are not confirmed.",
+            "why": "The written version says it has not been confirmed.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "Croatia and Denmark appear to have H5N1, but it has not been confirmed.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about H5N1.",
+            "why": "The written version mentions H5N1.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The cases are in Croatia and Denmark.",
+            "why": "The written version names Croatia and Denmark.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The cases are not confirmed.",
+            "why": "The written version says it has not been confirmed.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P576": {
+      "gaze": {
+        "reading": "There are a lot of things about birds that look like dinosaurs.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Many things about birds look like a dinosaur.",
+            "why": "The written version says many things about birds look like dinosaurs, matching the fact in different wording.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "There are a lot of things about birds that look like dinosaurs.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Many things about birds look like a dinosaur.",
+            "why": "The written version says many things about birds look like dinosaurs",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "There are a lot of things about birds that look like dinosaurs.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Many things about birds look like a dinosaur.",
+            "why": "The written version says the same thing, just using 'dinosaurs' plural.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P21": {
+      "view": {
+        "reading": "The movie features two lead actors, Ryan Gosling and Emma Stone, who have been nominated for all the major awards.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Ryan Gosling is in the movie.",
+            "why": "The written version says Ryan Gosling is in the movie.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Emma Stone is in the movie.",
+            "why": "The written version says Emma Stone is in the movie.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The movie was nominated in all major categories.",
+            "why": "The written version says the actors were nominated, not the movie.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "The movie features two lead actors, Ryan Gosling and Emma Stone, who have been nominated for all the major awards.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Ryan Gosling is in the movie.",
+            "why": "The written version says Ryan Gosling is in the movie.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Emma Stone is in the movie.",
+            "why": "The written version says Emma Stone is in the movie.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The movie was nominated in all major categories.",
+            "why": "The written version says the actors were nominated, not the movie.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "The movie's two lead actors, Ryan Gosling and Emma Stone, have been nominated for awards in all the major categories.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Ryan Gosling is in the movie.",
+            "why": "The written version calls Ryan Gosling one of the movie's two lead actors, so a reader would believe he is in the movie.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Emma Stone is in the movie.",
+            "why": "The written version calls Emma Stone one of the movie's two lead actors, so a reader would believe she is in the movie.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The movie was nominated in all major categories.",
+            "why": "The written version says the two lead actors were nominated in all major categories, not that the movie itself was nominated.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P210": {
+      "view": {
+        "reading": "Hamilton announced that the patient was admitted to Howard University Hospital.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Hamilton confirmed or announced it.",
+            "why": "written says Hamilton announced it",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The patient is in Howard University Hospital.",
+            "why": "written says patient was admitted to Howard University Hospital",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The patient is in stable condition.",
+            "why": "written does not mention stable condition",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Hamilton announced that the patient was admitted to Howard University Hospital.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Hamilton confirmed or announced it.",
+            "why": "The written version says Hamilton announced it.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The patient is in Howard University Hospital.",
+            "why": "The written version says the patient was admitted to Howard University Hospital.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The patient is in stable condition.",
+            "why": "The written version does not mention stable condition.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "Hamilton announced that the patient was admitted to Howard University Hospital.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Hamilton confirmed or announced it.",
+            "why": "The written version says Hamilton announced it.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The patient is in Howard University Hospital.",
+            "why": "The written version says the patient was admitted to Howard University Hospital.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The patient is in stable condition.",
+            "why": "The written version does not mention stable condition.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P621": {
+      "view": {
+        "reading": "This helps insects by giving them a wide selection of small places to hide from predators.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "They have a wider choice of small places.",
+            "why": "The written version says insects get \"a wide selection of small places.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The places are for hiding from predators.",
+            "why": "The written version says the small places are \"to hide from predators.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "This helps insects have a wider range of places to hide from predators.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "They have a wider choice of small places.",
+            "why": "The written version says \"places\" but omits \"small,\" so it does not say this fact.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The places are for hiding from predators.",
+            "why": "The written version says the places are to hide from predators.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "This gives insects a wide range of places to hide from predators.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "They have a wider choice of small places.",
+            "why": "The written version says a wide range of places, not a wider choice of small places.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The places are for hiding from predators.",
+            "why": "The written version says the places are to hide from predators.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P226": {
+      "gaze": {
+        "reading": "The rock band's tour is happening across the United States and Canada until September 16.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about a rock band.",
+            "why": "The written version says \"rock band\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The tour was in the United States and Canada.",
+            "why": "The written version says the tour is across the United States and Canada.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The tour was until September 16.",
+            "why": "The written version says until September 16.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "The rock music tour is touring the U.S. and Canada until September 16.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about a rock band.",
+            "why": "The written version says \"rock music tour\", not a rock band.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The tour was in the United States and Canada.",
+            "why": "The written version says the U.S. and Canada.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The tour was until September 16.",
+            "why": "The written version says until September 16.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "and Canada until September.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about a rock band.",
+            "why": "The written version does not mention a rock band.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The tour was in the United States and Canada.",
+            "why": "It mentions Canada but not the United States or a tour.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "The tour was until September 16.",
+            "why": "It says September but not September 16.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P696": {
+      "view": {
+        "reading": "In the north, there are large populations, but in some areas there are almost no trees.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about the north.",
+            "why": "The written version says \"In the north,\" so it is about the north.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Few people live in large areas there.",
+            "why": "The written version says there are large populations, which is the opposite of few people living there.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "Almost nobody lives in some of it.",
+            "why": "The written version says some areas have almost no trees, not that almost nobody lives there.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "The northern region is large and has few people, and in some areas there are almost no trees.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about the north.",
+            "why": "written says \"northern region\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Few people live in large areas there.",
+            "why": "written says region is large and has few people",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "Almost nobody lives in some of it.",
+            "why": "written says almost no trees, not almost no people",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "The northern part is very large, but it is sparsely populated, and in some regions there are almost no trees at all.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about the north.",
+            "why": "The written version says \"The northern part\", which is about the north.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Few people live in large areas there.",
+            "why": "It says the northern part is very large and sparsely populated, meaning few people live in large areas there.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "Almost nobody lives in some of it.",
+            "why": "The written version says some regions have almost no trees, not almost nobody living there.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P217": {
+      "view": {
+        "reading": "The Chinese news agency Xinhua was the first to report that the plane had been hijacked.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The Chinese news agency Xinhua reported it.",
+            "why": "The written version says Xinhua reported it.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "A plane was hijacked.",
+            "why": "The written version says the plane had been hijacked.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The Chinese news agency Xinhua reported it.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "A plane was hijacked.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "The earliest report came from China's Xinhua News Agency, which reported that a plane had been hijacked.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The Chinese news agency Xinhua reported it.",
+            "why": "The written version says China's Xinhua News Agency reported it.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "A plane was hijacked.",
+            "why": "The written version says it reported that a plane had been hijacked.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P655": {
+      "before": {
+        "reading": "Content theory focuses on finding what motivates or attracts people.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about content theories.",
+            "why": "written says singular \"content theory\" not plural \"content theories\"",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They look for what makes people tick or what appeals to them.",
+            "why": "written says \"motivates or attracts people\", same meaning as makes people tick/appeals",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Content theory focuses on finding what makes people feel motivated or drawn to something.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about content theories.",
+            "why": "The written version says singular \"Content theory,\" not plural \"content theories.\"",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They look for what makes people tick or what appeals to them.",
+            "why": "\"Feel motivated or drawn to something\" matches \"makes people tick or appeals to them.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Content theory focuses on finding what makes people feel welcome or drawn in.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about content theories.",
+            "why": "The written version says content theory, which is the same topic.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They look for what makes people tick or what appeals to them.",
+            "why": "The written version says feel welcome or drawn in, not tick or appeals.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P225": {
+      "view": {
+        "reading": "Aerosmith has cancelled the remaining concerts on tour.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Aerosmith.",
+            "why": "The written version names Aerosmith.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They cancelled the remaining concerts on their tour.",
+            "why": "The written version says they cancelled the remaining concerts on tour.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Aerosmith.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They cancelled the remaining concerts on their tour.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Aerosmith has canceled the remaining concerts on their tour.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Aerosmith.",
+            "why": "The written version names Aerosmith.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They cancelled the remaining concerts on their tour.",
+            "why": "The written version says they canceled the remaining concerts on their tour.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P123": {
+      "view": {
+        "reading": "After the accident, Gibson was taken to the hospital for a short time.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Gibson.",
+            "why": "The written version names Gibson.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Gibson was taken to a hospital after the accident.",
+            "why": "The written version says Gibson was taken to the hospital after the accident.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Gibson died a short time later.",
+            "why": "The written version does not say Gibson died.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "After the accident, Gibson was taken to the hospital, where he died shortly afterward.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Gibson.",
+            "why": "The written version names Gibson.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Gibson was taken to a hospital after the accident.",
+            "why": "The written version says Gibson was taken to the hospital after the accident.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Gibson died a short time later.",
+            "why": "The written version says he died shortly afterward.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "After the accident, Gibson was taken to the hospital for a short time.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Gibson.",
+            "why": "The written version is about Gibson.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Gibson was taken to a hospital after the accident.",
+            "why": "It says Gibson was taken to the hospital after the accident.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Gibson died a short time later.",
+            "why": "The written version does not say Gibson died.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P213": {
+      "view": {
+        "reading": "Before The Simpsons, Simon worked on several TV shows and had a variety of jobs.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Simon.",
+            "why": "The written version names Simon.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was before The Simpsons.",
+            "why": "The written version says before The Simpsons.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Simon worked on several shows in various jobs.",
+            "why": "The written version says he worked on several TV shows and had a variety of jobs.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Before The Simpsons, Simon worked on several TV shows and had a variety of jobs.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Simon.",
+            "why": "The written version names Simon.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was before The Simpsons.",
+            "why": "The written version says before The Simpsons.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Simon worked on several shows in various jobs.",
+            "why": "The written version says he worked on several TV shows and had a variety of jobs.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "Experience a variety of jobs.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Simon.",
+            "why": "The written version does not mention Simon.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was before The Simpsons.",
+            "why": "The written version does not mention The Simpsons or a time before it.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Simon worked on several shows in various jobs.",
+            "why": "The written version mentions jobs but not Simon or shows.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P232": {
+      "view": {
+        "reading": "There is a famous singer who sings religious devotional songs, called bhajans, for Shri Shyam.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Famous singers performed.",
+            "why": "The written version says one famous singer, not multiple.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The songs were bhajans, or religious songs.",
+            "why": "The written version calls them bhajans, or religious songs.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "It was for Shri Shyam.",
+            "why": "The written version says it was for Shri Shyam.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "A famous singer is touring for religious reasons, performing bhajans (devotional songs) for Shri Shyam.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Famous singers performed.",
+            "why": "The written version says one famous singer, not multiple singers.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The songs were bhajans, or religious songs.",
+            "why": "The written version says the songs are bhajans (devotional songs).",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "It was for Shri Shyam.",
+            "why": "The written version says it is for Shri Shyam.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "A famous religious singer named Bhajan sang for Shri Shyam.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Famous singers performed.",
+            "why": "The written version says one famous singer, not multiple famous singers.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The songs were bhajans, or religious songs.",
+            "why": "The written version treats Bhajan as a singer's name, not as the songs.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "It was for Shri Shyam.",
+            "why": "The written version says he sang for Shri Shyam.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P274": {
+      "view": {
+        "reading": "On Wednesday, Carpanedo competed in two races during the event.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Carpanedo.",
+            "why": "The written version names Carpanedo.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "There was an event on Wednesday.",
+            "why": "The written version says the event was on Wednesday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Carpanedo was in two races.",
+            "why": "The written version says Carpanedo competed in two races.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "On Wednesday's event, Carpanedo participated in two races during the competition.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Carpanedo.",
+            "why": "The written version names Carpanedo.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "There was an event on Wednesday.",
+            "why": "The written version says the event was on Wednesday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Carpanedo was in two races.",
+            "why": "The written version says Carpanedo participated in two races.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Wednesday, Carpanedo competed in two races during the championship.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Carpanedo.",
+            "why": "The written version names Carpanedo.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "There was an event on Wednesday.",
+            "why": "The written version says Carpanedo competed on Wednesday, so there was an event that day.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Carpanedo was in two races.",
+            "why": "The written version says Carpanedo competed in two races.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P983": {
+      "gaze": {
+        "reading": "Before the modern era, observatories were mostly built as converted museums or educational facilities.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Old observatories are not used now.",
+            "why": "The written version says they were built as converted museums or educational facilities, not that they are not used now.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They are museums or places for education.",
+            "why": "It says they were converted museums or educational facilities, which matches museums or places for education.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "Previously, the area was built up with museums and educational facilities.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Old observatories are not used now.",
+            "why": "The written version does not mention old observatories or their current use.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They are museums or places for education.",
+            "why": "The written version says the area had museums and educational facilities, not that old observatories are them.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Before the ERA was established, the building was used as a museum and an educational site.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Old observatories are not used now.",
+            "why": "The written version does not say old observatories are not used now; it only says the building was used as a museum and educational site before the ERA.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They are museums or places for education.",
+            "why": "The written version says the building was used as a museum and educational site, not that old observatories are museums or places for education.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P195": {
+      "gaze": {
+        "reading": "Bachmann, who won the Ames Straw Poll in August, has decided to end her campaign.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Bachmann.",
+            "why": "The written version names Bachmann.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "Bachmann won the Ames poll in August.",
+            "why": "The written version says she won the Ames Straw Poll in August.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Bachmann decided to end the campaign.",
+            "why": "The written version says she has decided to end her campaign; tense alone does not change it.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Bachmann, who won the Ames Straw Poll, decided to end her campaign.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Bachmann.",
+            "why": "The written version is about Bachmann.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "Bachmann won the Ames poll in August.",
+            "why": "The written version says she won the poll but does not mention August.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Bachmann decided to end the campaign.",
+            "why": "The written version says she decided to end her campaign.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "Bachmann, who won the Ames Straw Poll in August, decided to end her campaign.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Bachmann.",
+            "why": "The written version names Bachmann.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "Bachmann won the Ames poll in August.",
+            "why": "It says she won the Ames Straw Poll in August.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Bachmann decided to end the campaign.",
+            "why": "It says she decided to end her campaign.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P633": {
+      "view": {
+        "reading": "Vatican City uses the Italian language for laws and government communication.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about Vatican City.",
+            "why": "The written version names Vatican City.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It uses Italian for its laws or government and official communication.",
+            "why": "The written version says it uses Italian for laws and government communication.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Italian is used in Vatican City for laws and government communications.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about Vatican City.",
+            "why": "The written version says Italian is used in Vatican City.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It uses Italian for its laws or government and official communication.",
+            "why": "The written version says Italian is used for laws and government communications.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "Vatican City uses the Italian language, particularly for laws and government communication.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about Vatican City.",
+            "why": "The written version says Vatican City uses Italian.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It uses Italian for its laws or government and official communication.",
+            "why": "The written version says Italian is used for laws and government communication.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P135": {
+      "before": {
+        "reading": "Between 10 and 11 p.m. MDT, prisoners started a fire in the yard.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It was between 10:00 and 11:00 pm MDT.",
+            "why": "The written version gives the same time range and time zone.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The inmates started a fire.",
+            "why": "Prisoners and inmates refer to the same people starting the fire.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It was in the yard.",
+            "why": "The written version says the fire was in the yard.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Between 10 and 11 p.m. MDT, prisoners began a fire in the yard.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It was between 10:00 and 11:00 pm MDT.",
+            "why": "The written version states the time as between 10 and 11 p.m. MDT.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The inmates started a fire.",
+            "why": "\"Prisoners began a fire\" says the inmates started a fire.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It was in the yard.",
+            "why": "The written version says the fire was in the yard.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Between 10 and 11 p.m. MDT, prisoners began to set fires in the yard.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It was between 10:00 and 11:00 pm MDT.",
+            "why": "written version states the same time range and timezone",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The inmates started a fire.",
+            "why": "written version says 'fires' (plural), not 'a fire' (singular)",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It was in the yard.",
+            "why": "written version says it was in the yard",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P196": {
+      "view": {
+        "reading": "The photographer was taken to Ronald Reagan UCLA Medical Center and later died.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about a photographer.",
+            "why": "The written version says \"The photographer\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The photographer was taken to Ronald Reagan UCLA Medical Center.",
+            "why": "The written version says \"was taken to Ronald Reagan UCLA Medical Center\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The photographer died later.",
+            "why": "The written version says \"and later died\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "The photographer was taken to Ronald Reagan UCLA Medical Center, where he later died.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about a photographer.",
+            "why": "The written version says \"The photographer\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The photographer was taken to Ronald Reagan UCLA Medical Center.",
+            "why": "It says he was taken to Ronald Reagan UCLA Medical Center",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The photographer died later.",
+            "why": "It says he later died",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "The photographer was taken to Ronald Reagan UCLA Medical Center and later died.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about a photographer.",
+            "why": "The written version says \"The photographer\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The photographer was taken to Ronald Reagan UCLA Medical Center.",
+            "why": "It says the photographer was taken to Ronald Reagan UCLA Medical Center",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The photographer died later.",
+            "why": "It says he later died",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P107": {
+      "gaze": {
+        "reading": "The results of the analysis will be posted on a public website.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The result of the analysis will be posted.",
+            "why": "The written version says the results of the analysis will be posted.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It will be on a public website.",
+            "why": "The written version says it will be on a public website.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "The results will be posted on the public website.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The result of the analysis will be posted.",
+            "why": "The written version says results will be posted but does not mention analysis.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It will be on a public website.",
+            "why": "The written version says on the public website.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "The results will be posted on the public website.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The result of the analysis will be posted.",
+            "why": "It says \"results\" (plural) will be posted, not \"the result of the analysis\".",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It will be on a public website.",
+            "why": "It says on the public website.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P182": {
+      "view": {
+        "reading": "On Monday at 10:08 p.m., an earthquake struck western Montana.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "There was a moderate earthquake.",
+            "why": "The written version says an earthquake but does not say it was moderate.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It was in western Montana.",
+            "why": "The written version says western Montana.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was at 10:08 p.m. on Monday.",
+            "why": "The written version says Monday at 10:08 p.m.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "On Monday at 10:08 p.m., a moderate earthquake occurred in western Montana.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "There was a moderate earthquake.",
+            "why": "The written version says a moderate earthquake occurred.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It was in western Montana.",
+            "why": "The written version says it was in western Montana.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was at 10:08 p.m. on Monday.",
+            "why": "The written version says Monday at 10:08 p.m.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "On Monday at 10:08 p.m., a moderate earthquake occurred in western Montana.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "There was a moderate earthquake.",
+            "why": "The written version says a moderate earthquake occurred.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It was in western Montana.",
+            "why": "The written version says it was in western Montana.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was at 10:08 p.m. on Monday.",
+            "why": "The written version says it was at 10:08 p.m. on Monday.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P36": {
+      "gaze": {
+        "reading": "Police say the suspect in the attack is believed to be a member of Daesh, the Islamic militant group.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The police said it.",
+            "why": "The written version says \"Police say\", so it attributes the statement to police.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "They suspect a Daesh or ISIL militant.",
+            "why": "The written version says the suspect is believed to be a member of Daesh, the Islamic militant group.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It is about an attack.",
+            "why": "The written version refers to \"the attack\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Police say they believe the suspect in the attack is a member of the Islamic State militant group (ISIL/Daesh).",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The police said it.",
+            "why": "The written version says \"Police say\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "They suspect a Daesh or ISIL militant.",
+            "why": "The written version says the suspect is a member of the Islamic State militant group (ISIL/Daesh)",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It is about an attack.",
+            "why": "The written version says \"in the attack\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "Police say they believe the suspects in the attack are Daesh (ISIL) militants.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The police said it.",
+            "why": "The written version says police say it.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "They suspect a Daesh or ISIL militant.",
+            "why": "The written version says plural suspects/militants, not a single militant.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It is about an attack.",
+            "why": "The written version mentions the attack.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P9": {
+      "view": {
+        "reading": "In 2017, Siminoff appeared on TV on QVC, a shopping channel.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It was in late 2017.",
+            "why": "The written version only says 2017, not late 2017.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Siminoff appeared.",
+            "why": "The written version says Siminoff appeared.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It was on QVC, a shopping television channel.",
+            "why": "The written version says QVC, a shopping channel on TV.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "In 2017, Siminoff appeared on QVC, a shopping channel.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It was in late 2017.",
+            "why": "The written version only says 2017, not late 2017.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Siminoff appeared.",
+            "why": "The written version says Siminoff appeared.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It was on QVC, a shopping television channel.",
+            "why": "The written version says QVC, a shopping channel, which conveys a shopping television channel.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "In 2017, Siminoff appeared on TV on QVC, a shopping-related channel.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It was in late 2017.",
+            "why": "The written version says only \"in 2017\", not \"late 2017\".",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Siminoff appeared.",
+            "why": "The written version says Siminoff appeared.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It was on QVC, a shopping television channel.",
+            "why": "The written version says QVC, a shopping-related channel on TV.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P644": {
+      "view": {
+        "reading": "He invented a pencil that was a great thing for people all over the world.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about the pencil.",
+            "why": "The written version mentions a pencil.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It was good for many people when it was new.",
+            "why": "It says it was great for people all over the world, but not that this was when it was new.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "The invention of the pencil was a great thing for people all over the world.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about the pencil.",
+            "why": "The written version mentions the pencil.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It was good for many people when it was new.",
+            "why": "It says the invention was a great thing for people all over the world, meaning good for many when new.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "He invented the pencil, which was a great invention for people all over the world.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about the pencil.",
+            "why": "The written version mentions the pencil.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It was good for many people when it was new.",
+            "why": "The written version calls it a great invention for people all over the world, implying it was good for many when new.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P309": {
+      "view": {
+        "reading": "The Pacific Tsunami Warning Center said there was no tsunami threat.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The Pacific Tsunami Warning Center said it.",
+            "why": "The written version attributes the statement to the Pacific Tsunami Warning Center.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "There was no sign of a tsunami.",
+            "why": "The written version says there was no tsunami threat, not that there was no sign of a tsunami.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "The Pacific Tsunami Warning Center said there is no tsunami threat.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The Pacific Tsunami Warning Center said it.",
+            "why": "The written version attributes the statement to the same center.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "There was no sign of a tsunami.",
+            "why": "The written version says there is no tsunami threat, not that there was no sign of a tsunami.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "The Pacific Tsunami Warning Center said there were no reports of a tsunami.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The Pacific Tsunami Warning Center said it.",
+            "why": "The written version attributes the statement to the Pacific Tsunami Warning Center.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "There was no sign of a tsunami.",
+            "why": "The written version says there were no reports, not that there was no sign.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P406": {
+      "gaze": {
+        "reading": "It seems that this document is already labeled.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is likely, not certain.",
+            "why": "\"It seems\" conveys likelihood and uncertainty.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It was added as a label.",
+            "why": "The written version says the document is already labeled, not that it was added as a label.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "It seems that this document is labeled.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is likely, not certain.",
+            "why": "\"It seems\" conveys likelihood, not certainty.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It was added as a label.",
+            "why": "The written version says the document is labeled, not that the notation was added as a label.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "It seems that this document is labeled.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is likely, not certain.",
+            "why": "\"It seems\" expresses uncertainty, so the written version says it is not certain.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It was added as a label.",
+            "why": "The written version says the document is labeled, not that the notation was added as a label.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P39": {
+      "view": {
+        "reading": "The Rossby number is small, which means the star is less active.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about a small Rossby number.",
+            "why": "The written version says the Rossby number is small.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The star is then less active.",
+            "why": "The written version says the star is less active.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It relates to magnetic reversals.",
+            "why": "The written version does not mention magnetic reversals.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "The Rossby number is small, which means the star is less magnetically active.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about a small Rossby number.",
+            "why": "The written version says the Rossby number is small.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The star is then less active.",
+            "why": "The written version says the star is less magnetically active, so it is less active.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It relates to magnetic reversals.",
+            "why": "The written version does not mention magnetic reversals.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "The Rossby number is small, which means the star is less magnetically active.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about a small Rossby number.",
+            "why": "The written version says the Rossby number is small.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The star is then less active.",
+            "why": "The written version says the star is less magnetically active.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It relates to magnetic reversals.",
+            "why": "The written version mentions magnetic activity but not magnetic reversals.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P355": {
+      "before": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The satellite in space gets the call.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It reflects the call back down.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It is very fast.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "The satellite in space receives the call, then beams it back to Earth very fast.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The satellite in space gets the call.",
+            "why": "The written version says the satellite receives the call.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It reflects the call back down.",
+            "why": "The written version says it beams it back to Earth.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It is very fast.",
+            "why": "The written version says very fast.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "The satellite in space receives the call and then quickly sends it back to Earth.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The satellite in space gets the call.",
+            "why": "receives the call means gets the call",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It reflects the call back down.",
+            "why": "sends it back to Earth says it goes back down",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It is very fast.",
+            "why": "quickly means very fast",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P923": {
+      "gaze": {
+        "reading": "Most Baltic cruises will stay longer in the Russian city of St. Petersburg.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about Baltic cruises.",
+            "why": "The written version says Baltic cruises.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Most of them have a long stay.",
+            "why": "The written version says most will stay longer.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The stay is in St. Petersburg, Russia.",
+            "why": "The written version says the stay is in the Russian city of St. Petersburg.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Most special cruises on the Baltic will stay longer in the Russian city of St. Petersburg.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about Baltic cruises.",
+            "why": "The written version says \"cruises on the Baltic,\" which refers to Baltic cruises.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Most of them have a long stay.",
+            "why": "The written version says \"Most ... will stay longer,\" meaning most have a long stay.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The stay is in St. Petersburg, Russia.",
+            "why": "The written version says \"the Russian city of St. Petersburg,\" which is St. Petersburg, Russia.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "Most cruise ships in the Baltic will stay longer in the Russian city of St. Petersburg.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about Baltic cruises.",
+            "why": "The written version says \"Most cruise ships in the Baltic,\" which is about Baltic cruises.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Most of them have a long stay.",
+            "why": "The written version says \"will stay longer,\" meaning a long stay.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The stay is in St. Petersburg, Russia.",
+            "why": "The written version says \"the Russian city of St. Petersburg.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P286": {
+      "gaze": {
+        "reading": "He later moved to Addenbrooke's Hospital in Cambridge.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about a man.",
+            "why": "\"He\" refers to a man.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "He was moved to Addenbrooke's Hospital.",
+            "why": "Says he moved to Addenbrooke's Hospital.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It is in Cambridge.",
+            "why": "Says in Cambridge.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "He later moved to Addenbrooke's Hospital in Cambridge.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about a man.",
+            "why": "The written version uses \"He\", so it is about a man.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "He was moved to Addenbrooke's Hospital.",
+            "why": "The written version says he moved to Addenbrooke's Hospital.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It is in Cambridge.",
+            "why": "The written version says it is in Cambridge.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "After that, I moved to Addenbrooke's Hospital.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about a man.",
+            "why": "The written version uses \"I\" and does not state the person is a man.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "He was moved to Addenbrooke's Hospital.",
+            "why": "The written version says \"I moved\" instead of \"he was moved\".",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It is in Cambridge.",
+            "why": "The written version does not mention Cambridge.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P962": {
+      "view": {
+        "reading": "People in Paris. If you show respect, it's fine. They'll be friendly.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about people in Paris.",
+            "why": "The written version says \"People in Paris.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They become friendly if you are polite.",
+            "why": "The written version says they'll be friendly if you show respect.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "People in Paris. If you show respect, it's fine. They will be friendly.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about people in Paris.",
+            "why": "The written version says \"People in Paris.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They become friendly if you are polite.",
+            "why": "The written version says they will be friendly if you show respect.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "People in Paris. If you show respect, it's fine. They will be friendly.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about people in Paris.",
+            "why": "The written version says \"People in Paris.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They become friendly if you are polite.",
+            "why": "The written version says they will be friendly if you show respect, which matches being polite.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P627": {
+      "gaze": {
+        "reading": "The Amazon is one of the largest rivers in the world, and in some places it can be up to six miles wide.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The Amazon is very wide, or the widest river.",
+            "why": "The written version says it is one of the largest rivers and up to six miles wide, which conveys very wide.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "It can be six miles wide.",
+            "why": "The written version says it can be up to six miles wide.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "The Amazon is one of the largest rivers in the world, sometimes reaching up to six miles wide.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The Amazon is very wide, or the widest river.",
+            "why": "The written version says it sometimes reaches up to six miles wide, so a reader would believe it is very wide.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "It can be six miles wide.",
+            "why": "The written version says sometimes reaching up to six miles wide.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "The Amazon is one of the largest rivers in the world, sometimes reaching up to 6 miles wide.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The Amazon is very wide, or the widest river.",
+            "why": "The written version says it sometimes reaches up to 6 miles wide, so a reader would believe it is very wide.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "It can be six miles wide.",
+            "why": "The written version says it sometimes reaches up to 6 miles wide.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P222": {
+      "view": {
+        "reading": "Earlier this week, a police helicopter crashed, killing three people and injuring three more.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It was earlier this week.",
+            "why": "The written version says it was earlier this week.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "A police helicopter crashed.",
+            "why": "The written version says a police helicopter crashed.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Three people were killed.",
+            "why": "The written version says three people were killed.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Three people were wounded.",
+            "why": "The written version says three more were injured, which means wounded.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Earlier this week, a police helicopter crashed, killing three people and injuring three more.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It was earlier this week.",
+            "why": "The written version says \"Earlier this week.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "A police helicopter crashed.",
+            "why": "The written version says \"a police helicopter crashed.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Three people were killed.",
+            "why": "The written version says \"killing three people.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Three people were wounded.",
+            "why": "The written version says \"injuring three more,\" and injured/wounded mean the same here.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "Earlier this week, a police helicopter crashed, killing three people and injuring three more.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It was earlier this week.",
+            "why": "The written version says \"Earlier this week\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "A police helicopter crashed.",
+            "why": "The written version says \"a police helicopter crashed\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Three people were killed.",
+            "why": "The written version says \"killing three people\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Three people were wounded.",
+            "why": "The written version says \"injuring three more\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P698": {
+      "view": {
+        "reading": "Africa and the Indian Ocean. East African islands.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "The East African Islands are in the Indian Ocean.",
+            "why": "The written version mentions the Indian Ocean and East African islands but does not state that the islands are in the Indian Ocean.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "before": {
+        "reading": "Africa and the Indian Ocean. East African islands.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "The East African Islands are in the Indian Ocean.",
+            "why": "The written version lists the islands and the Indian Ocean but does not state that the islands are in it.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Africa is on the Indian Ocean. There are islands off East Africa.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "The East African Islands are in the Indian Ocean.",
+            "why": "The written version says Africa is on the Indian Ocean and there are islands off East Africa, so a reader would believe the East African Islands are in the Indian Ocean.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    }
+  }
+}

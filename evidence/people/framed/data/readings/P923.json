@@ -1,0 +1,139 @@
+{
+  "id": "P923",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_923_0.mp4",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 698,
+      "y": 85,
+      "width": 182,
+      "height": 182
+    },
+    "sent": {
+      "x": 309,
+      "y": 0,
+      "width": 960,
+      "height": 720
+    }
+  },
+  "view": {
+    "text": "Most special cruises on the Baltic will stay longer in the Russian city of St. Petersburg.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666841,
+      "confidence": 0.9213284720517176,
+      "created_at": 1798666771,
+      "error": null,
+      "id": "slrtx_dd8f825dc5b2473b9b63fe59505fbed3",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.833,
+          "id": "seg_9f63ad6413f2484f8e3e7480c4ef8764",
+          "start": 1.667,
+          "text": "Most special cruises on the Baltic will stay longer in the Russian city of St."
+        },
+        {
+          "end": 11.633,
+          "id": "seg_80fd45eb6cf842d0bd25e06813c57470",
+          "start": 11,
+          "text": "Petersburg."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666815,
+      "status": "completed",
+      "text": "Most special cruises on the Baltic will stay longer in the Russian city of St. Petersburg.",
+      "usage": {
+        "input_seconds": 14.2
+      }
+    }
+  },
+  "gaze": {
+    "text": "Most Baltic cruises will stay longer in the Russian city of St. Petersburg.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666848,
+      "confidence": 0.9200056875002192,
+      "created_at": 1798666772,
+      "error": null,
+      "id": "slrtx_5559389761c24dcd8a95f750fdef9b3d",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.833,
+          "id": "seg_6c65604349474a0e8d5dbdfcce0e67c8",
+          "start": 1.667,
+          "text": "Most Baltic cruises will stay longer in the Russian city of St."
+        },
+        {
+          "end": 11.633,
+          "id": "seg_073b094f97104cc58e48cbe2ce3c2e72",
+          "start": 11,
+          "text": "Petersburg."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666824,
+      "status": "completed",
+      "text": "Most Baltic cruises will stay longer in the Russian city of St. Petersburg.",
+      "usage": {
+        "input_seconds": 14.2
+      }
+    }
+  },
+  "before": {
+    "text": "Most cruise ships in the Baltic will stay longer in the Russian city of St. Petersburg.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666850,
+      "confidence": 0.9255281482631784,
+      "created_at": 1798666773,
+      "error": null,
+      "id": "slrtx_3fbbcd41a801499bbe85de467d98b109",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.833,
+          "id": "seg_6f402eba1d4c45b7acef1541a709fdd8",
+          "start": 1.667,
+          "text": "Most cruise ships in the Baltic will stay longer in the Russian city of St."
+        },
+        {
+          "end": 11.633,
+          "id": "seg_2c23b6c44df14d07b51d38e643c1c3e5",
+          "start": 11,
+          "text": "Petersburg."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666826,
+      "status": "completed",
+      "text": "Most cruise ships in the Baltic will stay longer in the Russian city of St. Petersburg.",
+      "usage": {
+        "input_seconds": 14.2
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "special cruises on the Baltic",
+    "secondPart": "Baltic cruises",
+    "compared": "Most Baltic cruises will stay longer in the Russian city of St. Petersburg.",
+    "names": []
+  }
+}

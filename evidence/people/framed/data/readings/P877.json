@@ -1,0 +1,121 @@
+{
+  "id": "P877",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_877_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 645,
+      "y": 154,
+      "width": 137,
+      "height": 137
+    },
+    "sent": {
+      "x": 278.57936507936506,
+      "y": 46.35714285714283,
+      "width": 869.8412698412699,
+      "height": 652.3809523809524
+    }
+  },
+  "view": {
+    "text": "In this region, during their seasons, they often experience severe weather such as blizzards, snowstorms, ice storms, and dust storms.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666030,
+      "confidence": 0.9842441039268444,
+      "created_at": 1798665999,
+      "error": null,
+      "id": "slrtx_26e306ee6b9e438ca832f227f23dd461",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 16.433,
+          "id": "seg_2260e51eac194521a5d86778a1f477d0",
+          "start": 0.733,
+          "text": "In this region, during their seasons, they often experience severe weather such as blizzards, snowstorms, ice storms, and dust storms."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798665999,
+      "status": "completed",
+      "text": "In this region, during their seasons, they often experience severe weather such as blizzards, snowstorms, ice storms, and dust storms.",
+      "usage": {
+        "input_seconds": 18.7
+      }
+    }
+  },
+  "gaze": {
+    "text": "In the interior, during their seasons, they often experience severe weather, such as blizzards, snowstorms, ice storms, and dust storms.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666043,
+      "confidence": 0.9657695109309484,
+      "created_at": 1798666001,
+      "error": null,
+      "id": "slrtx_937596ccd09646619459ae8a5378e2e3",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 16.433,
+          "id": "seg_1f59fa7e6473464bb6ab0b406ce9856e",
+          "start": 0.733,
+          "text": "In the interior, during their seasons, they often experience severe weather, such as blizzards, snowstorms, ice storms, and dust storms."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666012,
+      "status": "completed",
+      "text": "In the interior, during their seasons, they often experience severe weather, such as blizzards, snowstorms, ice storms, and dust storms.",
+      "usage": {
+        "input_seconds": 18.7
+      }
+    }
+  },
+  "before": {
+    "text": "In this region, during the winter season, they frequently experience severe weather such as blizzards, snowstorms, ice storms, and dust storms.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666047,
+      "confidence": 0.9784345151507848,
+      "created_at": 1798666006,
+      "error": null,
+      "id": "slrtx_cf361c2c60314d258df758a549266a58",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 16.433,
+          "id": "seg_a8841154f5204703afd8f885ca151dca",
+          "start": 0.733,
+          "text": "In this region, during the winter season, they frequently experience severe weather such as blizzards, snowstorms, ice storms, and dust storms."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666016,
+      "status": "completed",
+      "text": "In this region, during the winter season, they frequently experience severe weather such as blizzards, snowstorms, ice storms, and dust storms.",
+      "usage": {
+        "input_seconds": 18.7
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "In this region",
+    "secondPart": "In the interior",
+    "compared": "In the interior, during their seasons, they often experience severe weather, such as blizzards, snowstorms, ice storms, and dust storms.",
+    "names": []
+  }
+}

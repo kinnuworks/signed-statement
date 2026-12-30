@@ -37,10 +37,11 @@ Since 8 November 2026, New York employees who cannot agree a correction with the
 
 The browser gets a short-lived secret for the call, never our key.
 
-### Four things we ran into
+### Five things we ran into
 
 Each was measured on 30 or 31 December 2026, and may help the next person who builds on this API.
 
+- **A signer far from the camera was read as nothing.** No text came back, and no warning. The browser now finds the signer's face and sends the part of the picture around them, held still while they sign ([lib/framing.ts](lib/framing.ts)). No picture leaves the browser for this.
 - **The first signs were blurred.** Chrome starts a call at about 300 kbps. Asking for more in the VP8 settings brought it to about 1,500 from the first second (`startFast` in [lib/live-call.ts](lib/live-call.ts)).
 - **The first signs were cut off.** Signing was reported 1.2 to 1.8 seconds after it began, so reading now starts 60 frames back.
 - **Some turns never ended.** The end of signing was once reported 7 seconds late and once 67, which also blocked the next start. The browser now watches the picture for still hands too ([lib/motion.ts](lib/motion.ts)).
@@ -61,7 +62,23 @@ We have changed the comparison and the letter reader since. Today's code on the 
 | Right readings it questions anyway | 3 of 10 (30%, 11 to 60) | 25%, **missed** |
 | Accusations found in 20 warning letters | 45 of 46 (98%, 89 to 100) | 95%, met |
 
-So a second model is not enough, and the app does not rely on it. That is why every line is signed back and waits for the worker's own yes, and why days, numbers and names are shown large: they were wrong most. The marking is strict (a missing detail counts as wrong), the signer was an avatar, and an avatar's own mistakes are in these numbers. They say nothing about how well a Deaf person would be read. Every reading and every mark is in [evidence/](evidence/).
+So a second model is not enough, and the app does not rely on it. That is why every line is signed back and waits for the worker's own yes, and why days, numbers and names are shown large: they were wrong most. The marking is strict (a missing detail counts as wrong), the signer was an avatar, and an avatar's own mistakes are in these numbers.
+
+### And when people sign?
+
+An avatar can't show that, so we ran two more tests, each with its [plan](evidence/people/PLAN.md) [committed first](evidence/people/framed/PLAN.md). The clips are public recordings of ASL translators and native signers, from Meta's [2M-Flores-ASL](https://huggingface.co/datasets/facebook/2M-Flores-ASL) (CC BY-SA 4.0). They sign news, travel and science sentences, not answers to a warning. We contacted nobody.
+
+| | 60 clips, whole picture, shrunk to 640 by 360 | 40 other clips, as the app sent them before | The same 40, framed around the signer |
+|---|---|---|---|
+| No text at all | 16 | 3 | 0 |
+| A fact wrong or missing | 52 of 60 (87%, 76 to 93) | 22 of 40 (55%, 40 to 69) | 19 of 40 (48%, 33 to 62) |
+| Facts kept | 50 of 155 | 68 of 102 | 81 of 102 |
+| Wrong readings the app asks about (pass mark 80%) | 35 of 52, **missed** | | 14 of 19, **missed** |
+| Right readings it asks about anyway (pass mark 25%) | 5 of 8, **missed** | | 4 of 21, met |
+
+In the first set, every clip with no text showed a signer standing far back, and that is why the app now frames the signer. On the 40 new clips nobody was read as nothing any more and more facts were kept. By the rule we had set, the framing is still not proven: 7 clips turned right and 4 turned wrong, which can be chance (exact McNemar test, p = 0.55).
+
+Every reading and every mark is in [evidence/](evidence/).
 
 ## What it does not do
 
@@ -78,11 +95,11 @@ You need Node 26 and keys for Sign-Speak, Groq or Nebius, and a Vercel Blob stor
 ```sh
 npm install
 npm run dev        # http://localhost:4400
-npm test           # 77 tests of the rules that protect the worker
+npm test           # 84 tests of the rules that protect the worker
 npm run typecheck
 npm run e2e        # walks the whole path in Chrome against the real API; uses credits
 ```
 
 `.env.local` needs `SIGN_SPEAK_API_KEY`, `NEBIUS_API_KEY` (photos, and the fallback language model), `GROQ_API_KEY` and `BLOB_READ_WRITE_TOKEN`. With the dev server running, http://localhost:4400/states/list shows every screen without a live call.
 
-Built from scratch for The IRIS 5 Hackathon by Sign-Speak, December 2026. MIT licence.
+Built from scratch for The IRIS 5 Hackathon by Sign-Speak, December 2026. MIT licence. The face finder is Google's MediaPipe with its BlazeFace model (Apache 2.0). The sentences and glosses in `evidence/people` come from 2M-Flores-ASL and stay under CC BY-SA 4.0.

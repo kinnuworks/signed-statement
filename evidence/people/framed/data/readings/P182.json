@@ -1,0 +1,121 @@
+{
+  "id": "P182",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_182_0.mov",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 567,
+      "y": 168,
+      "width": 111,
+      "height": 111
+    },
+    "sent": {
+      "x": 270.11904761904765,
+      "y": 80.78571428571428,
+      "width": 704.7619047619047,
+      "height": 528.5714285714286
+    }
+  },
+  "view": {
+    "text": "On Monday at 10:08 p.m., an earthquake struck western Montana.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666513,
+      "confidence": 0.992426443079824,
+      "created_at": 1798666487,
+      "error": null,
+      "id": "slrtx_821bbb54cba34c68b4b649426971faed",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 11.2,
+          "id": "seg_46545ead4e9648a7b9faa9df0926b0c9",
+          "start": 1.667,
+          "text": "On Monday at 10:08 p.m., an earthquake struck western Montana."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666487,
+      "status": "completed",
+      "text": "On Monday at 10:08 p.m., an earthquake struck western Montana.",
+      "usage": {
+        "input_seconds": 12.1
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Monday at 10:08 p.m., a moderate earthquake occurred in western Montana.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666517,
+      "confidence": 0.9947306716633106,
+      "created_at": 1798666490,
+      "error": null,
+      "id": "slrtx_12edc488182e4932be3028f389a123cc",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 11.2,
+          "id": "seg_dc9a2607013b46b7b1aa3dcfde9d72d0",
+          "start": 1.667,
+          "text": "On Monday at 10:08 p.m., a moderate earthquake occurred in western Montana."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666490,
+      "status": "completed",
+      "text": "On Monday at 10:08 p.m., a moderate earthquake occurred in western Montana.",
+      "usage": {
+        "input_seconds": 12.1
+      }
+    }
+  },
+  "before": {
+    "text": "On Monday at 10:08 p.m., a moderate earthquake occurred in western Montana.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666521,
+      "confidence": 0.9949599276014102,
+      "created_at": 1798666491,
+      "error": null,
+      "id": "slrtx_e6bdbac55b284e62ba5365e0fc5c74e6",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 11.2,
+          "id": "seg_60a33aa356a34e56b1c9e376299e09f1",
+          "start": 1.667,
+          "text": "On Monday at 10:08 p.m., a moderate earthquake occurred in western Montana."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666491,
+      "status": "completed",
+      "text": "On Monday at 10:08 p.m., a moderate earthquake occurred in western Montana.",
+      "usage": {
+        "input_seconds": 12.1
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "earthquake struck",
+    "secondPart": "moderate earthquake occurred",
+    "compared": "On Monday at 10:08 p.m., a moderate earthquake occurred in western Montana.",
+    "names": []
+  }
+}

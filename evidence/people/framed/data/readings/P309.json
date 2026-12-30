@@ -1,0 +1,121 @@
+{
+  "id": "P309",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_309_0.mov",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 607,
+      "y": 191,
+      "width": 123,
+      "height": 123
+    },
+    "sent": {
+      "x": 278.0238095238095,
+      "y": 94.35714285714283,
+      "width": 780.952380952381,
+      "height": 585.7142857142858
+    }
+  },
+  "view": {
+    "text": "The Pacific Tsunami Warning Center said there was no tsunami threat.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666815,
+      "confidence": 0.9942341456964509,
+      "created_at": 1798666768,
+      "error": null,
+      "id": "slrtx_6ddc62a5c05e420981db0abd8083e98e",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 11.6,
+          "id": "seg_70b05953a2084b9c8e1e2eaf547d74ad",
+          "start": 1.367,
+          "text": "The Pacific Tsunami Warning Center said there was no tsunami threat."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666794,
+      "status": "completed",
+      "text": "The Pacific Tsunami Warning Center said there was no tsunami threat.",
+      "usage": {
+        "input_seconds": 13.033
+      }
+    }
+  },
+  "gaze": {
+    "text": "The Pacific Tsunami Warning Center said there is no tsunami threat.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666826,
+      "confidence": 0.9938311307847936,
+      "created_at": 1798666769,
+      "error": null,
+      "id": "slrtx_7a578adb313d4728b66470d2aa6cebfb",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 11.6,
+          "id": "seg_1e4731be3f0148088a1c9a403ddf22ff",
+          "start": 1.367,
+          "text": "The Pacific Tsunami Warning Center said there is no tsunami threat."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666800,
+      "status": "completed",
+      "text": "The Pacific Tsunami Warning Center said there is no tsunami threat.",
+      "usage": {
+        "input_seconds": 13.033
+      }
+    }
+  },
+  "before": {
+    "text": "The Pacific Tsunami Warning Center said there were no reports of a tsunami.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666827,
+      "confidence": 0.9902029329552352,
+      "created_at": 1798666770,
+      "error": null,
+      "id": "slrtx_6120f48948ed4b488e75dfe1701622fa",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.533,
+          "id": "seg_ad5f1b18e3424b45b7634418277b1eed",
+          "start": 1.367,
+          "text": "The Pacific Tsunami Warning Center said there were no reports of a tsunami."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666802,
+      "status": "completed",
+      "text": "The Pacific Tsunami Warning Center said there were no reports of a tsunami.",
+      "usage": {
+        "input_seconds": 13.033
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "The Pacific Tsunami Warning Center said there is no tsunami threat.",
+    "names": []
+  }
+}

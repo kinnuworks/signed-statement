@@ -1,0 +1,121 @@
+{
+  "id": "P187",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_187_0.mov",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 568,
+      "y": 139,
+      "width": 122,
+      "height": 122
+    },
+    "sent": {
+      "x": 241.6984126984127,
+      "y": 43.14285714285714,
+      "width": 774.6031746031746,
+      "height": 580.952380952381
+    }
+  },
+  "view": {
+    "text": "Croatia and Denmark appear to have cases of H5N1, but they have not been confirmed.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666012,
+      "confidence": 0.9990278101877276,
+      "created_at": 1798665985,
+      "error": null,
+      "id": "slrtx_c3c4e02a46f9461785a54239abee0e43",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.133,
+          "id": "seg_620817af527646d99b58cedd3c24c77a",
+          "start": 2.433,
+          "text": "Croatia and Denmark appear to have cases of H5N1, but they have not been confirmed."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798665985,
+      "status": "completed",
+      "text": "Croatia and Denmark appear to have cases of H5N1, but they have not been confirmed.",
+      "usage": {
+        "input_seconds": 15.633
+      }
+    }
+  },
+  "gaze": {
+    "text": "Croatia and Denmark seem to have cases of H5N1, but it has not been confirmed.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666018,
+      "confidence": 0.9986549750634964,
+      "created_at": 1798665986,
+      "error": null,
+      "id": "slrtx_c1ac4e98668a420fbfeab73654fc70de",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.133,
+          "id": "seg_1c560e5597704a0dae4070f849330044",
+          "start": 2.433,
+          "text": "Croatia and Denmark seem to have cases of H5N1, but it has not been confirmed."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798665986,
+      "status": "completed",
+      "text": "Croatia and Denmark seem to have cases of H5N1, but it has not been confirmed.",
+      "usage": {
+        "input_seconds": 15.633
+      }
+    }
+  },
+  "before": {
+    "text": "Croatia and Denmark appear to have H5N1, but it has not been confirmed.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666016,
+      "confidence": 0.9988075979578844,
+      "created_at": 1798665987,
+      "error": null,
+      "id": "slrtx_1dcc06e43dc3486eba4c75a3c6dbb478",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.033,
+          "id": "seg_a0b53ecd338d49c58773877baff1fdda",
+          "start": 2.467,
+          "text": "Croatia and Denmark appear to have H5N1, but it has not been confirmed."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798665987,
+      "status": "completed",
+      "text": "Croatia and Denmark appear to have H5N1, but it has not been confirmed.",
+      "usage": {
+        "input_seconds": 15.633
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Croatia and Denmark seem to have cases of H5N1, but it has not been confirmed.",
+    "names": []
+  }
+}

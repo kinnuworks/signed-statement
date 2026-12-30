@@ -1,0 +1,121 @@
+{
+  "id": "P286",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_286_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 534,
+      "y": 178,
+      "width": 96,
+      "height": 96
+    },
+    "sent": {
+      "x": 277.23809523809524,
+      "y": 102.57142857142856,
+      "width": 609.5238095238095,
+      "height": 457.14285714285717
+    }
+  },
+  "view": {
+    "text": "He later moved to Addenbrooke's Hospital in Cambridge.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666875,
+      "confidence": 0.9984893528614642,
+      "created_at": 1798666796,
+      "error": null,
+      "id": "slrtx_b137a3e394f94a6aaef995bc5863a49f",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.533,
+          "id": "seg_a126b70385c044a8a844ade61f3f720a",
+          "start": 2.1,
+          "text": "He later moved to Addenbrooke's Hospital in Cambridge."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666851,
+      "status": "completed",
+      "text": "He later moved to Addenbrooke's Hospital in Cambridge.",
+      "usage": {
+        "input_seconds": 11.367
+      }
+    }
+  },
+  "gaze": {
+    "text": "He later moved to Addenbrooke's Hospital in Cambridge.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666881,
+      "confidence": 0.9984893528614642,
+      "created_at": 1798666797,
+      "error": null,
+      "id": "slrtx_d9eb8e7d9fdc46cbb37da638bdec1205",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.533,
+          "id": "seg_4f8e49fa226749298f6618f12d53b60e",
+          "start": 2.1,
+          "text": "He later moved to Addenbrooke's Hospital in Cambridge."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666855,
+      "status": "completed",
+      "text": "He later moved to Addenbrooke's Hospital in Cambridge.",
+      "usage": {
+        "input_seconds": 11.367
+      }
+    }
+  },
+  "before": {
+    "text": "After that, I moved to Addenbrooke's Hospital.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666893,
+      "confidence": 0.9985124672492536,
+      "created_at": 1798666797,
+      "error": null,
+      "id": "slrtx_64d75414d2884830b7d78ef7b01d597b",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.8,
+          "id": "seg_86e6ed1c05d7445caba35b5260c070b5",
+          "start": 3.3,
+          "text": "After that, I moved to Addenbrooke's Hospital."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666869,
+      "status": "completed",
+      "text": "After that, I moved to Addenbrooke's Hospital.",
+      "usage": {
+        "input_seconds": 11.367
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "He later moved to Addenbrooke's Hospital in Cambridge.",
+    "names": []
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "P226",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_226_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 524,
+      "y": 181,
+      "width": 95,
+      "height": 95
+    },
+    "sent": {
+      "x": 269.91269841269843,
+      "y": 106.35714285714285,
+      "width": 603.1746031746031,
+      "height": 452.3809523809524
+    }
+  },
+  "view": {
+    "text": "The rock music tour is touring the U.S. and Canada until September 16.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666133,
+      "confidence": 0.9968411798207698,
+      "created_at": 1798666086,
+      "error": null,
+      "id": "slrtx_0499a77cf2b34666ab68b288581fada8",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.9,
+          "id": "seg_4e7e059da61d4c4186cb32622d30e7cd",
+          "start": 1.333,
+          "text": "The rock music tour is touring the U.S. and Canada until September 16."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666108,
+      "status": "completed",
+      "text": "The rock music tour is touring the U.S. and Canada until September 16.",
+      "usage": {
+        "input_seconds": 10.167
+      }
+    }
+  },
+  "gaze": {
+    "text": "The rock band's tour is happening across the United States and Canada until September 16.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666133,
+      "confidence": 0.9970064560820054,
+      "created_at": 1798666087,
+      "error": null,
+      "id": "slrtx_cbd3688f5f134e23960590cdc11e23c0",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.8,
+          "id": "seg_f447745334054b8bb3853802566f528c",
+          "start": 1.633,
+          "text": "The rock band's tour is happening across the United States and Canada until September 16."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666110,
+      "status": "completed",
+      "text": "The rock band's tour is happening across the United States and Canada until September 16.",
+      "usage": {
+        "input_seconds": 10.167
+      }
+    }
+  },
+  "before": {
+    "text": "and Canada until September.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666148,
+      "confidence": 0.999865699549828,
+      "created_at": 1798666087,
+      "error": null,
+      "id": "slrtx_a77223fa79b34f58b8042b2e952182a2",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.033,
+          "id": "seg_c46a1be6a2c74f42be15a9880985786c",
+          "start": 5.8,
+          "text": "and Canada until September."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666126,
+      "status": "completed",
+      "text": "and Canada until September.",
+      "usage": {
+        "input_seconds": 10.167
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "The rock band's tour is happening across the United States and Canada until September 16.",
+    "names": []
+  }
+}

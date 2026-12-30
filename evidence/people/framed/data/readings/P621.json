@@ -1,0 +1,121 @@
+{
+  "id": "P621",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_621_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 548,
+      "y": 152,
+      "width": 137,
+      "height": 137
+    },
+    "sent": {
+      "x": 181.57936507936506,
+      "y": 44.35714285714283,
+      "width": 869.8412698412699,
+      "height": 652.3809523809524
+    }
+  },
+  "view": {
+    "text": "This helps insects by giving them a wide selection of small places to hide from predators.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666176,
+      "confidence": 0.9908659508921056,
+      "created_at": 1798666151,
+      "error": null,
+      "id": "slrtx_6cdadd81e6074a42bf70fb2016d8d830",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.467,
+          "id": "seg_0fadd51e87564855bbdf68d11588498d",
+          "start": 1.167,
+          "text": "This helps insects by giving them a wide selection of small places to hide from predators."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666151,
+      "status": "completed",
+      "text": "This helps insects by giving them a wide selection of small places to hide from predators.",
+      "usage": {
+        "input_seconds": 14.633
+      }
+    }
+  },
+  "before": {
+    "text": "This gives insects a wide range of places to hide from predators.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666185,
+      "confidence": 0.9924972966745778,
+      "created_at": 1798666161,
+      "error": null,
+      "id": "slrtx_5c5d0f61c0eb418cbdd8a5bc32c00fa7",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.333,
+          "id": "seg_bda21274cd76496b83d2cbe998b6db85",
+          "start": 1.167,
+          "text": "This gives insects a wide range of places to hide from predators."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666161,
+      "status": "completed",
+      "text": "This gives insects a wide range of places to hide from predators.",
+      "usage": {
+        "input_seconds": 14.633
+      }
+    }
+  },
+  "gaze": {
+    "text": "This helps insects have a wider range of places to hide from predators.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666185,
+      "confidence": 0.99310404622501,
+      "created_at": 1798666157,
+      "error": null,
+      "id": "slrtx_d2c1643dca5c40b5a960e26368f7e6f1",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.333,
+          "id": "seg_038911b710dd44918d8ceeea4348c2c1",
+          "start": 1.167,
+          "text": "This helps insects have a wider range of places to hide from predators."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666158,
+      "status": "completed",
+      "text": "This helps insects have a wider range of places to hide from predators.",
+      "usage": {
+        "input_seconds": 14.633
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "This helps insects have a wider range of places to hide from predators.",
+    "names": []
+  }
+}

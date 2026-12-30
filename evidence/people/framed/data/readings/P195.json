@@ -1,0 +1,123 @@
+{
+  "id": "P195",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_195_0.mov",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 565,
+      "y": 121,
+      "width": 142,
+      "height": 142
+    },
+    "sent": {
+      "x": 185.20634920634916,
+      "y": 9.428571428571388,
+      "width": 901.5873015873017,
+      "height": 676.1904761904763
+    }
+  },
+  "view": {
+    "text": "Bachmann, who won the Ames Straw Poll, decided to end her campaign.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666551,
+      "confidence": 0.9935598718204016,
+      "created_at": 1798666508,
+      "error": null,
+      "id": "slrtx_dd2760eaf55f449b86c58ea20ea0f39b",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.4,
+          "id": "seg_6caacfc3b93840eda086bc11bb1472da",
+          "start": 3.367,
+          "text": "Bachmann, who won the Ames Straw Poll, decided to end her campaign."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666521,
+      "status": "completed",
+      "text": "Bachmann, who won the Ames Straw Poll, decided to end her campaign.",
+      "usage": {
+        "input_seconds": 17.6
+      }
+    }
+  },
+  "gaze": {
+    "text": "Bachmann, who won the Ames Straw Poll in August, has decided to end her campaign.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666553,
+      "confidence": 0.9948573329824888,
+      "created_at": 1798666510,
+      "error": null,
+      "id": "slrtx_9c5d82b46a5447a8842427870c99825d",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.4,
+          "id": "seg_353b2a06ceef4e789ac31d7fd3e88ab5",
+          "start": 3.367,
+          "text": "Bachmann, who won the Ames Straw Poll in August, has decided to end her campaign."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666521,
+      "status": "completed",
+      "text": "Bachmann, who won the Ames Straw Poll in August, has decided to end her campaign.",
+      "usage": {
+        "input_seconds": 17.6
+      }
+    }
+  },
+  "before": {
+    "text": "Bachmann, who won the Ames Straw Poll in August, decided to end her campaign.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666565,
+      "confidence": 0.9957136077384092,
+      "created_at": 1798666513,
+      "error": null,
+      "id": "slrtx_55529da82a8f4cd1bff3c806c1b6ceba",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.4,
+          "id": "seg_ba5ecb0a9fe444979478ada4b8e41dbb",
+          "start": 3.367,
+          "text": "Bachmann, who won the Ames Straw Poll in August, decided to end her campaign."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666538,
+      "status": "completed",
+      "text": "Bachmann, who won the Ames Straw Poll in August, decided to end her campaign.",
+      "usage": {
+        "input_seconds": 17.6
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "",
+    "secondPart": "in August",
+    "compared": "Bachmann, who won the Ames Straw Poll in August, has decided to end her campaign.",
+    "names": [
+      "Bachmann"
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "P665",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_665_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 570,
+      "y": 142,
+      "width": 143,
+      "height": 143
+    },
+    "sent": {
+      "x": 187.53174603174602,
+      "y": 29.64285714285714,
+      "width": 907.936507936508,
+      "height": 680.952380952381
+    }
+  },
+  "view": {
+    "text": "Virtual team members usually work as a point of contact (POC) for their physical groups.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798665795,
+      "confidence": 0.9913343296066168,
+      "created_at": 1798665771,
+      "error": null,
+      "id": "slrtx_a1ec68dc3230423f82475e924da685a9",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.4,
+          "id": "seg_ab02568104a6441c9e2a574c43440995",
+          "start": 1.233,
+          "text": "Virtual team members usually work as a point of contact (POC) for their physical groups."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798665771,
+      "status": "completed",
+      "text": "Virtual team members usually work as a point of contact (POC) for their physical groups.",
+      "usage": {
+        "input_seconds": 13.533
+      }
+    }
+  },
+  "gaze": {
+    "text": "Virtual team members usually function as a point of contact for their physical group.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798665805,
+      "confidence": 0.9961638660494893,
+      "created_at": 1798665779,
+      "error": null,
+      "id": "slrtx_251be7f45d194c2283d2f16f708365a5",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.4,
+          "id": "seg_eb47fa1a4409454894e0a91d0976683f",
+          "start": 1.233,
+          "text": "Virtual team members usually function as a point of contact for their physical group."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798665780,
+      "status": "completed",
+      "text": "Virtual team members usually function as a point of contact for their physical group.",
+      "usage": {
+        "input_seconds": 13.533
+      }
+    }
+  },
+  "before": {
+    "text": "Virtual team members usually work as a point of contact for their physical group.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798665812,
+      "confidence": 0.9964903353630268,
+      "created_at": 1798665787,
+      "error": null,
+      "id": "slrtx_feff2b30dd064f54acae6a8f5cff03b9",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.4,
+          "id": "seg_1f752fd04dd34d2d961c20297fb43faf",
+          "start": 1.233,
+          "text": "Virtual team members usually work as a point of contact for their physical group."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798665788,
+      "status": "completed",
+      "text": "Virtual team members usually work as a point of contact for their physical group.",
+      "usage": {
+        "input_seconds": 13.533
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Virtual team members usually function as a point of contact for their physical group.",
+    "names": []
+  }
+}

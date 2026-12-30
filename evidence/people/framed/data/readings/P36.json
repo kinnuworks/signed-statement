@@ -1,0 +1,121 @@
+{
+  "id": "P36",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_36_0.mov",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 590,
+      "y": 137,
+      "width": 115,
+      "height": 115
+    },
+    "sent": {
+      "x": 282.42063492063494,
+      "y": 46.64285714285714,
+      "width": 730.1587301587301,
+      "height": 547.6190476190476
+    }
+  },
+  "view": {
+    "text": "Police say they believe the suspect in the attack is a member of the Islamic State militant group (ISIL/Daesh).",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666726,
+      "confidence": 0.9510736602986612,
+      "created_at": 1798666697,
+      "error": null,
+      "id": "slrtx_282153ea8f624834b62a8a2eb69b01f2",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 15.133,
+          "id": "seg_29863082cd364333a7283764d9c79f9b",
+          "start": 2.633,
+          "text": "Police say they believe the suspect in the attack is a member of the Islamic State militant group (ISIL/Daesh)."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666698,
+      "status": "completed",
+      "text": "Police say they believe the suspect in the attack is a member of the Islamic State militant group (ISIL/Daesh).",
+      "usage": {
+        "input_seconds": 17.467
+      }
+    }
+  },
+  "gaze": {
+    "text": "Police say the suspect in the attack is believed to be a member of Daesh, the Islamic militant group.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666730,
+      "confidence": 0.9764778187672272,
+      "created_at": 1798666700,
+      "error": null,
+      "id": "slrtx_7259e3b1b2994174a0e10513b649c5f5",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 15.033,
+          "id": "seg_a050a7c244924643bc80257b4dedc32d",
+          "start": 2.933,
+          "text": "Police say the suspect in the attack is believed to be a member of Daesh, the Islamic militant group."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666700,
+      "status": "completed",
+      "text": "Police say the suspect in the attack is believed to be a member of Daesh, the Islamic militant group.",
+      "usage": {
+        "input_seconds": 17.467
+      }
+    }
+  },
+  "before": {
+    "text": "Police say they believe the suspects in the attack are Daesh (ISIL) militants.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666732,
+      "confidence": 0.9933971877837682,
+      "created_at": 1798666703,
+      "error": null,
+      "id": "slrtx_4fe2a5338ba24e60945158e67c8560e6",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 15,
+          "id": "seg_8ef04237d72a475993a8da689f115ffc",
+          "start": 2.9,
+          "text": "Police say they believe the suspects in the attack are Daesh (ISIL) militants."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666703,
+      "status": "completed",
+      "text": "Police say they believe the suspects in the attack are Daesh (ISIL) militants.",
+      "usage": {
+        "input_seconds": 17.467
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Police say the suspect in the attack is believed to be a member of Daesh, the Islamic militant group.",
+    "names": []
+  }
+}

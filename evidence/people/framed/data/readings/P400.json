@@ -1,0 +1,121 @@
+{
+  "id": "P400",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_400_0.mp4",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 661,
+      "y": 104,
+      "width": 179,
+      "height": 179
+    },
+    "sent": {
+      "x": 270.5,
+      "y": 0,
+      "width": 960,
+      "height": 720
+    }
+  },
+  "view": {
+    "text": "The man found new land, but the native Eskimo had already been living there for a long time.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798665541,
+      "confidence": 0.9986661489692312,
+      "created_at": 1798665516,
+      "error": null,
+      "id": "slrtx_60618d0155e946b4a35991f7370a97f8",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.767,
+          "id": "seg_d300b85b444d4709b92b659e27e00706",
+          "start": 1.533,
+          "text": "The man found new land, but the native Eskimo had already been living there for a long time."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798665516,
+      "status": "completed",
+      "text": "The man found new land, but the native Eskimo had already been living there for a long time.",
+      "usage": {
+        "input_seconds": 15.4
+      }
+    }
+  },
+  "before": {
+    "text": "The man found a new land, but the native Eskimo had already been living there for a long time.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798665546,
+      "confidence": 0.9983472048588944,
+      "created_at": 1798665521,
+      "error": null,
+      "id": "slrtx_b0f3ac2c138249cca071a6d37c4e9588",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.767,
+          "id": "seg_61fa0f6300a947c18a46a598d05d491d",
+          "start": 1.533,
+          "text": "The man found a new land, but the native Eskimo had already been living there for a long time."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798665521,
+      "status": "completed",
+      "text": "The man found a new land, but the native Eskimo had already been living there for a long time.",
+      "usage": {
+        "input_seconds": 15.4
+      }
+    }
+  },
+  "gaze": {
+    "text": "The man \"discovered\" the land, but the native Eskimos had already been living there for a long time.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798665547,
+      "confidence": 0.993663533880382,
+      "created_at": 1798665519,
+      "error": null,
+      "id": "slrtx_d653d75c19254beab115e4d22651f8f5",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.767,
+          "id": "seg_da6a8961a4004a44bc73e66e5dd1f9b8",
+          "start": 1.533,
+          "text": "The man \"discovered\" the land, but the native Eskimos had already been living there for a long time."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798665519,
+      "status": "completed",
+      "text": "The man \"discovered\" the land, but the native Eskimos had already been living there for a long time.",
+      "usage": {
+        "input_seconds": 15.4
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "The man \"discovered\" the land, but the native Eskimos had already been living there for a long time.",
+    "names": []
+  }
+}

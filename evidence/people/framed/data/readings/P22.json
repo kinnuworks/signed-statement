@@ -1,0 +1,124 @@
+{
+  "id": "P22",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_22_0.mov",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 570,
+      "y": 120,
+      "width": 126,
+      "height": 126
+    },
+    "sent": {
+      "x": 233,
+      "y": 21,
+      "width": 800,
+      "height": 600
+    }
+  },
+  "view": {
+    "text": "Gosling and Stone were nominated for Best Actor and Best Actress, respectively.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666096,
+      "confidence": 0.992922792554876,
+      "created_at": 1798666032,
+      "error": null,
+      "id": "slrtx_c506e4f228934565bacaf87c295f264b",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.867,
+          "id": "seg_e8dafa4ba4814326944b557706e91bb4",
+          "start": 3.9,
+          "text": "Gosling and Stone were nominated for Best Actor and Best Actress, respectively."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666067,
+      "status": "completed",
+      "text": "Gosling and Stone were nominated for Best Actor and Best Actress, respectively.",
+      "usage": {
+        "input_seconds": 17.567
+      }
+    }
+  },
+  "gaze": {
+    "text": "Gosling and Stone were nominated for Best Actor and Best Actress.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666105,
+      "confidence": 0.9985278451878912,
+      "created_at": 1798666036,
+      "error": null,
+      "id": "slrtx_3eb30c18ae494bfbb5a80da48ba18035",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.867,
+          "id": "seg_f4746c0ef2f24cfc9f250bd14c013e3c",
+          "start": 3.9,
+          "text": "Gosling and Stone were nominated for Best Actor and Best Actress."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666073,
+      "status": "completed",
+      "text": "Gosling and Stone were nominated for Best Actor and Best Actress.",
+      "usage": {
+        "input_seconds": 17.567
+      }
+    }
+  },
+  "before": {
+    "text": "Gosling and Stone were nominated for Best Actor and Best Actress, respectively.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666108,
+      "confidence": 0.992860809736376,
+      "created_at": 1798666039,
+      "error": null,
+      "id": "slrtx_64a84edee00d4201a7e8914de4354ada",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.867,
+          "id": "seg_7efa6d21ffc54a6b9bc69ed6c85ea03f",
+          "start": 3.9,
+          "text": "Gosling and Stone were nominated for Best Actor and Best Actress, respectively."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666079,
+      "status": "completed",
+      "text": "Gosling and Stone were nominated for Best Actor and Best Actress, respectively.",
+      "usage": {
+        "input_seconds": 17.567
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Gosling and Stone were nominated for Best Actor and Best Actress.",
+    "names": [
+      "Gosling",
+      "Stone"
+    ]
+  }
+}

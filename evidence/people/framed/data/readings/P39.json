@@ -1,0 +1,121 @@
+{
+  "id": "P39",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_39_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 596,
+      "y": 145,
+      "width": 124,
+      "height": 124
+    },
+    "sent": {
+      "x": 264.3492063492064,
+      "y": 47.571428571428555,
+      "width": 787.3015873015872,
+      "height": 590.4761904761905
+    }
+  },
+  "view": {
+    "text": "The Rossby number is small, which means the star is less active.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666855,
+      "confidence": 0.9968666010449756,
+      "created_at": 1798666776,
+      "error": null,
+      "id": "slrtx_ea0026f487d349299552292bbeec010a",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.733,
+          "id": "seg_5bdf138fb17447be964306fea5dcc30d",
+          "start": 2.3,
+          "text": "The Rossby number is small, which means the star is less active."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666827,
+      "status": "completed",
+      "text": "The Rossby number is small, which means the star is less active.",
+      "usage": {
+        "input_seconds": 16.367
+      }
+    }
+  },
+  "gaze": {
+    "text": "The Rossby number is small, which means the star is less magnetically active.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666869,
+      "confidence": 0.9934386202534315,
+      "created_at": 1798666778,
+      "error": null,
+      "id": "slrtx_7e36ea757b7347d7b3529664746a763e",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8,
+          "id": "seg_bfb7650adf7e42a08b11acd2f84e7af0",
+          "start": 2.3,
+          "text": "The Rossby number is small, which means the star is less magnetically active."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666841,
+      "status": "completed",
+      "text": "The Rossby number is small, which means the star is less magnetically active.",
+      "usage": {
+        "input_seconds": 16.367
+      }
+    }
+  },
+  "before": {
+    "text": "The Rossby number is small, which means the star is less magnetically active.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666876,
+      "confidence": 0.9933446788893184,
+      "created_at": 1798666779,
+      "error": null,
+      "id": "slrtx_eaa1a02c22494128b87d6e1f48695c4a",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8,
+          "id": "seg_0768d295a4544ffabd822d2211c8875c",
+          "start": 2.3,
+          "text": "The Rossby number is small, which means the star is less magnetically active."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666849,
+      "status": "completed",
+      "text": "The Rossby number is small, which means the star is less magnetically active.",
+      "usage": {
+        "input_seconds": 16.367
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "less active",
+    "secondPart": "less magnetically active",
+    "compared": "The Rossby number is small, which means the star is less magnetically active.",
+    "names": []
+  }
+}

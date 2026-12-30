@@ -1,0 +1,121 @@
+{
+  "id": "P696",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_696_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 608,
+      "y": 159,
+      "width": 114,
+      "height": 114
+    },
+    "sent": {
+      "x": 303.0952380952381,
+      "y": 69.42857142857142,
+      "width": 723.8095238095239,
+      "height": 542.8571428571429
+    }
+  },
+  "view": {
+    "text": "In the north, there are large populations, but in some areas there are almost no trees.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666236,
+      "confidence": 0.9836957172737528,
+      "created_at": 1798666209,
+      "error": null,
+      "id": "slrtx_0c2cd0d593364b268a82e497ba1641b9",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.567,
+          "id": "seg_b32b872541b94e2286e87faaae3e0cf4",
+          "start": 1.933,
+          "text": "In the north, there are large populations, but in some areas there are almost no trees."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666209,
+      "status": "completed",
+      "text": "In the north, there are large populations, but in some areas there are almost no trees.",
+      "usage": {
+        "input_seconds": 16.267
+      }
+    }
+  },
+  "gaze": {
+    "text": "The northern part is very large, but it is sparsely populated, and in some regions there are almost no trees at all.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666241,
+      "confidence": 0.9388174426586836,
+      "created_at": 1798666212,
+      "error": null,
+      "id": "slrtx_7bb141c43019492ea0e211df0bd5ffc0",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.7,
+          "id": "seg_62920e5dcfd5494182a3600638b3c5f5",
+          "start": 1.933,
+          "text": "The northern part is very large, but it is sparsely populated, and in some regions there are almost no trees at all."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666212,
+      "status": "completed",
+      "text": "The northern part is very large, but it is sparsely populated, and in some regions there are almost no trees at all.",
+      "usage": {
+        "input_seconds": 16.267
+      }
+    }
+  },
+  "before": {
+    "text": "The northern region is large and has few people, and in some areas there are almost no trees.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666242,
+      "confidence": 0.9942184518573752,
+      "created_at": 1798666214,
+      "error": null,
+      "id": "slrtx_e026c141722e4b1bbea4dad5d5833b12",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.7,
+          "id": "seg_d550ce4f00294d84a2dfef0ca0188167",
+          "start": 1.933,
+          "text": "The northern region is large and has few people, and in some areas there are almost no trees."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666214,
+      "status": "completed",
+      "text": "The northern region is large and has few people, and in some areas there are almost no trees.",
+      "usage": {
+        "input_seconds": 16.267
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "large populations",
+    "secondPart": "sparsely populated",
+    "compared": "The northern part is very large, but it is sparsely populated, and in some regions there are almost no trees at all.",
+    "names": []
+  }
+}

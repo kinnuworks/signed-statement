@@ -1,0 +1,121 @@
+{
+  "id": "P196",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_196_0.mov",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 592,
+      "y": 132,
+      "width": 123,
+      "height": 123
+    },
+    "sent": {
+      "x": 263.0238095238095,
+      "y": 35.35714285714283,
+      "width": 780.952380952381,
+      "height": 585.7142857142858
+    }
+  },
+  "view": {
+    "text": "The photographer was taken to Ronald Reagan UCLA Medical Center and later died.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666623,
+      "confidence": 0.9993171200813435,
+      "created_at": 1798666598,
+      "error": null,
+      "id": "slrtx_02e80b17396e44888bc040f7b067bc97",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.167,
+          "id": "seg_3e4feec1b4b640fa975fc6dc0a4cd524",
+          "start": 3.4,
+          "text": "The photographer was taken to Ronald Reagan UCLA Medical Center and later died."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666598,
+      "status": "completed",
+      "text": "The photographer was taken to Ronald Reagan UCLA Medical Center and later died.",
+      "usage": {
+        "input_seconds": 15.567
+      }
+    }
+  },
+  "before": {
+    "text": "The photographer was taken to Ronald Reagan UCLA Medical Center and later died.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666632,
+      "confidence": 0.9993156963167648,
+      "created_at": 1798666605,
+      "error": null,
+      "id": "slrtx_8ea936ec361c4599a328bf95cd310059",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.167,
+          "id": "seg_8c5664af1bf746e5a0514d91f333b232",
+          "start": 3.4,
+          "text": "The photographer was taken to Ronald Reagan UCLA Medical Center and later died."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666606,
+      "status": "completed",
+      "text": "The photographer was taken to Ronald Reagan UCLA Medical Center and later died.",
+      "usage": {
+        "input_seconds": 15.567
+      }
+    }
+  },
+  "gaze": {
+    "text": "The photographer was taken to Ronald Reagan UCLA Medical Center, where he later died.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666630,
+      "confidence": 0.9984252726708176,
+      "created_at": 1798666602,
+      "error": null,
+      "id": "slrtx_8db79ba4d1cc42ee9184cb484e4c344d",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.167,
+          "id": "seg_530ba934627247469f2c26e60ee9f4b2",
+          "start": 3.4,
+          "text": "The photographer was taken to Ronald Reagan UCLA Medical Center, where he later died."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666602,
+      "status": "completed",
+      "text": "The photographer was taken to Ronald Reagan UCLA Medical Center, where he later died.",
+      "usage": {
+        "input_seconds": 15.567
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "The photographer was taken to Ronald Reagan UCLA Medical Center, where he later died.",
+    "names": []
+  }
+}

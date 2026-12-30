@@ -1,0 +1,139 @@
+{
+  "id": "P698",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_698_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 592,
+      "y": 141,
+      "width": 127,
+      "height": 127
+    },
+    "sent": {
+      "x": 252.3253968253968,
+      "y": 41.214285714285694,
+      "width": 806.3492063492064,
+      "height": 604.7619047619048
+    }
+  },
+  "view": {
+    "text": "Africa and the Indian Ocean. East African islands.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666962,
+      "confidence": 0.998199714364988,
+      "created_at": 1798666904,
+      "error": null,
+      "id": "slrtx_08b417f2d29f4d29b3d4bcb21fb0e6af",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.3,
+          "id": "seg_a45e1274bf8546ff8273d6d0b701b806",
+          "start": 2.933,
+          "text": "Africa and the Indian Ocean."
+        },
+        {
+          "end": 13.967,
+          "id": "seg_724be95adc5245a6bcef9c918eaabe84",
+          "start": 10.8,
+          "text": "East African islands."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666933,
+      "status": "completed",
+      "text": "Africa and the Indian Ocean. East African islands.",
+      "usage": {
+        "input_seconds": 18
+      }
+    }
+  },
+  "gaze": {
+    "text": "Africa is on the Indian Ocean. There are islands off East Africa.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666969,
+      "confidence": 0.9926965636617624,
+      "created_at": 1798666905,
+      "error": null,
+      "id": "slrtx_9cec10741f8b4a85b3d1c5d579b3d86e",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.3,
+          "id": "seg_88b4a7bfd95745cb997903754c93408a",
+          "start": 2.933,
+          "text": "Africa is on the Indian Ocean."
+        },
+        {
+          "end": 13.567,
+          "id": "seg_732cbb6cfbb547b7ad0fadbb6e6bc29a",
+          "start": 10.8,
+          "text": "There are islands off East Africa."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666939,
+      "status": "completed",
+      "text": "Africa is on the Indian Ocean. There are islands off East Africa.",
+      "usage": {
+        "input_seconds": 18
+      }
+    }
+  },
+  "before": {
+    "text": "Africa and the Indian Ocean. East African islands.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666976,
+      "confidence": 0.998417954731696,
+      "created_at": 1798666906,
+      "error": null,
+      "id": "slrtx_9281ecc13d6e423baa2b53b3c00ccbc6",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.3,
+          "id": "seg_117d27ffb21f43ab997eb7f8174d62f2",
+          "start": 2.933,
+          "text": "Africa and the Indian Ocean."
+        },
+        {
+          "end": 13.967,
+          "id": "seg_ff35ae8c4d7e4c6fb4812a65a75cd9db",
+          "start": 10.8,
+          "text": "East African islands."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666948,
+      "status": "completed",
+      "text": "Africa and the Indian Ocean. East African islands.",
+      "usage": {
+        "input_seconds": 18
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "Africa and the Indian Ocean.",
+    "secondPart": "Africa is on the Indian Ocean.",
+    "compared": "Africa is on the Indian Ocean. There are islands off East Africa.",
+    "names": []
+  }
+}

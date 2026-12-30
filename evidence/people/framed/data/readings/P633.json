@@ -1,0 +1,121 @@
+{
+  "id": "P633",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_633_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 590,
+      "y": 196,
+      "width": 135,
+      "height": 135
+    },
+    "sent": {
+      "x": 228.92857142857144,
+      "y": 77.14285714285711,
+      "width": 857.1428571428571,
+      "height": 642.8571428571429
+    }
+  },
+  "view": {
+    "text": "Vatican City uses the Italian language for laws and government communication.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666521,
+      "confidence": 0.9991706283686888,
+      "created_at": 1798666498,
+      "error": null,
+      "id": "slrtx_5b44a696f1da456282703de8a0b942ed",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.133,
+          "id": "seg_7518b9b379fe48be8c73b09ca07f7422",
+          "start": 1.7,
+          "text": "Vatican City uses the Italian language for laws and government communication."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666498,
+      "status": "completed",
+      "text": "Vatican City uses the Italian language for laws and government communication.",
+      "usage": {
+        "input_seconds": 14.4
+      }
+    }
+  },
+  "gaze": {
+    "text": "Italian is used in Vatican City for laws and government communications.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666538,
+      "confidence": 0.9649897090404548,
+      "created_at": 1798666502,
+      "error": null,
+      "id": "slrtx_f9af08f9d0e24c159f1cb6a63637bcd8",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.533,
+          "id": "seg_1c99bd5b3fee4a8e95be6539e129d3a6",
+          "start": 1.7,
+          "text": "Italian is used in Vatican City for laws and government communications."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666513,
+      "status": "completed",
+      "text": "Italian is used in Vatican City for laws and government communications.",
+      "usage": {
+        "input_seconds": 14.4
+      }
+    }
+  },
+  "before": {
+    "text": "Vatican City uses the Italian language, particularly for laws and government communication.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666543,
+      "confidence": 0.9988943822821448,
+      "created_at": 1798666505,
+      "error": null,
+      "id": "slrtx_0b0c3215ed3940e698c7fac71cc6dcff",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.133,
+          "id": "seg_c6f1e0915be54499955331b41ee9db82",
+          "start": 1.7,
+          "text": "Vatican City uses the Italian language, particularly for laws and government communication."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666518,
+      "status": "completed",
+      "text": "Vatican City uses the Italian language, particularly for laws and government communication.",
+      "usage": {
+        "input_seconds": 14.4
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Italian is used in Vatican City for laws and government communications.",
+    "names": []
+  }
+}

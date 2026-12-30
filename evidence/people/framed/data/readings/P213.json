@@ -1,0 +1,121 @@
+{
+  "id": "P213",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_213_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 535,
+      "y": 175,
+      "width": 94,
+      "height": 94
+    },
+    "sent": {
+      "x": 283.58730158730157,
+      "y": 101.14285714285712,
+      "width": 596.8253968253969,
+      "height": 447.61904761904765
+    }
+  },
+  "view": {
+    "text": "Before The Simpsons, Simon worked on several TV shows and had a variety of jobs.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666330,
+      "confidence": 0.994585809329972,
+      "created_at": 1798666305,
+      "error": null,
+      "id": "slrtx_3d2956f9d8a54ade9d74d995d9a5e0d4",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.067,
+          "id": "seg_189080852a5146ddaf9495fcb64feebc",
+          "start": 1.433,
+          "text": "Before The Simpsons, Simon worked on several TV shows and had a variety of jobs."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666305,
+      "status": "completed",
+      "text": "Before The Simpsons, Simon worked on several TV shows and had a variety of jobs.",
+      "usage": {
+        "input_seconds": 11.6
+      }
+    }
+  },
+  "before": {
+    "text": "Experience a variety of jobs.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666352,
+      "confidence": 0.9708517603024956,
+      "created_at": 1798666312,
+      "error": null,
+      "id": "slrtx_48713c9aa4784e96b1cd5fb41c1070d3",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.967,
+          "id": "seg_a353980cc75245278f65a7448de8e3cb",
+          "start": 8.267,
+          "text": "Experience a variety of jobs."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666325,
+      "status": "completed",
+      "text": "Experience a variety of jobs.",
+      "usage": {
+        "input_seconds": 11.6
+      }
+    }
+  },
+  "gaze": {
+    "text": "Before The Simpsons, Simon worked on several TV shows and had a variety of jobs.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666350,
+      "confidence": 0.994585809329972,
+      "created_at": 1798666310,
+      "error": null,
+      "id": "slrtx_f896c6b2328a420b9fc9aa4af8a11961",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.067,
+          "id": "seg_d6d7537598644044bcd7e2236c652392",
+          "start": 1.433,
+          "text": "Before The Simpsons, Simon worked on several TV shows and had a variety of jobs."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666323,
+      "status": "completed",
+      "text": "Before The Simpsons, Simon worked on several TV shows and had a variety of jobs.",
+      "usage": {
+        "input_seconds": 11.6
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Before The Simpsons, Simon worked on several TV shows and had a variety of jobs.",
+    "names": []
+  }
+}

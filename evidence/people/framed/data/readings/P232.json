@@ -1,0 +1,121 @@
+{
+  "id": "P232",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_232_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 648,
+      "y": 118,
+      "width": 142,
+      "height": 142
+    },
+    "sent": {
+      "x": 268.20634920634916,
+      "y": 6.428571428571388,
+      "width": 901.5873015873017,
+      "height": 676.1904761904763
+    }
+  },
+  "view": {
+    "text": "There is a famous singer who sings religious devotional songs, called bhajans, for Shri Shyam.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666379,
+      "confidence": 0.985026992493272,
+      "created_at": 1798666333,
+      "error": null,
+      "id": "slrtx_471c1a4fcd804537aba126a4b06c374f",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.333,
+          "id": "seg_8ce4a3fd0dfe4792a197eed4fa71cb5b",
+          "start": 1.367,
+          "text": "There is a famous singer who sings religious devotional songs, called bhajans, for Shri Shyam."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666352,
+      "status": "completed",
+      "text": "There is a famous singer who sings religious devotional songs, called bhajans, for Shri Shyam.",
+      "usage": {
+        "input_seconds": 14.567
+      }
+    }
+  },
+  "before": {
+    "text": "A famous religious singer named Bhajan sang for Shri Shyam.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666389,
+      "confidence": 0.9996401093532018,
+      "created_at": 1798666336,
+      "error": null,
+      "id": "slrtx_276e96fcc572412da44f1a13d2e751ba",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.2,
+          "id": "seg_4b09e67b06d34bbd923a55c2c3b2ec10",
+          "start": 1.367,
+          "text": "A famous religious singer named Bhajan sang for Shri Shyam."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666363,
+      "status": "completed",
+      "text": "A famous religious singer named Bhajan sang for Shri Shyam.",
+      "usage": {
+        "input_seconds": 14.567
+      }
+    }
+  },
+  "gaze": {
+    "text": "A famous singer is touring for religious reasons, performing bhajans (devotional songs) for Shri Shyam.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666390,
+      "confidence": 0.9855446904388048,
+      "created_at": 1798666335,
+      "error": null,
+      "id": "slrtx_0df821b5ad0e4f90b4f4ceb45ca5f583",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.333,
+          "id": "seg_2a21d19186454559b1a40604a2d9d95f",
+          "start": 1.367,
+          "text": "A famous singer is touring for religious reasons, performing bhajans (devotional songs) for Shri Shyam."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666363,
+      "status": "completed",
+      "text": "A famous singer is touring for religious reasons, performing bhajans (devotional songs) for Shri Shyam.",
+      "usage": {
+        "input_seconds": 14.567
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "who sings religious devotional songs, called bhajans,",
+    "secondPart": "is touring for religious reasons, performing bhajans (devotional songs)",
+    "compared": "A famous singer is touring for religious reasons, performing bhajans (devotional songs) for Shri Shyam.",
+    "names": []
+  }
+}

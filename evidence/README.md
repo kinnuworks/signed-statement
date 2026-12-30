@@ -11,6 +11,7 @@ Signed Statement reads each signed answer with two IRIS 5 models and asks the wo
 - `run.mjs`: an avatar signs each answer, IRIS 5 View and IRIS 5 Gaze read the clip, and the app's own code in `lib/` compares the two readings and lists the accusations.
 - `score.mjs`: an AI model, different from the one in the app, marks each fact as kept, changed or missing. Changed and missing both count as wrong. The script then prints the three metrics and every miss.
 - `again.mjs`: a later check, run on 31 December 2026 after we had seen the results. It puts the saved readings and letters through the code as it is now and writes `data/again.json`. It is not the test in the plan.
+- `people/`: a second test on 60 public clips of people signing, with its own plan, run on 31 December 2026. `people/framed/`: a third, on 40 other clips, each read before and after the app frames the signer. Add `--people` or `--framed` to both commands below. The sentences and glosses are from Meta's 2M-Flores-ASL, CC BY-SA 4.0; we wrote the facts.
 - `interval.py`: works out the 95% intervals.
 - `data/`: the readings, claims and marks. Clips are left out of git because they are large; `run.mjs` makes them again.
 
@@ -41,9 +42,9 @@ To correct a mark, open `data/verdicts.json`, set `hand` to `right` or `wrong`, 
 - An accusation is listed when one of the app's claims covers at least half of its text.
 - The app also has the worker check people's names. Metrics 1 and 2 count only the comparison of the readings, as the plan says. The score shows the numbers with the name check on a separate line.
 
-## What it doesn't show
+## What the first test doesn't show
 
-- No person signs here, Deaf or hearing. An avatar faces the camera and has no pauses or slips, so the results say nothing about how a real signer would be read.
+- No person signs in it, Deaf or hearing. An avatar faces the camera and has no pauses or slips, so the results say nothing about how a real signer would be read.
 - We did not check that the avatar signed each sentence correctly. A wrong reading may start with the avatar.
 - Both models read a recorded clip. In the app, View reads live video, which can go worse on a slow line. The clips are also shrunk to 640 pixels wide at 30 frames a second before they are read.
 - When both models make the same mistake, the app has nothing to compare. Those answers are printed under "Wrong and not caught".

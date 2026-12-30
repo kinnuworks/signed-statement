@@ -1,0 +1,123 @@
+{
+  "id": "P123",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_123_0.mov",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 585,
+      "y": 172,
+      "width": 115,
+      "height": 115
+    },
+    "sent": {
+      "x": 277.42063492063494,
+      "y": 81.64285714285714,
+      "width": 730.1587301587301,
+      "height": 547.6190476190476
+    }
+  },
+  "view": {
+    "text": "After the accident, Gibson was taken to the hospital for a short time.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666241,
+      "confidence": 0.9824188546188586,
+      "created_at": 1798666216,
+      "error": null,
+      "id": "slrtx_fbcf752f174644c28afcd9039b3895b0",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.333,
+          "id": "seg_fd890326b4944c4cb0f27be6dbc5feb9",
+          "start": 1.7,
+          "text": "After the accident, Gibson was taken to the hospital for a short time."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666216,
+      "status": "completed",
+      "text": "After the accident, Gibson was taken to the hospital for a short time.",
+      "usage": {
+        "input_seconds": 9.9
+      }
+    }
+  },
+  "gaze": {
+    "text": "After the accident, Gibson was taken to the hospital, where he died shortly afterward.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666262,
+      "confidence": 0.9696344256670244,
+      "created_at": 1798666218,
+      "error": null,
+      "id": "slrtx_f763ada61eb1495dbbf3ba7d52b249be",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.6,
+          "id": "seg_d27e80b7efa14d0e9da3f1367fcfe2df",
+          "start": 1.7,
+          "text": "After the accident, Gibson was taken to the hospital, where he died shortly afterward."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666236,
+      "status": "completed",
+      "text": "After the accident, Gibson was taken to the hospital, where he died shortly afterward.",
+      "usage": {
+        "input_seconds": 9.9
+      }
+    }
+  },
+  "before": {
+    "text": "After the accident, Gibson was taken to the hospital for a short time.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666267,
+      "confidence": 0.9804521378053552,
+      "created_at": 1798666219,
+      "error": null,
+      "id": "slrtx_02db11defc204edea602aa3bbd15e66a",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.2,
+          "id": "seg_85b4dfb62c2f41a7ad1e8a0916ce001f",
+          "start": 1.7,
+          "text": "After the accident, Gibson was taken to the hospital for a short time."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666241,
+      "status": "completed",
+      "text": "After the accident, Gibson was taken to the hospital for a short time.",
+      "usage": {
+        "input_seconds": 9.9
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "for a short time",
+    "secondPart": "where he died shortly afterward",
+    "compared": "After the accident, Gibson was taken to the hospital, where he died shortly afterward.",
+    "names": [
+      "Gibson"
+    ]
+  }
+}

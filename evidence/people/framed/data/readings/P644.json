@@ -1,0 +1,121 @@
+{
+  "id": "P644",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_644_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 589,
+      "y": 162,
+      "width": 103,
+      "height": 103
+    },
+    "sent": {
+      "x": 313.515873015873,
+      "y": 81.07142857142856,
+      "width": 653.968253968254,
+      "height": 490.4761904761905
+    }
+  },
+  "view": {
+    "text": "He invented a pencil that was a great thing for people all over the world.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666630,
+      "confidence": 0.9529738108925894,
+      "created_at": 1798666607,
+      "error": null,
+      "id": "slrtx_874f555c2dc645d79da9c6b48efbc002",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 6.1,
+          "id": "seg_8490999f96c2440ab8fcd8a7bf68251b",
+          "start": 1.2,
+          "text": "He invented a pencil that was a great thing for people all over the world."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666608,
+      "status": "completed",
+      "text": "He invented a pencil that was a great thing for people all over the world.",
+      "usage": {
+        "input_seconds": 7.3
+      }
+    }
+  },
+  "gaze": {
+    "text": "The invention of the pencil was a great thing for people all over the world.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666646,
+      "confidence": 0.9330360251482466,
+      "created_at": 1798666608,
+      "error": null,
+      "id": "slrtx_bff9d0b3ff804666b64696d5be02e669",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 6.1,
+          "id": "seg_0facbd29c18943979351cf594eef975d",
+          "start": 1.2,
+          "text": "The invention of the pencil was a great thing for people all over the world."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666623,
+      "status": "completed",
+      "text": "The invention of the pencil was a great thing for people all over the world.",
+      "usage": {
+        "input_seconds": 7.3
+      }
+    }
+  },
+  "before": {
+    "text": "He invented the pencil, which was a great invention for people all over the world.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666653,
+      "confidence": 0.942695530388952,
+      "created_at": 1798666609,
+      "error": null,
+      "id": "slrtx_b1df990f01dc4e56ba20c358abd50024",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 6.067,
+          "id": "seg_3c95501f2e04460b8c93c4bdf1e88b41",
+          "start": 1.167,
+          "text": "He invented the pencil, which was a great invention for people all over the world."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666630,
+      "status": "completed",
+      "text": "He invented the pencil, which was a great invention for people all over the world.",
+      "usage": {
+        "input_seconds": 7.3
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "He invented a pencil that",
+    "secondPart": "The invention of the pencil",
+    "compared": "The invention of the pencil was a great thing for people all over the world.",
+    "names": []
+  }
+}

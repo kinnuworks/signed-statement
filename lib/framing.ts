@@ -1,6 +1,6 @@
 // Keeps the signer large enough to be read. IRIS 5 returns no text at all, and no warning, when the
-// person is small in the picture: in 60 public clips every empty reading had a face under 15% of the
-// picture's height (evidence/people). So we find the face and send the part of the picture around it.
+// person is small in the picture: in 60 public clips shrunk to 640 by 360, every empty reading had a face
+// under 15% of the picture's height (evidence/people). So we find the face and send the part around it.
 
 export type Box = { x: number; y: number; width: number; height: number };
 type Size = { width: number; height: number };

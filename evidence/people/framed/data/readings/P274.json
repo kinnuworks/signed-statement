@@ -1,0 +1,123 @@
+{
+  "id": "P274",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_274_0.mov",
+    "video": {
+      "width": 1280,
+      "height": 854
+    },
+    "face": {
+      "x": 517,
+      "y": 144,
+      "width": 207,
+      "height": 207
+    },
+    "sent": {
+      "x": 51.16666666666674,
+      "y": 0,
+      "width": 1138.6666666666665,
+      "height": 854
+    }
+  },
+  "view": {
+    "text": "On Wednesday, Carpanedo competed in two races during the event.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666363,
+      "confidence": 0.999154246638552,
+      "created_at": 1798666328,
+      "error": null,
+      "id": "slrtx_738e5989f4c5436da3eae273ccf78c85",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 16.367,
+          "id": "seg_958f656d9cc74a53b8b0c259fada6686",
+          "start": 2.667,
+          "text": "On Wednesday, Carpanedo competed in two races during the event."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666329,
+      "status": "completed",
+      "text": "On Wednesday, Carpanedo competed in two races during the event.",
+      "usage": {
+        "input_seconds": 18.567
+      }
+    }
+  },
+  "gaze": {
+    "text": "On Wednesday, Carpanedo competed in two races during the championship.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666363,
+      "confidence": 0.9993559621667204,
+      "created_at": 1798666330,
+      "error": null,
+      "id": "slrtx_2e35372dbda84721a51d8443f658473c",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 16.367,
+          "id": "seg_d7940bffa7464197a7172e23b34a1c04",
+          "start": 2.667,
+          "text": "On Wednesday, Carpanedo competed in two races during the championship."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666331,
+      "status": "completed",
+      "text": "On Wednesday, Carpanedo competed in two races during the championship.",
+      "usage": {
+        "input_seconds": 18.567
+      }
+    }
+  },
+  "before": {
+    "text": "On Wednesday's event, Carpanedo participated in two races during the competition.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666379,
+      "confidence": 0.9987370243720533,
+      "created_at": 1798666332,
+      "error": null,
+      "id": "slrtx_fec3166ff7e3495896da18cff65c7e7b",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 16.367,
+          "id": "seg_87c7770a1b4f4c6994703d34cc62c853",
+          "start": 2.667,
+          "text": "On Wednesday's event, Carpanedo participated in two races during the competition."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666350,
+      "status": "completed",
+      "text": "On Wednesday's event, Carpanedo participated in two races during the competition.",
+      "usage": {
+        "input_seconds": 18.567
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "event",
+    "secondPart": "championship",
+    "compared": "On Wednesday, Carpanedo competed in two races during the championship.",
+    "names": [
+      "Carpanedo"
+    ]
+  }
+}

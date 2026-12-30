@@ -1,0 +1,121 @@
+{
+  "id": "P983",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_983_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 594,
+      "y": 141,
+      "width": 139,
+      "height": 139
+    },
+    "sent": {
+      "x": 222.23015873015873,
+      "y": 31.785714285714278,
+      "width": 882.5396825396825,
+      "height": 661.9047619047619
+    }
+  },
+  "gaze": {
+    "text": "Before the modern era, observatories were mostly built as converted museums or educational facilities.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666406,
+      "confidence": 0.9615462574575878,
+      "created_at": 1798666357,
+      "error": null,
+      "id": "slrtx_6f6e964b31df4a51be53e7aeb0eb65ea",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.3,
+          "id": "seg_237699c742dd41c1896732b52925b842",
+          "start": 1,
+          "text": "Before the modern era, observatories were mostly built as converted museums or educational facilities."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666379,
+      "status": "completed",
+      "text": "Before the modern era, observatories were mostly built as converted museums or educational facilities.",
+      "usage": {
+        "input_seconds": 11.1
+      }
+    }
+  },
+  "view": {
+    "text": "Before the ERA was established, the building was used as a museum and an educational site.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666405,
+      "confidence": 0.9864523621661948,
+      "created_at": 1798666356,
+      "error": null,
+      "id": "slrtx_7117cfd5990e4a4f9f0dd455041beb78",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.3,
+          "id": "seg_9c60310e777f4cdb9ec2a2e6ebbc3312",
+          "start": 1,
+          "text": "Before the ERA was established, the building was used as a museum and an educational site."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666379,
+      "status": "completed",
+      "text": "Before the ERA was established, the building was used as a museum and an educational site.",
+      "usage": {
+        "input_seconds": 11.1
+      }
+    }
+  },
+  "before": {
+    "text": "Previously, the area was built up with museums and educational facilities.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666414,
+      "confidence": 0.4023282455956896,
+      "created_at": 1798666359,
+      "error": null,
+      "id": "slrtx_78d219f8269d4797abca0026f1afde39",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 4.767,
+          "id": "seg_02bdc56a9fb84bf2a655925fb736ebb6",
+          "start": 1.067,
+          "text": "Previously, the area was built up with museums and educational facilities."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666390,
+      "status": "completed",
+      "text": "Previously, the area was built up with museums and educational facilities.",
+      "usage": {
+        "input_seconds": 11.1
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "the building was used as a museum and an educational site.",
+    "secondPart": "observatories were mostly built as converted museums or educational facilities.",
+    "compared": "Before the modern era, observatories were mostly built as converted museums or educational facilities.",
+    "names": []
+  }
+}

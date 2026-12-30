@@ -1,0 +1,121 @@
+{
+  "id": "P655",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_655_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 594,
+      "y": 121,
+      "width": 136,
+      "height": 136
+    },
+    "sent": {
+      "x": 230.2539682539683,
+      "y": 14.142857142857139,
+      "width": 863.4920634920634,
+      "height": 647.6190476190476
+    }
+  },
+  "view": {
+    "text": "Content theory focuses on finding what makes people feel motivated or drawn to something.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666323,
+      "confidence": 0.9917073164889812,
+      "created_at": 1798666297,
+      "error": null,
+      "id": "slrtx_a2832d86756f4d1a912971c88caa1e0b",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 11.667,
+          "id": "seg_252f26670f95428896a868423dbe2a2f",
+          "start": 1.3,
+          "text": "Content theory focuses on finding what makes people feel motivated or drawn to something."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666297,
+      "status": "completed",
+      "text": "Content theory focuses on finding what makes people feel motivated or drawn to something.",
+      "usage": {
+        "input_seconds": 14.1
+      }
+    }
+  },
+  "gaze": {
+    "text": "Content theory focuses on finding what makes people feel welcome or drawn in.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666325,
+      "confidence": 0.9956796082682872,
+      "created_at": 1798666300,
+      "error": null,
+      "id": "slrtx_7c5372041aec4aa5991d240aaec9a81d",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.6,
+          "id": "seg_228ebea61e6140d69d0299bffe7820bf",
+          "start": 1.3,
+          "text": "Content theory focuses on finding what makes people feel welcome or drawn in."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666301,
+      "status": "completed",
+      "text": "Content theory focuses on finding what makes people feel welcome or drawn in.",
+      "usage": {
+        "input_seconds": 14.1
+      }
+    }
+  },
+  "before": {
+    "text": "Content theory focuses on finding what motivates or attracts people.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666329,
+      "confidence": 0.9912494740738648,
+      "created_at": 1798666303,
+      "error": null,
+      "id": "slrtx_22f8d5269a7a4b1f8b3af132edf120f9",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.567,
+          "id": "seg_2db6b56aaf5d4bcbbe6ffcd7be85af10",
+          "start": 1.267,
+          "text": "Content theory focuses on finding what motivates or attracts people."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666304,
+      "status": "completed",
+      "text": "Content theory focuses on finding what motivates or attracts people.",
+      "usage": {
+        "input_seconds": 14.1
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "motivated or drawn to something",
+    "secondPart": "welcome or drawn in",
+    "compared": "Content theory focuses on finding what makes people feel welcome or drawn in.",
+    "names": []
+  }
+}

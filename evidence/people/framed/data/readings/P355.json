@@ -1,0 +1,114 @@
+{
+  "id": "P355",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_355_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 511,
+      "y": 184,
+      "width": 94,
+      "height": 94
+    },
+    "sent": {
+      "x": 259.58730158730157,
+      "y": 110.14285714285712,
+      "width": 596.8253968253969,
+      "height": 447.61904761904765
+    }
+  },
+  "before": {
+    "text": "",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666767,
+      "confidence": null,
+      "created_at": 1798666746,
+      "error": null,
+      "id": "slrtx_2d85325f6dde4812ad2e9ce17cf34340",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [],
+      "sign_language": "ase",
+      "started_at": 1798666746,
+      "status": "completed",
+      "text": "",
+      "usage": {
+        "input_seconds": 10.233
+      }
+    }
+  },
+  "view": {
+    "text": "The satellite in space receives the call and then quickly sends it back to Earth.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666769,
+      "confidence": 0.9755376198158736,
+      "created_at": 1798666745,
+      "error": null,
+      "id": "slrtx_4c2ca4011c4e4bb986f99290df7eeaa1",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.433,
+          "id": "seg_b928532944b44c8a848e122f8dfee07b",
+          "start": 1.733,
+          "text": "The satellite in space receives the call and then quickly sends it back to Earth."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666745,
+      "status": "completed",
+      "text": "The satellite in space receives the call and then quickly sends it back to Earth.",
+      "usage": {
+        "input_seconds": 10.233
+      }
+    }
+  },
+  "gaze": {
+    "text": "The satellite in space receives the call, then beams it back to Earth very fast.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666771,
+      "confidence": 0.9812729011068436,
+      "created_at": 1798666746,
+      "error": null,
+      "id": "slrtx_511117e2537b412a97a75e001a3a1c97",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.433,
+          "id": "seg_9e8f600a32ff412bb8d92b1e8b0f97a3",
+          "start": 1.733,
+          "text": "The satellite in space receives the call, then beams it back to Earth very fast."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666746,
+      "status": "completed",
+      "text": "The satellite in space receives the call, then beams it back to Earth very fast.",
+      "usage": {
+        "input_seconds": 10.233
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "sends it back",
+    "secondPart": "beams it back",
+    "compared": "The satellite in space receives the call, then beams it back to Earth very fast.",
+    "names": []
+  }
+}

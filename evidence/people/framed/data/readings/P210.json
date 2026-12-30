@@ -1,0 +1,123 @@
+{
+  "id": "P210",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_210_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 613,
+      "y": 164,
+      "width": 95,
+      "height": 95
+    },
+    "sent": {
+      "x": 358.91269841269843,
+      "y": 89.35714285714285,
+      "width": 603.1746031746031,
+      "height": 452.3809523809524
+    }
+  },
+  "view": {
+    "text": "Hamilton announced that the patient was admitted to Howard University Hospital.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666042,
+      "confidence": 0.996090254455844,
+      "created_at": 1798666012,
+      "error": null,
+      "id": "slrtx_c717142159d84a9eb908b3f09e85d10e",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.767,
+          "id": "seg_c274755824af4555800f6aac787d3b55",
+          "start": 1.4,
+          "text": "Hamilton announced that the patient was admitted to Howard University Hospital."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666018,
+      "status": "completed",
+      "text": "Hamilton announced that the patient was admitted to Howard University Hospital.",
+      "usage": {
+        "input_seconds": 12.067
+      }
+    }
+  },
+  "gaze": {
+    "text": "Hamilton announced that the patient was admitted to Howard University Hospital.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666055,
+      "confidence": 0.996090254455844,
+      "created_at": 1798666016,
+      "error": null,
+      "id": "slrtx_418b3815595a42ddb6db72cea34a5f60",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.767,
+          "id": "seg_495439b99a7746bba46d0a7b43130513",
+          "start": 1.4,
+          "text": "Hamilton announced that the patient was admitted to Howard University Hospital."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666030,
+      "status": "completed",
+      "text": "Hamilton announced that the patient was admitted to Howard University Hospital.",
+      "usage": {
+        "input_seconds": 12.067
+      }
+    }
+  },
+  "before": {
+    "text": "Hamilton announced that the patient was admitted to Howard University Hospital.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666066,
+      "confidence": 0.9962282497054852,
+      "created_at": 1798666018,
+      "error": null,
+      "id": "slrtx_29f55f73891746558d383f1e2201d941",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.767,
+          "id": "seg_fb585d71e0a04b80b2601f319eae1755",
+          "start": 1.4,
+          "text": "Hamilton announced that the patient was admitted to Howard University Hospital."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666042,
+      "status": "completed",
+      "text": "Hamilton announced that the patient was admitted to Howard University Hospital.",
+      "usage": {
+        "input_seconds": 12.067
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Hamilton announced that the patient was admitted to Howard University Hospital.",
+    "names": [
+      "Hamilton"
+    ]
+  }
+}

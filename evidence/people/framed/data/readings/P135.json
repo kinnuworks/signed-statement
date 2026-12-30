@@ -1,0 +1,121 @@
+{
+  "id": "P135",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_135_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 577,
+      "y": 146,
+      "width": 109,
+      "height": 109
+    },
+    "sent": {
+      "x": 285.468253968254,
+      "y": 60.35714285714286,
+      "width": 692.063492063492,
+      "height": 519.047619047619
+    }
+  },
+  "view": {
+    "text": "Between 10 and 11 p.m. MDT, prisoners began to set fires in the yard.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666447,
+      "confidence": 0.9960171077089328,
+      "created_at": 1798666424,
+      "error": null,
+      "id": "slrtx_715aef056dc3471f9ac15c9c5724f82e",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.833,
+          "id": "seg_a1672a65750e42dba59fe1de811c0962",
+          "start": 1.533,
+          "text": "Between 10 and 11 p.m. MDT, prisoners began to set fires in the yard."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666424,
+      "status": "completed",
+      "text": "Between 10 and 11 p.m. MDT, prisoners began to set fires in the yard.",
+      "usage": {
+        "input_seconds": 10.8
+      }
+    }
+  },
+  "before": {
+    "text": "Between 10 and 11 p.m. MDT, prisoners started a fire in the yard.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666450,
+      "confidence": 0.9978569378605172,
+      "created_at": 1798666425,
+      "error": null,
+      "id": "slrtx_121cd7551a89476fafda535684264ae9",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.867,
+          "id": "seg_83050d510a094313b69b00e7b9f9b9db",
+          "start": 1.533,
+          "text": "Between 10 and 11 p.m. MDT, prisoners started a fire in the yard."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666425,
+      "status": "completed",
+      "text": "Between 10 and 11 p.m. MDT, prisoners started a fire in the yard.",
+      "usage": {
+        "input_seconds": 10.8
+      }
+    }
+  },
+  "gaze": {
+    "text": "Between 10 and 11 p.m. MDT, prisoners began a fire in the yard.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666451,
+      "confidence": 0.997970363359123,
+      "created_at": 1798666425,
+      "error": null,
+      "id": "slrtx_b6b8cdfb6dba47339597ce30990b1c90",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.833,
+          "id": "seg_c91fd8da05304552b0ae890082548411",
+          "start": 1.533,
+          "text": "Between 10 and 11 p.m. MDT, prisoners began a fire in the yard."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666425,
+      "status": "completed",
+      "text": "Between 10 and 11 p.m. MDT, prisoners began a fire in the yard.",
+      "usage": {
+        "input_seconds": 10.8
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "set fires",
+    "secondPart": "began a fire",
+    "compared": "Between 10 and 11 p.m. MDT, prisoners began a fire in the yard.",
+    "names": []
+  }
+}

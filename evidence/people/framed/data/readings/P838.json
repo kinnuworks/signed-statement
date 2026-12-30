@@ -1,0 +1,121 @@
+{
+  "id": "P838",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_838_0.mov",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 553,
+      "y": 162,
+      "width": 104,
+      "height": 104
+    },
+    "sent": {
+      "x": 274.8412698412699,
+      "y": 80.28571428571428,
+      "width": 660.3174603174602,
+      "height": 495.23809523809524
+    }
+  },
+  "view": {
+    "text": "Curry can be either dry or wet, depending on how much liquid it contains.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798665476,
+      "confidence": 0.994634041924358,
+      "created_at": 1798665452,
+      "error": null,
+      "id": "slrtx_f599f2c1cb5a42fe9d0ea9fca4bc5887",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.267,
+          "id": "seg_28b008ac8e74413bb6335aac03bd1a15",
+          "start": 2.233,
+          "text": "Curry can be either dry or wet, depending on how much liquid it contains."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798665452,
+      "status": "completed",
+      "text": "Curry can be either dry or wet, depending on how much liquid it contains.",
+      "usage": {
+        "input_seconds": 10.433
+      }
+    }
+  },
+  "gaze": {
+    "text": "Curry can be either dry or wet, depending on how much liquid is used.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798665478,
+      "confidence": 0.9967405775130084,
+      "created_at": 1798665453,
+      "error": null,
+      "id": "slrtx_800600cae2454b24b2894de85a52aa1e",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.267,
+          "id": "seg_ce917f3fef9c41e29db9c3d1152df347",
+          "start": 2.233,
+          "text": "Curry can be either dry or wet, depending on how much liquid is used."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798665453,
+      "status": "completed",
+      "text": "Curry can be either dry or wet, depending on how much liquid is used.",
+      "usage": {
+        "input_seconds": 10.433
+      }
+    }
+  },
+  "before": {
+    "text": "Curry can be either dry or wet, depending on how much liquid it contains.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798665482,
+      "confidence": 0.9946995716489117,
+      "created_at": 1798665453,
+      "error": null,
+      "id": "slrtx_a57144c8fc7747bf8fdb5766ff20bd19",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.267,
+          "id": "seg_a5488a444dd74582a6ea31770fcb0dbe",
+          "start": 2.233,
+          "text": "Curry can be either dry or wet, depending on how much liquid it contains."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798665454,
+      "status": "completed",
+      "text": "Curry can be either dry or wet, depending on how much liquid it contains.",
+      "usage": {
+        "input_seconds": 10.433
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Curry can be either dry or wet, depending on how much liquid is used.",
+    "names": []
+  }
+}

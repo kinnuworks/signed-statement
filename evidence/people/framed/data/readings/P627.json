@@ -1,0 +1,121 @@
+{
+  "id": "P627",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_627_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 570,
+      "y": 183,
+      "width": 133,
+      "height": 133
+    },
+    "sent": {
+      "x": 214.27777777777777,
+      "y": 78.49999999999997,
+      "width": 844.4444444444445,
+      "height": 633.3333333333334
+    }
+  },
+  "view": {
+    "text": "The Amazon is one of the largest rivers in the world, sometimes reaching up to six miles wide.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666939,
+      "confidence": 0.9838189323601296,
+      "created_at": 1798666894,
+      "error": null,
+      "id": "slrtx_e5821f8faf864460b238fefb6cabe962",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 15.867,
+          "id": "seg_8b1bd79319794ba4ae057500cae47e55",
+          "start": 2.3,
+          "text": "The Amazon is one of the largest rivers in the world, sometimes reaching up to six miles wide."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666909,
+      "status": "completed",
+      "text": "The Amazon is one of the largest rivers in the world, sometimes reaching up to six miles wide.",
+      "usage": {
+        "input_seconds": 17.9
+      }
+    }
+  },
+  "gaze": {
+    "text": "The Amazon is one of the largest rivers in the world, and in some places it can be up to six miles wide.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666948,
+      "confidence": 0.9282946044654334,
+      "created_at": 1798666898,
+      "error": null,
+      "id": "slrtx_e7251b30b52b4aa8b67516ee02c309aa",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 15.867,
+          "id": "seg_573dc57e165a4f69844a00feb46e5148",
+          "start": 2.3,
+          "text": "The Amazon is one of the largest rivers in the world, and in some places it can be up to six miles wide."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666918,
+      "status": "completed",
+      "text": "The Amazon is one of the largest rivers in the world, and in some places it can be up to six miles wide.",
+      "usage": {
+        "input_seconds": 17.9
+      }
+    }
+  },
+  "before": {
+    "text": "The Amazon is one of the largest rivers in the world, sometimes reaching up to 6 miles wide.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666962,
+      "confidence": 0.986088453198694,
+      "created_at": 1798666902,
+      "error": null,
+      "id": "slrtx_4691a4db179744b9aab024d9d97c3974",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 15.867,
+          "id": "seg_63c502cbdaa94f94a069295027b48309",
+          "start": 2.3,
+          "text": "The Amazon is one of the largest rivers in the world, sometimes reaching up to 6 miles wide."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666932,
+      "status": "completed",
+      "text": "The Amazon is one of the largest rivers in the world, sometimes reaching up to 6 miles wide.",
+      "usage": {
+        "input_seconds": 17.9
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "The Amazon is one of the largest rivers in the world, and in some places it can be up to six miles wide.",
+    "names": []
+  }
+}

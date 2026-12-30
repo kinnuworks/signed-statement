@@ -1,0 +1,121 @@
+{
+  "id": "P406",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_406_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 550,
+      "y": 91,
+      "width": 161,
+      "height": 161
+    },
+    "sent": {
+      "x": 150.5,
+      "y": 0,
+      "width": 960,
+      "height": 720
+    }
+  },
+  "view": {
+    "text": "It seems that this document is labeled.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666777,
+      "confidence": 0.9904044754228172,
+      "created_at": 1798666753,
+      "error": null,
+      "id": "slrtx_895ba544ded94d6fbdde007a2297d30e",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.7,
+          "id": "seg_a0640bd141314a708ce03b0213f490a4",
+          "start": 4.467,
+          "text": "It seems that this document is labeled."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666753,
+      "status": "completed",
+      "text": "It seems that this document is labeled.",
+      "usage": {
+        "input_seconds": 12.733
+      }
+    }
+  },
+  "gaze": {
+    "text": "It seems that this document is already labeled.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666793,
+      "confidence": 0.9836561696540996,
+      "created_at": 1798666754,
+      "error": null,
+      "id": "slrtx_5ec891420e49435b8694275013ad7197",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.7,
+          "id": "seg_ccd4af0197ff423bb207f2f49377ac2b",
+          "start": 4.467,
+          "text": "It seems that this document is already labeled."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666767,
+      "status": "completed",
+      "text": "It seems that this document is already labeled.",
+      "usage": {
+        "input_seconds": 12.733
+      }
+    }
+  },
+  "before": {
+    "text": "It seems that this document is labeled.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666794,
+      "confidence": 0.990703006242626,
+      "created_at": 1798666755,
+      "error": null,
+      "id": "slrtx_47a98d2366ee4a26b4f62bbc2546d113",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.7,
+          "id": "seg_bc9e1b05f4d84047833ff9ea2eb4821c",
+          "start": 4.467,
+          "text": "It seems that this document is labeled."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666769,
+      "status": "completed",
+      "text": "It seems that this document is labeled.",
+      "usage": {
+        "input_seconds": 12.733
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "",
+    "secondPart": "already",
+    "compared": "It seems that this document is already labeled.",
+    "names": []
+  }
+}

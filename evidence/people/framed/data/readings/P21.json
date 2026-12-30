@@ -1,0 +1,124 @@
+{
+  "id": "P21",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_21_0.mov",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 589,
+      "y": 118,
+      "width": 131,
+      "height": 131
+    },
+    "sent": {
+      "x": 238.6269841269841,
+      "y": 15.071428571428555,
+      "width": 831.7460317460318,
+      "height": 623.8095238095239
+    }
+  },
+  "view": {
+    "text": "The movie features two lead actors, Ryan Gosling and Emma Stone, who have been nominated for all the major awards.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666110,
+      "confidence": 0.9959449524829656,
+      "created_at": 1798666075,
+      "error": null,
+      "id": "slrtx_e082fd67c7ae4016a89dcfc39599d53c",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 18.267,
+          "id": "seg_a81321f4627d421aa67c5327d83e842b",
+          "start": 3.9,
+          "text": "The movie features two lead actors, Ryan Gosling and Emma Stone, who have been nominated for all the major awards."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666082,
+      "status": "completed",
+      "text": "The movie features two lead actors, Ryan Gosling and Emma Stone, who have been nominated for all the major awards.",
+      "usage": {
+        "input_seconds": 21.767
+      }
+    }
+  },
+  "gaze": {
+    "text": "The movie's two lead actors, Ryan Gosling and Emma Stone, have been nominated for awards in all the major categories.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666125,
+      "confidence": 0.99770999432154,
+      "created_at": 1798666077,
+      "error": null,
+      "id": "slrtx_091f8cebd5e34ba9905e918bc49d7a4c",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 18.133,
+          "id": "seg_7d22cb2903c34a3885c8cb852ab0e844",
+          "start": 3.9,
+          "text": "The movie's two lead actors, Ryan Gosling and Emma Stone, have been nominated for awards in all the major categories."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666097,
+      "status": "completed",
+      "text": "The movie's two lead actors, Ryan Gosling and Emma Stone, have been nominated for awards in all the major categories.",
+      "usage": {
+        "input_seconds": 21.767
+      }
+    }
+  },
+  "before": {
+    "text": "The movie features two lead actors, Ryan Gosling and Emma Stone, who have been nominated for all the major awards.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666134,
+      "confidence": 0.9958473584379371,
+      "created_at": 1798666079,
+      "error": null,
+      "id": "slrtx_be4b916d879947278dbb462b3c37e7c3",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 18.267,
+          "id": "seg_baf77a39710d40359c3699d2b53b5b29",
+          "start": 3.9,
+          "text": "The movie features two lead actors, Ryan Gosling and Emma Stone, who have been nominated for all the major awards."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666105,
+      "status": "completed",
+      "text": "The movie features two lead actors, Ryan Gosling and Emma Stone, who have been nominated for all the major awards.",
+      "usage": {
+        "input_seconds": 21.767
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "The movie's two lead actors, Ryan Gosling and Emma Stone, have been nominated for awards in all the major categories.",
+    "names": [
+      "Ryan Gosling",
+      "Emma Stone"
+    ]
+  }
+}

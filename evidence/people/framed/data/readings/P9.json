@@ -1,0 +1,123 @@
+{
+  "id": "P9",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_9_0.mov",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 599,
+      "y": 119,
+      "width": 124,
+      "height": 124
+    },
+    "sent": {
+      "x": 267.3492063492064,
+      "y": 21.571428571428555,
+      "width": 787.3015873015872,
+      "height": 590.4761904761905
+    }
+  },
+  "view": {
+    "text": "In 2017, Siminoff appeared on TV on QVC, a shopping channel.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666800,
+      "confidence": 0.9979961914125672,
+      "created_at": 1798666760,
+      "error": null,
+      "id": "slrtx_863c4c4a1d8a4c0a8963127e4f09fda8",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 15.033,
+          "id": "seg_be1740728ee2473cb5b2004f2fee7d08",
+          "start": 3.2,
+          "text": "In 2017, Siminoff appeared on TV on QVC, a shopping channel."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666772,
+      "status": "completed",
+      "text": "In 2017, Siminoff appeared on TV on QVC, a shopping channel.",
+      "usage": {
+        "input_seconds": 18.4
+      }
+    }
+  },
+  "gaze": {
+    "text": "In 2017, Siminoff appeared on QVC, a shopping channel.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666802,
+      "confidence": 0.9988131754733864,
+      "created_at": 1798666763,
+      "error": null,
+      "id": "slrtx_6c7d3c597ae344209b0db875b2f547ce",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 15.033,
+          "id": "seg_5c288ef915d94a1a857cd5e5f6a03413",
+          "start": 3.2,
+          "text": "In 2017, Siminoff appeared on QVC, a shopping channel."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666772,
+      "status": "completed",
+      "text": "In 2017, Siminoff appeared on QVC, a shopping channel.",
+      "usage": {
+        "input_seconds": 18.4
+      }
+    }
+  },
+  "before": {
+    "text": "In 2017, Siminoff appeared on TV on QVC, a shopping-related channel.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666824,
+      "confidence": 0.9971430700229466,
+      "created_at": 1798666766,
+      "error": null,
+      "id": "slrtx_9308987f42e24f418b5a71fa618a9310",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 15,
+          "id": "seg_004f694de82c47d9adf4a92f0ac73b18",
+          "start": 3.2,
+          "text": "In 2017, Siminoff appeared on TV on QVC, a shopping-related channel."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666793,
+      "status": "completed",
+      "text": "In 2017, Siminoff appeared on TV on QVC, a shopping-related channel.",
+      "usage": {
+        "input_seconds": 18.4
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "In 2017, Siminoff appeared on QVC, a shopping channel.",
+    "names": [
+      "Siminoff"
+    ]
+  }
+}

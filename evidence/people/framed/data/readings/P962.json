@@ -1,0 +1,157 @@
+{
+  "id": "P962",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_962_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 569,
+      "y": 140,
+      "width": 127,
+      "height": 127
+    },
+    "sent": {
+      "x": 229.3253968253968,
+      "y": 40.214285714285694,
+      "width": 806.3492063492064,
+      "height": 604.7619047619048
+    }
+  },
+  "view": {
+    "text": "People in Paris. If you show respect, it's fine. They'll be friendly.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666907,
+      "confidence": 0.9542315786687926,
+      "created_at": 1798666828,
+      "error": null,
+      "id": "slrtx_e6c5d0e84f514367a784f8879d6f9a14",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 5.167,
+          "id": "seg_8d6390b87a134dcdacc74b8650636f09",
+          "start": 3.6,
+          "text": "People in Paris."
+        },
+        {
+          "end": 10.867,
+          "id": "seg_42c7e81234544c268a4c395909be490d",
+          "start": 6.9,
+          "text": "If you show respect, it's fine."
+        },
+        {
+          "end": 16.267,
+          "id": "seg_814090f5867a412db15f7f136540a4bd",
+          "start": 13.367,
+          "text": "They'll be friendly."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666876,
+      "status": "completed",
+      "text": "People in Paris. If you show respect, it's fine. They'll be friendly.",
+      "usage": {
+        "input_seconds": 20.233
+      }
+    }
+  },
+  "gaze": {
+    "text": "People in Paris. If you show respect, it's fine. They will be friendly.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666906,
+      "confidence": 0.830818568465595,
+      "created_at": 1798666829,
+      "error": null,
+      "id": "slrtx_5474afd594fa4680aa55547dace5d3ac",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 5.167,
+          "id": "seg_c30171f3851b49d5848ac092a72bb7ef",
+          "start": 3.6,
+          "text": "People in Paris."
+        },
+        {
+          "end": 10.867,
+          "id": "seg_3bbeb65e2c0943e7ae02ae03ae64e0aa",
+          "start": 6.9,
+          "text": "If you show respect, it's fine."
+        },
+        {
+          "end": 15.467,
+          "id": "seg_97fbe7bef6e84147b0db40edb0c4b128",
+          "start": 13.367,
+          "text": "They will be friendly."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666876,
+      "status": "completed",
+      "text": "People in Paris. If you show respect, it's fine. They will be friendly.",
+      "usage": {
+        "input_seconds": 20.233
+      }
+    }
+  },
+  "before": {
+    "text": "People in Paris. If you show respect, it's fine. They will be friendly.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666909,
+      "confidence": 0.8205401118647346,
+      "created_at": 1798666830,
+      "error": null,
+      "id": "slrtx_d997778428984deeaae3cd28d7440193",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 5.167,
+          "id": "seg_ca1689939569455bafe68c4cdea44ce8",
+          "start": 3.6,
+          "text": "People in Paris."
+        },
+        {
+          "end": 10.867,
+          "id": "seg_9ac3ff2805e247e5bc2a80889e3fd1ce",
+          "start": 6.5,
+          "text": "If you show respect, it's fine."
+        },
+        {
+          "end": 15.467,
+          "id": "seg_9311b3738b834b31b1ad9077d25205e5",
+          "start": 13.367,
+          "text": "They will be friendly."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666881,
+      "status": "completed",
+      "text": "People in Paris. If you show respect, it's fine. They will be friendly.",
+      "usage": {
+        "input_seconds": 20.233
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "People in Paris. If you show respect, it's fine. They will be friendly.",
+    "names": []
+  }
+}

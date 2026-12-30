@@ -1,0 +1,121 @@
+{
+  "id": "P576",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_576_0.MOV",
+    "video": {
+      "width": 1280,
+      "height": 720
+    },
+    "face": {
+      "x": 579,
+      "y": 147,
+      "width": 139,
+      "height": 139
+    },
+    "sent": {
+      "x": 207.23015873015873,
+      "y": 37.78571428571428,
+      "width": 882.5396825396825,
+      "height": 661.9047619047619
+    }
+  },
+  "view": {
+    "text": "There are a lot of things about birds that look like dinosaurs.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666064,
+      "confidence": 0.9899096847704216,
+      "created_at": 1798666019,
+      "error": null,
+      "id": "slrtx_6a3c7d3249b546f9a801d840b9f127db",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.3,
+          "id": "seg_d604b665a2974b47a23f419144769f10",
+          "start": 1.467,
+          "text": "There are a lot of things about birds that look like dinosaurs."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666043,
+      "status": "completed",
+      "text": "There are a lot of things about birds that look like dinosaurs.",
+      "usage": {
+        "input_seconds": 8.7
+      }
+    }
+  },
+  "gaze": {
+    "text": "There are a lot of things about birds that look like dinosaurs.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666073,
+      "confidence": 0.9899096847704216,
+      "created_at": 1798666020,
+      "error": null,
+      "id": "slrtx_babd11a1dc1c473a8a9bae409b3052b7",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.3,
+          "id": "seg_1b770bbe29a2486f86abdff272f6adf2",
+          "start": 1.467,
+          "text": "There are a lot of things about birds that look like dinosaurs."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666047,
+      "status": "completed",
+      "text": "There are a lot of things about birds that look like dinosaurs.",
+      "usage": {
+        "input_seconds": 8.7
+      }
+    }
+  },
+  "before": {
+    "text": "There are a lot of things about birds that look like dinosaurs.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798666079,
+      "confidence": 0.9896721021431644,
+      "created_at": 1798666021,
+      "error": null,
+      "id": "slrtx_52b4bd34b7a84bfbb9e2ef812e7fc2fa",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.3,
+          "id": "seg_c71df86526d84f92b9973cbcc0187dd2",
+          "start": 1.467,
+          "text": "There are a lot of things about birds that look like dinosaurs."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798666055,
+      "status": "completed",
+      "text": "There are a lot of things about birds that look like dinosaurs.",
+      "usage": {
+        "input_seconds": 8.7
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "There are a lot of things about birds that look like dinosaurs.",
+    "names": []
+  }
+}
