@@ -17,6 +17,7 @@ export function sentencesOf(words: string): { text: string; start: number }[] {
 /**
  * A model sometimes lists half a sentence ("Renee ignored me"). When a sentence holds only one
  * accusation, show the sentence whole: the paper's words read better uncut, and nothing is added.
+ * The same goes for a sentence cut so that one part is only a scrap ("kept walking").
  */
 export function wholeSentences(paper: string, claims: Claim[]): Claim[] {
   const ends = endsOf(paper);
@@ -26,10 +27,17 @@ export function wholeSentences(paper: string, claims: Claim[]): Claim[] {
     const start = from + (paper.slice(from).match(/^\s*/)?.[0].length ?? 0);
     return { start, end: Math.max(start, to) };
   };
-  return claims.map((claim) => {
+  const taken = new Set<number>();
+  return claims.flatMap((claim) => {
     const { start, end } = sentence(claim.start);
-    const alone = claims.every((other) => other === claim || other.start < start || other.start >= end);
-    if (!alone || claim.start + claim.text.length > end) return claim;
-    return { ...claim, start, text: paper.slice(start, end).trimEnd() };
+    const parts = claims.filter((other) => other.start >= start && other.start < end);
+    if (parts.some((part) => part.start + part.text.length > end)) return [claim];
+    if (parts.length > 1 && !parts.some(isScrap)) return [claim];
+    if (taken.has(start)) return [];
+    taken.add(start);
+    return [{ ...claim, start, text: paper.slice(start, end).trimEnd() }];
   });
 }
+
+/** "kept walking" cannot be answered without the words before it. "He left" can. */
+const isScrap = ({ text }: Claim) => text.split(/\s+/).length <= 3 && !/^(\p{Lu}|(he|she|they|it|you|the|a|an|his|her|their|your|no)\b)/u.test(text);

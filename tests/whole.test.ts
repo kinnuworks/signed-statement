@@ -11,6 +11,14 @@ it('shows the whole sentence when it holds one accusation', () => {
 it('leaves two accusations in one sentence apart', () => {
   expect(texts('He left', 'he waved his hand at me')).toEqual(['He left', 'he waved his hand at me']);
 });
+it('does not cut off a scrap that says nothing on its own', () => {
+  expect(texts('Renee ignored me', 'kept walking')).toEqual(['When I called her, Renee ignored me and kept walking.']);
+});
+it('keeps apart longer accusations that share a subject', () => {
+  const letter = 'Luis came late on Monday, left early on Tuesday and swore at a customer.';
+  const parts = ['Luis came late on Monday', 'left early on Tuesday', 'swore at a customer'].map((text) => ({ id: text, text, start: letter.indexOf(text), toYou: '' }));
+  expect(wholeSentences(letter, parts)).toHaveLength(3);
+});
 it('keeps the exact place in the paper', () => {
   for (const one of wholeSentences(paper, [claim('Renee ignored me')])) expect(paper.slice(one.start, one.start + one.text.length)).toBe(one.text);
 });
