@@ -4,6 +4,7 @@
   "private": true,
   "license": "MIT",
   "scripts": {
+    "postinstall": "cp node_modules/@mediapipe/tasks-vision/wasm/vision_wasm_internal.* public/face/",
     "dev": "next dev -p 4400",
     "build": "next build",
     "start": "next start -p 4400",
@@ -12,6 +13,7 @@
     "e2e": "playwright test"
   },
   "dependencies": {
+    "@mediapipe/tasks-vision": "^1.5.0",
     "@vercel/blob": "^3.0.1",
     "next": "^16.5.3",
     "qrcode": "^1.5.4",

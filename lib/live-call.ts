@@ -1,5 +1,7 @@
 // One live call to Sign-Speak: the worker's camera goes out, IRIS 5's reading comes back as text,
 // and the avatar that signs to the worker comes back as video. Browser only.
+import { findFace } from './find-face.ts';
+import { frameFor, middle, type Box } from './framing.ts';
 import { InOrder } from './in-order.ts';
 import { Motion, SMALL } from './motion.ts';
 import { SayAgain } from './say-again.ts';
@@ -53,6 +55,8 @@ export const SHORT_REST_MS = 900;
 /** Movement this long starts a turn when the detector still believes the last one is going on. */
 const MOVING_MS = 700;
 const LOOK_MS = 100;
+/** How often to look where the signer is, between turns. */
+const FRAME_MS = 1_000;
 /** The avatar signs one sentence at a time. This much quiet after a sentence means it has finished. */
 const AVATAR_QUIET_MS = 900;
 /** It usually starts within two seconds. Once in a while a line never starts, and asking again works. */
@@ -68,6 +72,11 @@ export class LiveCall {
   private stream: MediaStream;
   private source?: HTMLVideoElement;
   private painter: number;
+  private framer = 0;
+  /** The part of the camera picture that is sent. */
+  private frame?: Box;
+  private seen = '';
+  private turning = false;
   private order = new InOrder();
   private sayAgain = new SayAgain();
   private listeners = new Set<(event: ServerEvent) => void>();
@@ -91,15 +100,42 @@ export class LiveCall {
   /** Show a camera or a sample clip. Both go through the same picture, so both are read the same way. */
   use(source: HTMLVideoElement) {
     this.source = source;
+    window.clearInterval(this.framer);
+    this.frame = undefined;
+    const camera = source.srcObject instanceof MediaStream ? source.srcObject.getVideoTracks()[0] : undefined;
+    if (!camera) return;
+    // A sharper camera picture leaves enough detail when only a part of it is sent.
+    void camera.applyConstraints({ width: { ideal: 1280 }, height: { ideal: 720 }, frameRate: { ideal: FRAMES } }).catch(() => undefined);
+    this.framer = window.setInterval(() => void this.aim(), FRAME_MS);
+    void this.aim();
+  }
+
+  /** Put the signer in the middle and large enough to read. The picture holds still while they sign. */
+  private async aim() {
+    const from = this.source;
+    if (!from?.videoWidth || this.turning) return;
+    try {
+      const face = await findFace(from);
+      if (from !== this.source || this.turning) return;
+      // The camera may change size a moment after it starts; the old place then means nothing.
+      const size = `${from.videoWidth}x${from.videoHeight}`;
+      if (size !== this.seen) this.frame = undefined;
+      this.seen = size;
+      this.frame = frameFor(face, { width: from.videoWidth, height: from.videoHeight }, this.frame);
+    } catch {
+      window.clearInterval(this.framer); // without the finder the middle of the picture is sent, as before
+    }
   }
 
   private paint() {
     const from = this.source;
     if (!from?.videoWidth) return;
-    const scale = Math.max(WIDTH / from.videoWidth, HEIGHT / from.videoHeight);
-    const width = from.videoWidth * scale;
-    const height = from.videoHeight * scale;
-    this.picture.getContext('2d')!.drawImage(from, (WIDTH - width) / 2, (HEIGHT - height) / 2, width, height);
+    const part = this.frame ?? middle({ width: from.videoWidth, height: from.videoHeight });
+    const scale = HEIGHT / part.height;
+    const context = this.picture.getContext('2d')!;
+    context.fillStyle = '#000';
+    context.fillRect(0, 0, WIDTH, HEIGHT);
+    context.drawImage(from, -part.x * scale, -part.y * scale, from.videoWidth * scale, from.videoHeight * scale);
   }
 
   async connect() {
@@ -238,6 +274,7 @@ export class LiveCall {
     const parts: Blob[] = [];
     recorder.ondataavailable = ({ data }) => data.size && parts.push(data);
     recorder.start();
+    this.turning = true;
 
     let phase: 'watching' | 'signing' | 'reading' | 'over' = 'watching';
     let still = 0;
@@ -256,6 +293,7 @@ export class LiveCall {
 
     const end = () => {
       phase = 'over';
+      this.turning = false;
       window.clearInterval(look);
       window.clearTimeout(still);
       this.listeners.delete(watch);
@@ -319,6 +357,7 @@ export class LiveCall {
 
   hangUp() {
     window.clearInterval(this.painter);
+    window.clearInterval(this.framer);
     if (this.hangUpUrl) void fetch(this.hangUpUrl, { method: 'DELETE', headers: { Authorization: `Bearer ${this.secret}` }, keepalive: true }).catch(() => undefined);
     this.peer?.close();
     this.stream.getTracks().forEach((track) => track.stop());

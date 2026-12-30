@@ -5,7 +5,7 @@ const live = process.env.NODE_ENV === 'production';
 // The key to a statement is in the link, so no script from elsewhere may run and nothing may be sent elsewhere.
 const policy = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline'${live ? '' : " 'unsafe-eval'"}`,
+  `script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'${live ? '' : " 'unsafe-eval'"}`,
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob:",
   "media-src 'self' data: blob:",

@@ -8,3 +8,6 @@ test-results/
 playwright-report/
 __pycache__/
 .vercel
+
+# Copied from node_modules on install
+public/face/vision_wasm_internal.*
