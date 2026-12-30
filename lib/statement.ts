@@ -138,5 +138,25 @@ export function readyToHand(statement: Statement): { ready: boolean; why: string
   return { ready: true, why: '' };
 }
 
+/** What the employer's link carries: the lines the worker said yes to, and nothing they turned down.
+ * Built field by field, so something added to an answer later stays home unless it is named here. */
+export function pageOf(statement: Statement): Statement {
+  const { worker, paper, example, date } = statement;
+  return {
+    worker,
+    paper,
+    example,
+    date,
+    claims: statement.claims.map(({ id, text, start }) => ({ id, text, start, toYou: '' })),
+    answers: statement.answers
+      .filter((answer) => answer.step === 'yes')
+      .map(({ id, claimId, question, line, step, second, tookOther, corrected }) => ({
+        id, claimId, question, line, step, second, tookOther, names: [], seen: [], shown: line,
+        corrected: corrected.map(({ from, to }) => ({ from, to })),
+      })),
+    witnesses: statement.witnesses.map(({ id, claimId, name, words, how, date }) => ({ id, claimId, name, words, how, date })),
+  };
+}
+
 export const witnessesTo = (statement: Statement, claimId: string) => statement.witnesses.filter((witness) => witness.claimId === claimId);
 export const answersTo = (statement: Statement, claimId: string) => statement.answers.filter((answer) => answer.claimId === claimId);

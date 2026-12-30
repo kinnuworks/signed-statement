@@ -45,6 +45,7 @@ export const ReplySigned = ({ reply }: { reply: Reply }) => (
   <section className="reply no-print">
     <h2>{reply.from} replied</h2>
     <p>{replyInWords(reply)}</p>
+    <p className="small">Anyone with the link can reply. The name is as they typed it.</p>
     <SignIt words={replyInWords(reply)} ask="Sign it to me" />
   </section>
 );

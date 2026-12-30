@@ -42,6 +42,7 @@ export function Start({ onPaper, before }: { onPaper: (paper: Brought) => void; 
       </button>
       <p>An example case we wrote. Sign-Speak’s avatar signs for the worker, live, so you can try it with no camera.</p>
       <h2>Or use your own</h2>
+      <p className="small">An AI model run by Nebius or Groq reads the paper. We keep nothing until you hand the page over.</p>
       <label>
         Your name
         <input value={worker} autoComplete="name" onChange={(event) => setWorker(event.target.value)} />

@@ -13,6 +13,21 @@ async function call(method: 'GET' | 'POST', path: string, body?: unknown, previe
   return json;
 }
 
+/** Credits one day may use, so one visitor cannot spend what the others need. Not set: no daily limit. */
+const DAILY = Number(process.env.SIGN_SPEAK_DAILY_CREDITS) || Infinity;
+let spent = { at: 0, credits: 0 };
+
+export async function usedUpToday(): Promise<boolean> {
+  if (DAILY === Infinity) return false;
+  if (Date.now() - spent.at > 60_000) {
+    const midnight = Math.floor(Date.now() / 86_400_000) * 86_400;
+    const usage = await call('GET', `/usage?start_time=${midnight}`).catch(() => null);
+    // If the count cannot be read, the last one stands.
+    if (usage) spent = { at: Date.now(), credits: usage.data.reduce((sum: number, row: { credits: number }) => sum + row.credits, 0) };
+  }
+  return spent.credits >= DAILY;
+}
+
 /** One live call that both reads the worker's signing (IRIS 5 View) and carries the avatar that signs back. */
 export function openSession() {
   const session = {

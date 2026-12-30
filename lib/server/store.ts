@@ -19,12 +19,14 @@ async function read(path: string): Promise<Uint8Array<ArrayBuffer> | null> {
   return new Uint8Array(await new Response(found.stream).arrayBuffer());
 }
 
-export async function create() {
+/** `witness` boxes are marked, because nobody keeps those: they are swept away after two weeks. */
+export async function create(witness: boolean) {
   const id = randomBytes(16).toString('base64url');
   const owner = randomBytes(24).toString('base64url');
   const reader = randomBytes(24).toString('base64url');
   const doors: Doors = { owner: fingerprint(owner), reader: fingerprint(reader) };
   await put(place(id, 'doors'), JSON.stringify(doors), { access: 'private', addRandomSuffix: false });
+  if (witness) await put(`asks/${id}`, 'open', { access: 'private', addRandomSuffix: false });
   return { id, owner, reader };
 }
 
@@ -36,17 +38,32 @@ async function mayWrite(id: string, part: string, word: string) {
   return matches(word, part === 'reply' || part === 'clip-reply' ? doors.reader : doors.owner);
 }
 
-export async function save(id: string, part: string, word: string, bytes: Buffer): Promise<boolean> {
-  if (!(await mayWrite(id, part, word))) return false;
-  await put(place(id, part), bytes, { access: 'private', addRandomSuffix: false, allowOverwrite: true, contentType: 'application/octet-stream' });
-  return true;
+export async function save(id: string, part: string, word: string, bytes: Buffer): Promise<'saved' | 'refused' | 'answered'> {
+  if (!(await mayWrite(id, part, word))) return 'refused';
+  // A reply is written once. "An interpreter is booked" cannot quietly turn into something else.
+  const reply = part === 'reply' || part === 'clip-reply';
+  if (reply && (await read(place(id, 'reply')))) return 'answered';
+  await put(place(id, part), bytes, { access: 'private', addRandomSuffix: false, allowOverwrite: part !== 'reply', contentType: 'application/octet-stream' });
+  return 'saved';
 }
 
 export const load = (id: string, part: string) => read(place(id, part));
 
 export async function erase(id: string, word: string): Promise<boolean> {
   if (!(await mayWrite(id, 'page', word))) return false;
-  const { blobs } = await list({ prefix: place(id, '') });
-  if (blobs.length) await del(blobs.map((blob) => blob.pathname));
+  await wipe(id);
   return true;
+}
+
+async function wipe(id: string) {
+  const { blobs } = await list({ prefix: place(id, '') });
+  await del([...blobs.map((blob) => blob.pathname), `asks/${id}`]);
+}
+
+/** Delete the boxes of witnesses that nobody closed. */
+export async function sweep(days: number): Promise<number> {
+  const { blobs } = await list({ prefix: 'asks/' });
+  const old = blobs.filter((blob) => Date.now() - blob.uploadedAt.getTime() > days * 86_400_000);
+  for (const blob of old) await wipe(blob.pathname.slice('asks/'.length));
+  return old.length;
 }

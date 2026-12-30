@@ -21,7 +21,8 @@ export async function PUT(request: Request, { params }: Context) {
     const bytes = Buffer.from(await request.arrayBuffer());
     if (bytes.length > LARGEST) return Response.json({ error: 'That video is too long to send.' }, { status: 413 });
     const saved = await save(id, part, request.headers.get('x-word') ?? '', bytes);
-    return new Response(null, { status: saved ? 204 : 403 });
+    if (saved === 'answered') return Response.json({ error: 'A reply was already sent. It cannot be changed.' }, { status: 409 });
+    return new Response(null, { status: saved === 'saved' ? 204 : 403 });
   } catch (error) {
     return failed('save', error);
   }

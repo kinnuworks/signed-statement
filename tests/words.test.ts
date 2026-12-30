@@ -60,6 +60,13 @@ describe('the signed wording says what the paper says', () => {
     ['Renee left without permission.', 'you left with permission', false],
     ['u didnt answer ur phone 3 times on Dec 3', 'you didn’t answer your phone three times on December 3', true],
     ['The walk-in was left open all night.', 'the walk-in was left open all night', true],
+    ['The walk-in was left open on Monday.', 'you left the walk-in open on Monday', false],
+    ['Renee was late on Tuesday.', 'you were late on Tuesday and you stole cash from the till', false],
+    ['The gate was left unlocked.', 'you were drunk and the gate was left unlocked', false],
+    ['You were away for twenty-five minutes.', 'you were away for twenty‑five minutes', true],
+    ['I had to run the shop by myself.', 'your boss had to run the shop by yourself', false],
+    ['Renee left early.', 'you hit your boss and left early', false],
+    ['Renee ignored me when I called her and kept walking.', 'you ignored your boss when he called you, and you kept walking', true],
   ])('%s -> %s: %s', (quote, told, right) => expect(strays(quote, told, 'Renee Carter').length === 0).toBe(right));
   it('signs the paper itself when no wording is safe', () => {
     expect(sayToWorker({ id: 'c1', text: 'She was gone.', start: 0, toYou: '' })).toBe('The paper says: She was gone.');

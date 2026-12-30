@@ -116,6 +116,17 @@ export function WitnessPage({ id }: { id: string }) {
       <p>{asked.worker} is answering a warning at work and says you were there. The warning says:</p>
       <blockquote>{asked.claim}</blockquote>
       <p>Say only what you saw yourself. You do not have to answer. If you do, your name, your words and your video, if you sign, may be shown to the employer.</p>
+      <p className="small">
+        If you sign or speak, Sign-Speak reads it. By doing so you accept their{' '}
+        <a href="https://develop.sign-speak.com/eula" target="_blank" rel="noreferrer">
+          terms
+        </a>{' '}
+        and{' '}
+        <a href="https://develop.sign-speak.com/privacy" target="_blank" rel="noreferrer">
+          privacy policy
+        </a>
+        .
+      </p>
       <video ref={camera} className="signs" autoPlay muted playsInline hidden={state !== 'signing'} aria-label="You, signing" />
       {clip && state !== 'signing' && <video className="signs" src={clip.url} controls muted playsInline aria-label="Your signed answer" />}
       <label>

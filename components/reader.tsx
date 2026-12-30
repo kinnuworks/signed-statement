@@ -3,7 +3,7 @@
 // reply signed to them.
 import { useEffect, useState } from 'react';
 import QRCode from 'qrcode';
-import { openClip, openHanded, openReply, sendReply, type Handed } from '@/lib/hand-over';
+import { openClip, openHanded, openReply, sendReply, takeBack, type Handed } from '@/lib/hand-over';
 import { answersTo, witnessesTo, type Reply, type Statement } from '@/lib/statement';
 import { AnswerCard } from './answer-card';
 import { WitnessCard } from './ask-witness';
@@ -63,12 +63,15 @@ export function Reader({ id }: { id: string }) {
   if (!handed) return <main className="start"><p role="status">Opening the statement…</p></main>;
 
   const send = (words: Reply) => sendReply(id, key, handed.replyWord, words).then(() => setReply(words));
-  return <ReaderView statement={handed.statement} videos={videos} codes={codes} reply={reply} mine={mine} send={send} />;
+  const undo = () =>
+    takeBack({ id, key, owner: localStorage.getItem(`mine:${id}`) ?? '' }).then(() => setProblem('Deleted. The link no longer opens.'));
+  return <ReaderView statement={handed.statement} videos={videos} codes={codes} reply={reply} mine={mine} send={send} undo={undo} />;
 }
 
-type View = { statement: Statement; videos: Record<string, string>; codes: Record<string, string>; reply: Reply | null; mine: boolean; send?: (reply: Reply) => Promise<void> };
+type View = { statement: Statement; videos: Record<string, string>; codes: Record<string, string>; reply: Reply | null; mine: boolean; send?: (reply: Reply) => Promise<void>; undo?: () => Promise<void> };
 
-export function ReaderView({ statement, videos, codes, reply, mine, send }: View) {
+export function ReaderView({ statement, videos, codes, reply, mine, send, undo }: View) {
+  const [undoing, setUndoing] = useState('');
   const name = statement.worker || 'The worker';
   return (
     <main className="reader">
@@ -109,6 +112,16 @@ export function ReaderView({ statement, videos, codes, reply, mine, send }: View
       />
       <div className="buttons no-print">
         <button onClick={() => print()}>Print it</button>
+        {mine && (
+          <button
+            onClick={() => {
+              if (confirm('Delete this page, its videos and any reply? This cannot be undone.')) void undo?.().catch((error) => setUndoing(error.message));
+            }}
+          >
+            Take it back and delete it
+          </button>
+        )}
+        {undoing && <p role="alert">{undoing}</p>}
       </div>
       {!reply && !mine && <ReplyForm name={name} send={send ?? (async () => undefined)} />}
       {!reply && mine && <p className="no-print">No reply yet. When your employer writes back, open your own link again and the reply will be signed to you.</p>}

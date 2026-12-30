@@ -62,11 +62,16 @@ function Asking({ worker, claim, name, call, shown, stillHere, onKeep, onClose }
   useEffect(() => {
     if (!box || said || shown) return;
     const look = window.setInterval(async () => {
-      const found = await saidBy(box).catch(() => null);
+      const found = await saidBy(box).catch((error) => {
+        if (error?.name === 'ZodError') setNote(`What came back could not be read. Close the link and ask ${name} again.`);
+        return null;
+      });
       if (!found) return;
       window.clearInterval(look);
       stillHere();
-      const signed = found.how === 'signed' ? await clipBy(box) : null;
+      const signed = found.how === 'signed' ? await clipBy(box).catch(() => null) : null;
+      // Without the video it is only words.
+      if (!signed && found.how === 'signed') found.how = 'typed';
       if (signed) setClip({ blob: signed, url: URL.createObjectURL(signed) });
       setSaid(found);
       // Another Deaf person's own signing needs no avatar.
@@ -77,7 +82,7 @@ function Asking({ worker, claim, name, call, shown, stillHere, onKeep, onClose }
 
   const finish = (keep: boolean) => {
     call?.hush();
-    if (keep && said && box) onKeep({ id: crypto.randomUUID().slice(0, 8), claimId: claim.id, name, ...said }, clip?.blob);
+    if (keep && said && box) onKeep({ ...said, id: crypto.randomUUID().slice(0, 8), claimId: claim.id, name }, clip?.blob);
     if (box) void closeBox(box);
     onClose();
   };

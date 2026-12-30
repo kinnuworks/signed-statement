@@ -1,6 +1,7 @@
 // Lock the finished statement in this browser, send the locked bytes, and build the links.
 import { newKey, open, openJson, seal, sealJson } from './seal.ts';
-import type { Reply, Statement } from './statement.ts';
+import { z } from 'zod';
+import { pageOf, type Reply, type Statement } from './statement.ts';
 
 /** What the employer's link opens. `replyWord` lets that page write one reply and nothing else. */
 export type Handed = { statement: Statement; replyWord: string };
@@ -22,21 +23,45 @@ async function get(id: string, part: string): Promise<Uint8Array<ArrayBuffer> | 
   return new Uint8Array(await response.arrayBuffer());
 }
 
-export async function handOver(statement: Statement, clips: Map<string, Blob>): Promise<Kept> {
+/** Whoever has the link can write the reply, so it is checked before it is shown or signed. */
+const REPLY = z.object({
+  words: z.string().max(2_000),
+  meeting: z.string().max(40),
+  interpreter: z.enum(['booked', 'booking', 'no']),
+  from: z.string().max(200),
+  date: z.string().max(40),
+});
+
+export async function handOver(whole: Statement, clips: Map<string, Blob>): Promise<Kept> {
+  const statement = pageOf(whole);
   const made = await fetch('/api/statements', { method: 'POST' });
   const doors = await made.json();
   if (!made.ok) throw new Error(doors.error);
   const key = newKey();
-  await Promise.all(
+  const kept = { id: doors.id, key, owner: doors.owner };
+  try {
+    await send(kept, doors.reader, statement, clips);
+  } catch (error) {
+    // Nothing half-sent stays behind.
+    await takeBack(kept).catch(() => undefined);
+    throw error;
+  }
+  return kept;
+}
+
+async function send({ id: page, key, owner }: Kept, replyWord: string, statement: Statement, clips: Map<string, Blob>) {
+  const sent = await Promise.allSettled(
     [...statement.answers, ...statement.witnesses.filter((one) => one.how === 'signed')].map(async ({ id }) => {
       const clip = clips.get(id);
       if (!clip) throw new Error('One of the videos is missing.');
-      await put(doors.id, `clip-${id}`, doors.owner, await seal(key, new Uint8Array(await clip.arrayBuffer())));
+      await put(page, `clip-${id}`, owner, await seal(key, new Uint8Array(await clip.arrayBuffer())));
     }),
   );
+  // Wait for every upload before giving up, so the clean-up finds them all.
+  const failed = sent.find((one) => one.status === 'rejected');
+  if (failed) throw failed.reason;
   // The page goes last, so a link never opens on a half-sent statement.
-  await put(doors.id, 'page', doors.owner, await sealJson(key, { statement, replyWord: doors.reader } satisfies Handed));
-  return { id: doors.id, key, owner: doors.owner };
+  await put(page, 'page', owner, await sealJson(key, { statement, replyWord } satisfies Handed));
 }
 
 export async function openHanded(id: string, key: string): Promise<Handed | null> {
@@ -57,10 +82,11 @@ export const sendReply = async (id: string, key: string, word: string, reply: Re
 
 export async function openReply(id: string, key: string): Promise<Reply | null> {
   const sealed = await get(id, 'reply');
-  return sealed && openJson<Reply>(key, sealed);
+  return sealed && REPLY.parse(await openJson(key, sealed));
 }
 
 export async function takeBack({ id, owner }: Kept) {
   const response = await fetch(at(id), { method: 'DELETE', headers: { 'x-word': owner } });
   if (response.status !== 204) throw new Error('It could not be deleted. Try again.');
+  if (typeof localStorage !== 'undefined') localStorage.removeItem(`mine:${id}`);
 }

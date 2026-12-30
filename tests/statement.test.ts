@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { change, readyToHand, type Change, type Statement } from '../lib/statement.ts';
+import { change, pageOf, readyToHand, type Change, type Statement } from '../lib/statement.ts';
 
 const blank: Statement = {
   worker: 'Renee',
@@ -82,4 +82,13 @@ it('puts a witness on the page only when the worker keeps their words, and takes
   expect(blank.witnesses).toEqual([]);
   expect(run({ type: 'kept witness', witness }).witnesses).toEqual([witness]);
   expect(run({ type: 'kept witness', witness }, { type: 'removed witness', id: 'w' }).witnesses).toEqual([]);
+});
+
+describe('the page the employer opens', () => {
+  it('does not carry the reading the worker turned down', () => {
+    const handed = JSON.stringify(pageOf(run(answered, differs, shown(), yes)));
+    expect(handed).toContain(line);
+    expect(handed).not.toContain('fifty');
+  });
+  it('carries no line without a yes', () => expect(pageOf(run(answered, agrees)).answers).toEqual([]));
 });
