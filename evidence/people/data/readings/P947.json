@@ -1,0 +1,87 @@
+{
+  "id": "P947",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_947_0.MOV"
+  },
+  "gaze": {
+    "text": "There are tombs outside the church, and they are very interesting. Some of the tombs have marble carvings of birds on them.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664069,
+      "confidence": 0.9558966353057904,
+      "created_at": 1798664038,
+      "error": null,
+      "id": "slrtx_83acc4b3999241fdba4969d4cb5b1bd3",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 11.567,
+          "id": "seg_5cd4af5992db4383a74ece7c7895e5fc",
+          "start": 3.733,
+          "text": "There are tombs outside the church, and they are very interesting."
+        },
+        {
+          "end": 22.367,
+          "id": "seg_b7e2cc7ee2164977b476b912ed6aad3d",
+          "start": 13.2,
+          "text": "Some of the tombs have marble carvings of birds on them."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664038,
+      "status": "completed",
+      "text": "There are tombs outside the church, and they are very interesting. Some of the tombs have marble carvings of birds on them.",
+      "usage": {
+        "input_seconds": 24.933
+      }
+    }
+  },
+  "view": {
+    "text": "Outside the church there are many tombs. They are interesting because they have marble sculptures on them.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664067,
+      "confidence": 0.9597077393564796,
+      "created_at": 1798664036,
+      "error": null,
+      "id": "slrtx_d89f84197ef84172b6360f32f2817fc2",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.833,
+          "id": "seg_5171b0f9f91146de9fb05400d433b9a3",
+          "start": 3.733,
+          "text": "Outside the church there are many tombs."
+        },
+        {
+          "end": 21.567,
+          "id": "seg_1d347df95eaa466b8f402b13cc3faa40",
+          "start": 11.2,
+          "text": "They are interesting because they have marble sculptures on them."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664036,
+      "status": "completed",
+      "text": "Outside the church there are many tombs. They are interesting because they have marble sculptures on them.",
+      "usage": {
+        "input_seconds": 24.933
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "marble sculptures",
+    "secondPart": "marble carvings of birds",
+    "compared": "There are tombs outside the church, and they are very interesting. Some of the tombs have marble carvings of birds on them.",
+    "names": []
+  }
+}

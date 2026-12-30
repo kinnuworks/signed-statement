@@ -1,0 +1,75 @@
+{
+  "id": "P965",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_965_0.MOV"
+  },
+  "view": {
+    "text": "They have a variety of animals and a variety of species of birds.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664961,
+      "confidence": 0.9719399819994132,
+      "created_at": 1798664933,
+      "error": null,
+      "id": "slrtx_8c4873c42bb543b6aed9fd6cc46da9fa",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.1,
+          "id": "seg_7a9f1423531340fea62af38005f2e86f",
+          "start": 8,
+          "text": "They have a variety of animals and a variety of species of birds."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664933,
+      "status": "completed",
+      "text": "They have a variety of animals and a variety of species of birds.",
+      "usage": {
+        "input_seconds": 23.933
+      }
+    }
+  },
+  "gaze": {
+    "text": "The area is home to a wide variety of animals and many species of birds.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664966,
+      "confidence": 0.9183492437455688,
+      "created_at": 1798664938,
+      "error": null,
+      "id": "slrtx_1960838980c04980b15b0bc1099b6104",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.1,
+          "id": "seg_7ffce1bdd7ec4754aa1eb4b717fcf261",
+          "start": 8,
+          "text": "The area is home to a wide variety of animals and many species of birds."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664938,
+      "status": "completed",
+      "text": "The area is home to a wide variety of animals and many species of birds.",
+      "usage": {
+        "input_seconds": 23.933
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "The area is home to a wide variety of animals and many species of birds.",
+    "names": []
+  }
+}

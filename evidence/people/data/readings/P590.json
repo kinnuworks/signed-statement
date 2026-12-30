@@ -1,0 +1,75 @@
+{
+  "id": "P590",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_590_0.MOV"
+  },
+  "view": {
+    "text": "If you're not able to raise the baby, you can make an adoption plan.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663686,
+      "confidence": 0.8831952622628325,
+      "created_at": 1798663661,
+      "error": null,
+      "id": "slrtx_049cbabc7ff74080bc650b960aaf9107",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.567,
+          "id": "seg_1695589325bc48ef8fa9005e6ffe1be5",
+          "start": 2.933,
+          "text": "If you're not able to raise the baby, you can make an adoption plan."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663661,
+      "status": "completed",
+      "text": "If you're not able to raise the baby, you can make an adoption plan.",
+      "usage": {
+        "input_seconds": 10.633
+      }
+    }
+  },
+  "gaze": {
+    "text": "If you cannot have a child, you can plan an adoption.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663688,
+      "confidence": 0.969574450191673,
+      "created_at": 1798663662,
+      "error": null,
+      "id": "slrtx_2e4aa425e41c4b2286ba631b7243b369",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.9,
+          "id": "seg_72ce8958b0d34911ab82530171ad8cdc",
+          "start": 2.933,
+          "text": "If you cannot have a child, you can plan an adoption."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663662,
+      "status": "completed",
+      "text": "If you cannot have a child, you can plan an adoption.",
+      "usage": {
+        "input_seconds": 10.633
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "not able to raise the baby",
+    "secondPart": "cannot have a child",
+    "compared": "If you cannot have a child, you can plan an adoption.",
+    "names": []
+  }
+}

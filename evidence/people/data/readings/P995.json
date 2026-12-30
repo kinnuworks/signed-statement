@@ -1,0 +1,75 @@
+{
+  "id": "P995",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_995_0.MOV"
+  },
+  "view": {
+    "text": "The location can be a good theme for your holiday plans.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664690,
+      "confidence": 0.9987848139315,
+      "created_at": 1798664667,
+      "error": null,
+      "id": "slrtx_44c99edf7ed94af1a7030a00bed57a7d",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.867,
+          "id": "seg_64f728cbb70c492e83d83c3ffd3de086",
+          "start": 2.967,
+          "text": "The location can be a good theme for your holiday plans."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664667,
+      "status": "completed",
+      "text": "The location can be a good theme for your holiday plans.",
+      "usage": {
+        "input_seconds": 8.633
+      }
+    }
+  },
+  "gaze": {
+    "text": "Rays can be a good theme for your holiday plans.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664692,
+      "confidence": 0.9972755525032464,
+      "created_at": 1798664668,
+      "error": null,
+      "id": "slrtx_eb02ee3358ce40bab8db64d5035dfbf2",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.867,
+          "id": "seg_939f92bec3064b2caf797131bcce94a0",
+          "start": 2.967,
+          "text": "Rays can be a good theme for your holiday plans."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664668,
+      "status": "completed",
+      "text": "Rays can be a good theme for your holiday plans.",
+      "usage": {
+        "input_seconds": 8.633
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "The location",
+    "secondPart": "Rays",
+    "compared": "Rays can be a good theme for your holiday plans.",
+    "names": []
+  }
+}

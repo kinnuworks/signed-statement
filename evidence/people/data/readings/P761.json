@@ -1,0 +1,75 @@
+{
+  "id": "P761",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_761_0.MOV"
+  },
+  "view": {
+    "text": "Montevideo, in the subtropics, is often at least 30 degrees Celsius in the summer.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664989,
+      "confidence": 0.996354757850424,
+      "created_at": 1798664955,
+      "error": null,
+      "id": "slrtx_c3ba761bfd1b430bbb849c6b17e3a22e",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14,
+          "id": "seg_179be823404149308700667cf361ce94",
+          "start": 2.167,
+          "text": "Montevideo, in the subtropics, is often at least 30 degrees Celsius in the summer."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664962,
+      "status": "completed",
+      "text": "Montevideo, in the subtropics, is often at least 30 degrees Celsius in the summer.",
+      "usage": {
+        "input_seconds": 17.433
+      }
+    }
+  },
+  "gaze": {
+    "text": "Montevideo is in the subtropics, and in the summer it is often at least 30 degrees Celsius.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664995,
+      "confidence": 0.9944280860344654,
+      "created_at": 1798664955,
+      "error": null,
+      "id": "slrtx_a67c8f5334394ae780052dbfd3faa850",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14,
+          "id": "seg_d8ff40e26cd54030a69f14ba56bee11c",
+          "start": 2.167,
+          "text": "Montevideo is in the subtropics, and in the summer it is often at least 30 degrees Celsius."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664967,
+      "status": "completed",
+      "text": "Montevideo is in the subtropics, and in the summer it is often at least 30 degrees Celsius.",
+      "usage": {
+        "input_seconds": 17.433
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Montevideo is in the subtropics, and in the summer it is often at least 30 degrees Celsius.",
+    "names": []
+  }
+}

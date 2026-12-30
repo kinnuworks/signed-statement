@@ -1,0 +1,89 @@
+{
+  "id": "P79",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_79_0.MOV"
+  },
+  "view": {
+    "text": "President George W. Bush accepted the announcement.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664035,
+      "confidence": 0.9895477278444766,
+      "created_at": 1798664011,
+      "error": null,
+      "id": "slrtx_3968da4a9a5b40f7acdff13984ebb861",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 5.833,
+          "id": "seg_702f8828ea654c8798975ca557ec138d",
+          "start": 3.333,
+          "text": "President George W."
+        },
+        {
+          "end": 8.367,
+          "id": "seg_7dd002080aca48bbb1ec5c67770737ab",
+          "start": 6,
+          "text": "Bush accepted the announcement."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664011,
+      "status": "completed",
+      "text": "President George W. Bush accepted the announcement.",
+      "usage": {
+        "input_seconds": 13.167
+      }
+    }
+  },
+  "gaze": {
+    "text": "President George W. Bush accepted the announcement.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664038,
+      "confidence": 0.9895477278444766,
+      "created_at": 1798664012,
+      "error": null,
+      "id": "slrtx_e4f3b3f8926c4507a20f22e2c90cc277",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 5.833,
+          "id": "seg_47a9f29056d94c308e212740a1e8fdaa",
+          "start": 3.333,
+          "text": "President George W."
+        },
+        {
+          "end": 8.367,
+          "id": "seg_09f662a480384b4a8f06caf09b058ffc",
+          "start": 6,
+          "text": "Bush accepted the announcement."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664012,
+      "status": "completed",
+      "text": "President George W. Bush accepted the announcement.",
+      "usage": {
+        "input_seconds": 13.167
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "President George W. Bush accepted the announcement.",
+    "names": [
+      "George W. Bush"
+    ]
+  }
+}

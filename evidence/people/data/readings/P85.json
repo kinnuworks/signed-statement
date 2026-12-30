@@ -1,0 +1,75 @@
+{
+  "id": "P85",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_85_0.MOV"
+  },
+  "view": {
+    "text": "One part is 100 feet wide, and the water is shrinking.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664092,
+      "confidence": 0.9845865923226592,
+      "created_at": 1798664063,
+      "error": null,
+      "id": "slrtx_3da4eccd1f7e42668a26ef5ba3b87a90",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.6,
+          "id": "seg_e0860c2a7e064240aa546a038e64aa8b",
+          "start": 3.7,
+          "text": "One part is 100 feet wide, and the water is shrinking."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664067,
+      "status": "completed",
+      "text": "One part is 100 feet wide, and the water is shrinking.",
+      "usage": {
+        "input_seconds": 15.933
+      }
+    }
+  },
+  "gaze": {
+    "text": "One part is 100 feet wide, and the water is now shrinking.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664097,
+      "confidence": 0.9884221803112764,
+      "created_at": 1798664065,
+      "error": null,
+      "id": "slrtx_42a1132a5ee6470bb0e9a5723271b72b",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 11.133,
+          "id": "seg_5fff1cd746804fa48b167e13b51e1028",
+          "start": 3.7,
+          "text": "One part is 100 feet wide, and the water is now shrinking."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664069,
+      "status": "completed",
+      "text": "One part is 100 feet wide, and the water is now shrinking.",
+      "usage": {
+        "input_seconds": 15.933
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "",
+    "secondPart": "now",
+    "compared": "One part is 100 feet wide, and the water is now shrinking.",
+    "names": []
+  }
+}

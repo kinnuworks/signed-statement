@@ -1,0 +1,75 @@
+{
+  "id": "P380",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_380_0.mov"
+  },
+  "gaze": {
+    "text": "Photosynthesis and provide shade.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663649,
+      "confidence": 0.9908478834562932,
+      "created_at": 1798663623,
+      "error": null,
+      "id": "slrtx_67ae2956ee4f4764bac9d22145c37135",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 11.3,
+          "id": "seg_dbef53effc2c452fa47176167666f0dc",
+          "start": 6.8,
+          "text": "Photosynthesis and provide shade."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663624,
+      "status": "completed",
+      "text": "Photosynthesis and provide shade.",
+      "usage": {
+        "input_seconds": 12.633
+      }
+    }
+  },
+  "view": {
+    "text": "Photosynthesis and provide shade.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663646,
+      "confidence": 0.9908478834562932,
+      "created_at": 1798663623,
+      "error": null,
+      "id": "slrtx_5c1e56bce8e841d2b04f2cc983510de7",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 11.3,
+          "id": "seg_64446444d39e476e83f32205eb856feb",
+          "start": 6.8,
+          "text": "Photosynthesis and provide shade."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663623,
+      "status": "completed",
+      "text": "Photosynthesis and provide shade.",
+      "usage": {
+        "input_seconds": 12.633
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Photosynthesis and provide shade.",
+    "names": []
+  }
+}

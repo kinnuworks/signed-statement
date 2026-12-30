@@ -1,0 +1,75 @@
+{
+  "id": "P30",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_30_0.mov"
+  },
+  "view": {
+    "text": "This discovery will also help us understand how we can change the farming of birds.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663536,
+      "confidence": 0.9906247767399016,
+      "created_at": 1798663510,
+      "error": null,
+      "id": "slrtx_fbf974b9ea174326a55fe0118a7336a1",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.6,
+          "id": "seg_5b859609b4db42e6acd45fc4e13b8bb2",
+          "start": 3.033,
+          "text": "This discovery will also help us understand how we can change the farming of birds."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663510,
+      "status": "completed",
+      "text": "This discovery will also help us understand how we can change the farming of birds.",
+      "usage": {
+        "input_seconds": 13.233
+      }
+    }
+  },
+  "gaze": {
+    "text": "This discovery will also help us understand how birds have adapted and changed.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663538,
+      "confidence": 0.9843199625613162,
+      "created_at": 1798663511,
+      "error": null,
+      "id": "slrtx_bca54efd84dd4d4a985370ccc5fd0772",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.6,
+          "id": "seg_cdc895cba2cf4bc095d27ff069363a0e",
+          "start": 3.033,
+          "text": "This discovery will also help us understand how birds have adapted and changed."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663511,
+      "status": "completed",
+      "text": "This discovery will also help us understand how birds have adapted and changed.",
+      "usage": {
+        "input_seconds": 13.233
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "how we can change the farming of birds",
+    "secondPart": "how birds have adapted and changed",
+    "compared": "This discovery will also help us understand how birds have adapted and changed.",
+    "names": []
+  }
+}

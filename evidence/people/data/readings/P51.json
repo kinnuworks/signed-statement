@@ -1,0 +1,75 @@
+{
+  "id": "P51",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_51_0.MOV"
+  },
+  "view": {
+    "text": "The Iraq Study Group has released its report.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663757,
+      "confidence": 0.999486207720862,
+      "created_at": 1798663731,
+      "error": null,
+      "id": "slrtx_06397c27e02d4f63a324aac1fd127677",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.067,
+          "id": "seg_8e37dbac38534fb9b7c1a0003a6edda1",
+          "start": 5.167,
+          "text": "The Iraq Study Group has released its report."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663732,
+      "status": "completed",
+      "text": "The Iraq Study Group has released its report.",
+      "usage": {
+        "input_seconds": 15.2
+      }
+    }
+  },
+  "gaze": {
+    "text": "The Iraq Study Group has released its report.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663757,
+      "confidence": 0.999486207720862,
+      "created_at": 1798663731,
+      "error": null,
+      "id": "slrtx_1e36b174802448098072f19aba845b5a",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.067,
+          "id": "seg_3ae3072b124d47658871b1e65ff6e906",
+          "start": 5.167,
+          "text": "The Iraq Study Group has released its report."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663732,
+      "status": "completed",
+      "text": "The Iraq Study Group has released its report.",
+      "usage": {
+        "input_seconds": 15.2
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "The Iraq Study Group has released its report.",
+    "names": []
+  }
+}

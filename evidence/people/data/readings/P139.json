@@ -1,0 +1,75 @@
+{
+  "id": "P139",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_139_0.mov"
+  },
+  "view": {
+    "text": "It is a place to live.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664747,
+      "confidence": 0.9745514372117736,
+      "created_at": 1798664723,
+      "error": null,
+      "id": "slrtx_ea11e94a750f423da35008225ff3b3a3",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.067,
+          "id": "seg_7893a97fec2f4345a5932e508fe2bad1",
+          "start": 12.233,
+          "text": "It is a place to live."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664723,
+      "status": "completed",
+      "text": "It is a place to live.",
+      "usage": {
+        "input_seconds": 15.433
+      }
+    }
+  },
+  "gaze": {
+    "text": "It is a place to live.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664751,
+      "confidence": 0.9745514372117736,
+      "created_at": 1798664724,
+      "error": null,
+      "id": "slrtx_bd7de66e7ec94d0681bac7615a96e14e",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.067,
+          "id": "seg_3b760d027435478eb07f8fbcb4bdc438",
+          "start": 12.233,
+          "text": "It is a place to live."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664724,
+      "status": "completed",
+      "text": "It is a place to live.",
+      "usage": {
+        "input_seconds": 15.433
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "It is a place to live.",
+    "names": []
+  }
+}

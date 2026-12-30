@@ -1,0 +1,75 @@
+{
+  "id": "P797",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_797_0.MOV"
+  },
+  "view": {
+    "text": "Some festivals have a special camp for families with young children.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664834,
+      "confidence": 0.9965653972531116,
+      "created_at": 1798664810,
+      "error": null,
+      "id": "slrtx_272c54f4f6d14eadb5aa7e8fa941054b",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.367,
+          "id": "seg_d0be2f93f81c4e6a98d9101f06bff211",
+          "start": 2.133,
+          "text": "Some festivals have a special camp for families with young children."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664811,
+      "status": "completed",
+      "text": "Some festivals have a special camp for families with young children.",
+      "usage": {
+        "input_seconds": 12.633
+      }
+    }
+  },
+  "gaze": {
+    "text": "Some festivals have reserved a special camp for families with young children.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664834,
+      "confidence": 0.997717770480177,
+      "created_at": 1798664811,
+      "error": null,
+      "id": "slrtx_575be680a7fb4e948cf67c499e9f5510",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.367,
+          "id": "seg_e841cf5582094bada0db8ce765e64bdd",
+          "start": 2.133,
+          "text": "Some festivals have reserved a special camp for families with young children."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664811,
+      "status": "completed",
+      "text": "Some festivals have reserved a special camp for families with young children.",
+      "usage": {
+        "input_seconds": 12.633
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "",
+    "secondPart": "reserved",
+    "compared": "Some festivals have reserved a special camp for families with young children.",
+    "names": []
+  }
+}

@@ -1,0 +1,730 @@
+[
+  {
+    "id": "P838",
+    "file": "data/devtest/devtest_838_0.mov",
+    "text": "A curry can be either \"dry\" or \"wet\" depending on the amount of liquid.",
+    "gloss": "#CURRY IX CAN EITHER DRY OR WET, DEPEND HOW MUCH LIQUID",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "It is about curry."
+      },
+      {
+        "kind": "what",
+        "fact": "It can be dry or wet."
+      },
+      {
+        "kind": "what",
+        "fact": "It depends on how much liquid there is."
+      }
+    ]
+  },
+  {
+    "id": "P221",
+    "file": "data/devtest/devtest_221_0.MOV",
+    "text": "International sanctions have meant that new aircraft cannot be purchased.",
+    "gloss": "AIRPLANE NEW BUY CAN'T  //WHY\\\\ INTERNATIONAL RULE LIMIT",
+    "facts": [
+      {
+        "kind": "not",
+        "fact": "New aircraft cannot be bought."
+      },
+      {
+        "kind": "what",
+        "fact": "The reason is international sanctions or rules."
+      }
+    ]
+  },
+  {
+    "id": "P22",
+    "file": "data/devtest/devtest_22_0.mov",
+    "text": "Gosling and Stone received nominations for Best Actor and Actress respectively.",
+    "gloss": "L-#GOSLING, R-#STONE -BOTH GOT NOMINATED L-BEST ACTOR, R-BEST ACTRESS",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "Gosling and Stone were nominated."
+      },
+      {
+        "kind": "what",
+        "fact": "Gosling was nominated for Best Actor."
+      },
+      {
+        "kind": "what",
+        "fact": "Stone was nominated for Best Actress."
+      }
+    ]
+  },
+  {
+    "id": "P400",
+    "file": "data/devtest/devtest_400_0.mp4",
+    "text": "But regardless of his discovery, Eskimo tribes were already living there at the time.",
+    "gloss": "IX MAN QUOTE FIND NEW LAND. BUT UNDERSTAND, NATIVE #ESKIMO LIVE THERE !SINCE!",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "Eskimo people already lived there."
+      },
+      {
+        "kind": "what",
+        "fact": "A man discovered or found the place."
+      }
+    ]
+  },
+  {
+    "id": "P665",
+    "file": "data/devtest/devtest_665_0.MOV",
+    "text": "Virtual team members often function as the point of contact for their immediate physical group.",
+    "gloss": "IX #VIRTUAL TEAM MEMBER IX USUALLY FUNCTION //WHAT\\\\ #POC POINT #OF CONTACT FOR THEIR PHYSICAL GROUP cl:hand-hover",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about members of virtual teams."
+      },
+      {
+        "kind": "what",
+        "fact": "They are the point of contact for their physical group."
+      }
+    ]
+  },
+  {
+    "id": "P877",
+    "file": "data/devtest/devtest_877_0.MOV",
+    "text": "Regional and seasonal severe weather phenomena include blizzards, snowstorms, ice storms, and dust storms.",
+    "gloss": "IN THAT REGIONAL, #SEASONAL SEVERE WEATHER HAPPEN OFTEN, INCLUDE #BLIZZARD, SNOW #STORM, #ICE #STORM, #DUST #STORM",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "Blizzards are included."
+      },
+      {
+        "kind": "what",
+        "fact": "Ice storms are included."
+      },
+      {
+        "kind": "what",
+        "fact": "Dust storms are included."
+      }
+    ]
+  },
+  {
+    "id": "P187",
+    "file": "data/devtest/devtest_187_0.mov",
+    "text": "Suspected cases of H5N1 in Croatia and Denmark remain unconfirmed.",
+    "gloss": "CROATIA #CROATIA, DENMARK THEY-BOTH SEEM HAVE HAPPEN++ #H5N1 //UNDERSTAND\\\\ HAVE-NOT CONFIRMED.",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "It is about H5N1."
+      },
+      {
+        "kind": "place",
+        "fact": "The cases are in Croatia and Denmark."
+      },
+      {
+        "kind": "not",
+        "fact": "The cases are not confirmed."
+      }
+    ]
+  },
+  {
+    "id": "P576",
+    "file": "data/devtest/devtest_576_0.MOV",
+    "text": "But there are a lot of things about birds that still look like a dinosaur.",
+    "gloss": "HAVE A LOT THINGS ABOUT IX BIRDS THEIR LOOK SAME DINOSAUR",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "Many things about birds look like a dinosaur."
+      }
+    ]
+  },
+  {
+    "id": "P21",
+    "file": "data/devtest/devtest_21_0.mov",
+    "text": "The movie, featuring Ryan Gosling and Emma Stone, received nominations in all major categories.",
+    "gloss": "IX MOVIE, 2 LEAD ACTORS #RYAN #GOSLING, #EMMA #STONE ITSELF FINISH NOMINATE++ AWARD ALL MAJOR CATEGORIES++",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "Ryan Gosling is in the movie."
+      },
+      {
+        "kind": "who",
+        "fact": "Emma Stone is in the movie."
+      },
+      {
+        "kind": "what",
+        "fact": "The movie was nominated in all major categories."
+      }
+    ]
+  },
+  {
+    "id": "P210",
+    "file": "data/devtest/devtest_210_0.MOV",
+    "text": "Hamilton confirmed Howard University Hospital admitted the patient in stable condition.",
+    "gloss": "H-A-M-I-L-T-O-N FINISH ANNOUNCE PATIENT ENTER IX H-O-W-A-R-D UNIVERSITY HOSPITAL IX STABLE.",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "Hamilton confirmed or announced it."
+      },
+      {
+        "kind": "place",
+        "fact": "The patient is in Howard University Hospital."
+      },
+      {
+        "kind": "what",
+        "fact": "The patient is in stable condition."
+      }
+    ]
+  },
+  {
+    "id": "P621",
+    "file": "data/devtest/devtest_621_0.MOV",
+    "text": "This gives them a wider range of small places to hide from predators.",
+    "gloss": "THAT HELPS #INSECTS HAVE MORE WIDE CHOICES IX+++ SMALL PLACES TO HIDE FROM #PREDATORS",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "They have a wider choice of small places."
+      },
+      {
+        "kind": "what",
+        "fact": "The places are for hiding from predators."
+      }
+    ]
+  },
+  {
+    "id": "P226",
+    "file": "data/devtest/devtest_226_0.MOV",
+    "text": "The rock band was due to tour the United States and Canada until September 16.",
+    "gloss": "#ROCK BAND HAPPEN #TOUR UNITED STATES AND CANADA UNTIL SEPTEMBER 16.",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about a rock band."
+      },
+      {
+        "kind": "place",
+        "fact": "The tour was in the United States and Canada."
+      },
+      {
+        "kind": "when",
+        "fact": "The tour was until September 16."
+      }
+    ]
+  },
+  {
+    "id": "P696",
+    "file": "data/devtest/devtest_696_0.MOV",
+    "text": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+    "gloss": "NORTH AREA LARGE PEOPLE FEW, SOME AREA IX++ TREES+++ PEOPLE ALMOST NONE!",
+    "facts": [
+      {
+        "kind": "place",
+        "fact": "It is about the north."
+      },
+      {
+        "kind": "what",
+        "fact": "Few people live in large areas there."
+      },
+      {
+        "kind": "not",
+        "fact": "Almost nobody lives in some of it."
+      }
+    ]
+  },
+  {
+    "id": "P217",
+    "file": "data/devtest/devtest_217_0.MOV",
+    "text": "Earlier the Chinese news agency Xinhua reported a plane to be hijacked.",
+    "gloss": "EARLIER, CHINESE #NEWS AGENCY #XINHUA REPORT PLANE IX #HIJACK TAKE-OVER",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "The Chinese news agency Xinhua reported it."
+      },
+      {
+        "kind": "what",
+        "fact": "A plane was hijacked."
+      }
+    ]
+  },
+  {
+    "id": "P655",
+    "file": "data/devtest/devtest_655_0.MOV",
+    "text": "Content theories are centered on finding what makes people tick or appeals to them.",
+    "gloss": "#CONTENT THEORY IX FOCUS LOOK-FOR FIND WHAT MAKE PEOPLE BOIL-MAD #OR WHAT ATTRACT",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "It is about content theories."
+      },
+      {
+        "kind": "what",
+        "fact": "They look for what makes people tick or what appeals to them."
+      }
+    ]
+  },
+  {
+    "id": "P225",
+    "file": "data/devtest/devtest_225_0.MOV",
+    "text": "Aerosmith have cancelled their remaining concerts on their tour.",
+    "gloss": "#AEROSMITH FINISH CANCEL REMAINING CONCERTS ON #TOUR.",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about Aerosmith."
+      },
+      {
+        "kind": "what",
+        "fact": "They cancelled the remaining concerts on their tour."
+      }
+    ]
+  },
+  {
+    "id": "P123",
+    "file": "data/devtest/devtest_123_0.mov",
+    "text": "After the accident occurred, Gibson was transported to a hospital but died shortly afterwards.",
+    "gloss": "AFTER ACCIDENT HAPPEN #GIBSON BRING HOSPITAL SHORT TIME DIED",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about Gibson."
+      },
+      {
+        "kind": "what",
+        "fact": "Gibson was taken to a hospital after the accident."
+      },
+      {
+        "kind": "what",
+        "fact": "Gibson died a short time later."
+      }
+    ]
+  },
+  {
+    "id": "P213",
+    "file": "data/devtest/devtest_213_0.MOV",
+    "text": "Before The Simpsons Simon had worked on several shows in various positions.",
+    "gloss": "BEFORE #SIMPSONS IX #SIMON FINISH WORK SEVERAL TV SHOWS-perform EXPERIENCE VARIOUS JOBS",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about Simon."
+      },
+      {
+        "kind": "when",
+        "fact": "It was before The Simpsons."
+      },
+      {
+        "kind": "what",
+        "fact": "Simon worked on several shows in various jobs."
+      }
+    ]
+  },
+  {
+    "id": "P232",
+    "file": "data/devtest/devtest_232_0.MOV",
+    "text": "Famous singers across the country presented bhajans, or devotional songs, to Shri Shyam's feet.",
+    "gloss": "FAMOUS SINGER DIFFERENT++ PERFORM RELIGION SONG, NAME #BHAJAN, PERFORM FOR #SHRI SHYAM",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "Famous singers performed."
+      },
+      {
+        "kind": "what",
+        "fact": "The songs were bhajans, or religious songs."
+      },
+      {
+        "kind": "who",
+        "fact": "It was for Shri Shyam."
+      }
+    ]
+  },
+  {
+    "id": "P274",
+    "file": "data/devtest/devtest_274_0.mov",
+    "text": "Beyond Wednesday's event, Carpanedo competed in two individual races at the Championships.",
+    "gloss": "WEDNESDAY HIS EVENT, PUSH-ASIDE, PERSON #CARPANEDO IX INVOLVE TWO RACE DURING TOURNAMENT",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about Carpanedo."
+      },
+      {
+        "kind": "when",
+        "fact": "There was an event on Wednesday."
+      },
+      {
+        "kind": "number",
+        "fact": "Carpanedo was in two races."
+      }
+    ]
+  },
+  {
+    "id": "P983",
+    "file": "data/devtest/devtest_983_0.MOV",
+    "text": "Pre-modern observatories are usually obsolete today, and remain as museums, or sites of education.",
+    "gloss": "THAT OBSERVE BUILDING BEFORE MODERN #ERA NO+MORE USE, THOSE BUILDING DO-DO CONVERT MUSEUM, EDUCATION AREA",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "Old observatories are not used now."
+      },
+      {
+        "kind": "what",
+        "fact": "They are museums or places for education."
+      }
+    ]
+  },
+  {
+    "id": "P195",
+    "file": "data/devtest/devtest_195_0.mov",
+    "text": "Bachmann, who won the Ames Straw Poll in August, decided to end her campaign.",
+    "gloss": "#BACHMANN HERSELF, LAST #AUG, WON #AMES TEST POLL, DECIDED HER CAMPAIGN, FINISH END.",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about Bachmann."
+      },
+      {
+        "kind": "when",
+        "fact": "Bachmann won the Ames poll in August."
+      },
+      {
+        "kind": "what",
+        "fact": "Bachmann decided to end the campaign."
+      }
+    ]
+  },
+  {
+    "id": "P633",
+    "file": "data/devtest/devtest_633_0.MOV",
+    "text": "Vatican City uses Italian in its legislation and official communications.",
+    "gloss": "#VATICAN CITY LANGUAGE, ITALIAN. FOR GOVERNMENT MEETINGS, OFFICIAL COMMUNICATION",
+    "facts": [
+      {
+        "kind": "place",
+        "fact": "It is about Vatican City."
+      },
+      {
+        "kind": "what",
+        "fact": "It uses Italian for its laws or government and official communication."
+      }
+    ]
+  },
+  {
+    "id": "P135",
+    "file": "data/devtest/devtest_135_0.MOV",
+    "text": "Between 10:00-11:00 pm MDT, a fire was started by the inmates in the yard.",
+    "gloss": "BETWEENTIME  10:00-11:00 PM M-D-T, INMATES START FIRE IN Y-A-R-D",
+    "facts": [
+      {
+        "kind": "when",
+        "fact": "It was between 10:00 and 11:00 pm MDT."
+      },
+      {
+        "kind": "who",
+        "fact": "The inmates started a fire."
+      },
+      {
+        "kind": "place",
+        "fact": "It was in the yard."
+      }
+    ]
+  },
+  {
+    "id": "P196",
+    "file": "data/devtest/devtest_196_0.mov",
+    "text": "The photographer was transported to Ronald Reagan UCLA Medical Center, where he subsequently died.",
+    "gloss": "THAT PHOTOGRAPHER IX BROUGHT IX #RONALD #REAGAN #UCLA MEDICAL CENTER THAT PLACE, IX LATER DIED.",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about a photographer."
+      },
+      {
+        "kind": "place",
+        "fact": "The photographer was taken to Ronald Reagan UCLA Medical Center."
+      },
+      {
+        "kind": "what",
+        "fact": "The photographer died later."
+      }
+    ]
+  },
+  {
+    "id": "P107",
+    "file": "data/devtest/devtest_107_0.MOV",
+    "text": "The result of plotting analysis will be posted to a public website.",
+    "gloss": "DEBRIS FOLLOW++ PLOTTING THAT ANALYSIS  ITS RESULT WILL POST  1 PUBLIC WEBSITE.",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "The result of the analysis will be posted."
+      },
+      {
+        "kind": "place",
+        "fact": "It will be on a public website."
+      }
+    ]
+  },
+  {
+    "id": "P182",
+    "file": "data/devtest/devtest_182_0.mov",
+    "text": "A moderate earthquake shook western Montana at 10:08 p.m. on Monday.",
+    "gloss": "ON MONDAY AT 10:08 PM MODERATE EARTHQUAKE HAPPEN IX WESTERN #MONTANA",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "There was a moderate earthquake."
+      },
+      {
+        "kind": "place",
+        "fact": "It was in western Montana."
+      },
+      {
+        "kind": "when",
+        "fact": "It was at 10:08 p.m. on Monday."
+      }
+    ]
+  },
+  {
+    "id": "P36",
+    "file": "data/devtest/devtest_36_0.mov",
+    "text": "Police said they suspect an alleged Daesh (ISIL) militant of responsibility for the attack.",
+    "gloss": "POLICE THEIR SAY SUSPECT WHO ATTACK? FEEL-FEEL IX THAT PERSON 1 #OF #DAESH #ISIL MILITANT.",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "The police said it."
+      },
+      {
+        "kind": "who",
+        "fact": "They suspect a Daesh or ISIL militant."
+      },
+      {
+        "kind": "what",
+        "fact": "It is about an attack."
+      }
+    ]
+  },
+  {
+    "id": "P9",
+    "file": "data/devtest/devtest_9_0.mov",
+    "text": "In late 2017, Siminoff appeared on shopping television channel QVC.",
+    "gloss": "YEAR 2017, FINAL, #SIMINOFF IX ON #TV #QVC ITSELF CHANNEL RELATED SHOPPING.",
+    "facts": [
+      {
+        "kind": "when",
+        "fact": "It was in late 2017."
+      },
+      {
+        "kind": "who",
+        "fact": "Siminoff appeared."
+      },
+      {
+        "kind": "place",
+        "fact": "It was on QVC, a shopping television channel."
+      }
+    ]
+  },
+  {
+    "id": "P644",
+    "file": "data/devtest/devtest_644_0.MOV",
+    "text": "Thus, the pencil was a good friend to many people when it came out.",
+    "gloss": "IX INVENT PENCIL, FINE-wiggle FOR PEOPLE ALL-OVER",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "It is about the pencil."
+      },
+      {
+        "kind": "what",
+        "fact": "It was good for many people when it was new."
+      }
+    ]
+  },
+  {
+    "id": "P309",
+    "file": "data/devtest/devtest_309_0.mov",
+    "text": "Also the Pacific Tsunami Warning Center said that there was no Tsunami indication.",
+    "gloss": "P-A-C-I-F-I-C T-S-U-N-A-M-I WARNING CENTER IX SAY SEEM NO WAVE WATCH",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "The Pacific Tsunami Warning Center said it."
+      },
+      {
+        "kind": "not",
+        "fact": "There was no sign of a tsunami."
+      }
+    ]
+  },
+  {
+    "id": "P406",
+    "file": "data/devtest/devtest_406_0.MOV",
+    "text": "So, it is likely that the notation was added simply as a label.",
+    "gloss": "SEEM THAT PUT-DOWN FOR-FOR? LABEL THAT'S-ALL.",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "It is likely, not certain."
+      },
+      {
+        "kind": "what",
+        "fact": "It was added as a label."
+      }
+    ]
+  },
+  {
+    "id": "P39",
+    "file": "data/devtest/devtest_39_0.MOV",
+    "text": "The smaller the Rossby number, the less active the star with respect to magnetic reversals.",
+    "gloss": "#ROSSBY NUMBER SMALL MEAN STAR LESS ACTIVE RELATE MAGNET OPPOSITE cl: point-from-open-palm",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "It is about a small Rossby number."
+      },
+      {
+        "kind": "what",
+        "fact": "The star is then less active."
+      },
+      {
+        "kind": "what",
+        "fact": "It relates to magnetic reversals."
+      }
+    ]
+  },
+  {
+    "id": "P355",
+    "file": "data/devtest/devtest_355_0.MOV",
+    "text": "The satellite in space gets the call and then reflects it back down, almost instantly.",
+    "gloss": "#SATELLITE IN #SPACE GET CALL, THEN REFLECT (cl: finger bounce from palm hand) BACK DOWN, FAST",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "The satellite in space gets the call."
+      },
+      {
+        "kind": "what",
+        "fact": "It reflects the call back down."
+      },
+      {
+        "kind": "when",
+        "fact": "It is very fast."
+      }
+    ]
+  },
+  {
+    "id": "P923",
+    "file": "data/devtest/devtest_923_0.mp4",
+    "text": "Most of the distinct Baltic Cruises feature an extended stay in St. Petersburg, Russia.",
+    "gloss": "MOST UNIQUE BOAT #CRUISE AREA #BALTIC WILL STAY LONG THERE RUSSIA, CITY #ST #PETERSBURG",
+    "facts": [
+      {
+        "kind": "place",
+        "fact": "It is about Baltic cruises."
+      },
+      {
+        "kind": "what",
+        "fact": "Most of them have a long stay."
+      },
+      {
+        "kind": "place",
+        "fact": "The stay is in St. Petersburg, Russia."
+      }
+    ]
+  },
+  {
+    "id": "P286",
+    "file": "data/devtest/devtest_286_0.MOV",
+    "text": "He was subsequently relocated to Addenbrooke's Hospital in Cambridge.",
+    "gloss": "IX LATER FINISH MOVE #ADDENBROOKE'S HOSPITAL IN #CAMBRIDGE.",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about a man."
+      },
+      {
+        "kind": "place",
+        "fact": "He was moved to Addenbrooke's Hospital."
+      },
+      {
+        "kind": "place",
+        "fact": "It is in Cambridge."
+      }
+    ]
+  },
+  {
+    "id": "P962",
+    "file": "data/devtest/devtest_962_0.MOV",
+    "text": "Parisians' abrupt exteriors will rapidly evaporate if you display some basic courtesies.",
+    "gloss": "PEOPLE IX PARIS cl:stiff-look-down-nose, #IF YOU SHOW RESPECT POLITE INTERACT, cl:depiction-of-person-letting-guard-down INTERACT FRIENDLY WILL.",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about people in Paris."
+      },
+      {
+        "kind": "what",
+        "fact": "They become friendly if you are polite."
+      }
+    ]
+  },
+  {
+    "id": "P627",
+    "file": "data/devtest/devtest_627_0.MOV",
+    "text": "The Amazon is also the widest river on Earth, at times six miles wide.",
+    "gloss": "#AMAZON ITSELF WOW !WIDE! WATER FLOW IN GLOBE DISCUSS IMPACT SIX MILES  IX left to right WOW",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "The Amazon is very wide, or the widest river."
+      },
+      {
+        "kind": "number",
+        "fact": "It can be six miles wide."
+      }
+    ]
+  },
+  {
+    "id": "P222",
+    "file": "data/devtest/devtest_222_0.MOV",
+    "text": "Earlier this week, a police helicopter crash killed three people and wounded three more.",
+    "gloss": "EARLIER THIS WEEK, POLICE HELICOPTER IX CRASH KILL THREE PEOPLE, WOUND THREE MORE",
+    "facts": [
+      {
+        "kind": "when",
+        "fact": "It was earlier this week."
+      },
+      {
+        "kind": "what",
+        "fact": "A police helicopter crashed."
+      },
+      {
+        "kind": "number",
+        "fact": "Three people were killed."
+      },
+      {
+        "kind": "number",
+        "fact": "Three people were wounded."
+      }
+    ]
+  },
+  {
+    "id": "P698",
+    "file": "data/devtest/devtest_698_0.MOV",
+    "text": "The East African Islands are in the Indian Ocean off the eastern coast of Africa.",
+    "gloss": "AFRICA cl:L-open-palm #INDIAN OCEAN cl:R-all-over-east smaller-area-IX+++ EAST AFRICA ISLAND.",
+    "facts": [
+      {
+        "kind": "place",
+        "fact": "The East African Islands are in the Indian Ocean."
+      }
+    ]
+  }
+]

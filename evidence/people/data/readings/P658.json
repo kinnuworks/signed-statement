@@ -1,0 +1,90 @@
+{
+  "id": "P658",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_658_0.MOV"
+  },
+  "view": {
+    "text": "The first theory is Maslow's Hierarchy of Needs. rarchy of Needs and Herzberg's Two-Factor Theory.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664088,
+      "confidence": 0.964643810386186,
+      "created_at": 1798664057,
+      "error": null,
+      "id": "slrtx_11d8ccba3353469abcffcea30b2bdf91",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.867,
+          "id": "seg_16a81c7ad0c748e59295f31a96f66fe7",
+          "start": 4.167,
+          "text": "The first theory is Maslow's Hierarchy of Needs."
+        },
+        {
+          "end": 17.033,
+          "id": "seg_ab6faa11bd0e45549847ce734e13af99",
+          "start": 9.333,
+          "text": "rarchy of Needs and Herzberg's Two-Factor Theory."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664057,
+      "status": "completed",
+      "text": "The first theory is Maslow's Hierarchy of Needs. rarchy of Needs and Herzberg's Two-Factor Theory.",
+      "usage": {
+        "input_seconds": 18.233
+      }
+    }
+  },
+  "gaze": {
+    "text": "The theory is Maslow's Hierarchy of Needs. Hierarchy of Needs and Herzberg's Two-Factor Theory.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664092,
+      "confidence": 0.9720193946889888,
+      "created_at": 1798664061,
+      "error": null,
+      "id": "slrtx_4b4bb3f6cd8c497a8adb7663e3e6e994",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.867,
+          "id": "seg_5512e01a63c448c88ea63e348900dc0c",
+          "start": 4.167,
+          "text": "The theory is Maslow's Hierarchy of Needs."
+        },
+        {
+          "end": 17.033,
+          "id": "seg_60d2d47463be46f9be760d7b8ef2a1ac",
+          "start": 9.333,
+          "text": "Hierarchy of Needs and Herzberg's Two-Factor Theory."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664061,
+      "status": "completed",
+      "text": "The theory is Maslow's Hierarchy of Needs. Hierarchy of Needs and Herzberg's Two-Factor Theory.",
+      "usage": {
+        "input_seconds": 18.233
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "",
+    "secondPart": "Hierarchy",
+    "compared": "The theory is Maslow's Hierarchy of Needs. Hierarchy of Needs and Herzberg's Two-Factor Theory.",
+    "names": [
+      "Maslow",
+      "Herzberg"
+    ]
+  }
+}

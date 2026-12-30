@@ -1,0 +1,75 @@
+{
+  "id": "P306",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_306_0.mov"
+  },
+  "view": {
+    "text": "Thank you.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664406,
+      "confidence": 0.05632444924448712,
+      "created_at": 1798664384,
+      "error": null,
+      "id": "slrtx_db57e18ed950402fa789578a415735c2",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.3,
+          "id": "seg_e9d9160629264d68bf2341d072e4cdf7",
+          "start": 7.833,
+          "text": "Thank you."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664384,
+      "status": "completed",
+      "text": "Thank you.",
+      "usage": {
+        "input_seconds": 9.067
+      }
+    }
+  },
+  "gaze": {
+    "text": "Thank you. Questions?",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664408,
+      "confidence": 0.26046697500836286,
+      "created_at": 1798664385,
+      "error": null,
+      "id": "slrtx_d89b313797cb4ed18f601ace46696ee7",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.3,
+          "id": "seg_bbbdabfecda1467bbf8cbc32e5e30ad3",
+          "start": 7.833,
+          "text": "Thank you. Questions?"
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664385,
+      "status": "completed",
+      "text": "Thank you. Questions?",
+      "usage": {
+        "input_seconds": 9.067
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "",
+    "secondPart": "Questions?",
+    "compared": "Thank you. Questions?",
+    "names": []
+  }
+}

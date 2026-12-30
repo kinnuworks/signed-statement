@@ -1,0 +1,75 @@
+{
+  "id": "P914",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_914_0.MOV"
+  },
+  "view": {
+    "text": "If you plan to skip a year, you can travel and learn.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664553,
+      "confidence": 0.9887809005086948,
+      "created_at": 1798664528,
+      "error": null,
+      "id": "slrtx_c053a8e2af5c4b5faa6f3534cebe4065",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.633,
+          "id": "seg_596db110a8f74d149c441e1729ce9f3c",
+          "start": 4.333,
+          "text": "If you plan to skip a year, you can travel and learn."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664529,
+      "status": "completed",
+      "text": "If you plan to skip a year, you can travel and learn.",
+      "usage": {
+        "input_seconds": 11.4
+      }
+    }
+  },
+  "gaze": {
+    "text": "If you plan to skip a year, you should travel and learn.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664561,
+      "confidence": 0.9892505070256544,
+      "created_at": 1798664534,
+      "error": null,
+      "id": "slrtx_c3f72167711c485bb3ec56343c583062",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.633,
+          "id": "seg_6d0d917a199a41a8b632b97cbbaa84c7",
+          "start": 4.333,
+          "text": "If you plan to skip a year, you should travel and learn."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664535,
+      "status": "completed",
+      "text": "If you plan to skip a year, you should travel and learn.",
+      "usage": {
+        "input_seconds": 11.4
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "can",
+    "secondPart": "should",
+    "compared": "If you plan to skip a year, you should travel and learn.",
+    "names": []
+  }
+}

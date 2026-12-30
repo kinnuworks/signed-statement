@@ -1,0 +1,75 @@
+{
+  "id": "P433",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_433_0.MOV"
+  },
+  "view": {
+    "text": "35 mm is actually 36 mm by 24 mm.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663843,
+      "confidence": 0.9453771634786624,
+      "created_at": 1798663815,
+      "error": null,
+      "id": "slrtx_a368dc3818da481da172419d0558483d",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.867,
+          "id": "seg_71ace66d3e36462d842a413444f36058",
+          "start": 6.9,
+          "text": "35 mm is actually 36 mm by 24 mm."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663815,
+      "status": "completed",
+      "text": "35 mm is actually 36 mm by 24 mm.",
+      "usage": {
+        "input_seconds": 23.933
+      }
+    }
+  },
+  "gaze": {
+    "text": "35mm is actually 36mm by 24mm.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663847,
+      "confidence": 0.9626732154625623,
+      "created_at": 1798663816,
+      "error": null,
+      "id": "slrtx_1a6f503e8d374bee9671a48ef5894863",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.867,
+          "id": "seg_dd9b361dc8e44208b1b793c0bb6d3efd",
+          "start": 6.9,
+          "text": "35mm is actually 36mm by 24mm."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663816,
+      "status": "completed",
+      "text": "35mm is actually 36mm by 24mm.",
+      "usage": {
+        "input_seconds": 23.933
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "35mm is actually 36mm by 24mm.",
+    "names": []
+  }
+}

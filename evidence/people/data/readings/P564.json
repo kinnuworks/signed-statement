@@ -1,0 +1,61 @@
+{
+  "id": "P564",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_564_0.MOV"
+  },
+  "view": {
+    "text": "",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798665012,
+      "confidence": null,
+      "created_at": 1798664981,
+      "error": null,
+      "id": "slrtx_da06d207f18d4b2d848a0b03ca07fd08",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [],
+      "sign_language": "ase",
+      "started_at": 1798664989,
+      "status": "completed",
+      "text": "",
+      "usage": {
+        "input_seconds": 13.4
+      }
+    }
+  },
+  "gaze": {
+    "text": "",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798665018,
+      "confidence": null,
+      "created_at": 1798664981,
+      "error": null,
+      "id": "slrtx_f90bf20eb21a4008a7c62eaa5a5486cc",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [],
+      "sign_language": "ase",
+      "started_at": 1798664995,
+      "status": "completed",
+      "text": "",
+      "usage": {
+        "input_seconds": 13.4
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "",
+    "names": []
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "P641",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_641_0.mp4"
+  },
+  "view": {
+    "text": "Some alloys are combined with other elements, but not metals, for example, carbon.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663370,
+      "confidence": 0.9910638464674728,
+      "created_at": 1798663341,
+      "error": null,
+      "id": "slrtx_803bda7c5f1d4abfba95da5139450b7f",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.833,
+          "id": "seg_39b8ff21856c4ea9a8d538a921a0dea3",
+          "start": 1.6,
+          "text": "Some alloys are combined with other elements, but not metals, for example, carbon."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663341,
+      "status": "completed",
+      "text": "Some alloys are combined with other elements, but not metals, for example, carbon.",
+      "usage": {
+        "input_seconds": 16.833
+      }
+    }
+  },
+  "gaze": {
+    "text": "Some alloys contain other elements that are not metals, such as carbon in steel.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663373,
+      "confidence": 0.9853912232008212,
+      "created_at": 1798663343,
+      "error": null,
+      "id": "slrtx_e97693be813549019240aaee87d93855",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.633,
+          "id": "seg_3d2a0d875b034691861a609f782dd4db",
+          "start": 1.6,
+          "text": "Some alloys contain other elements that are not metals, such as carbon in steel."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663343,
+      "status": "completed",
+      "text": "Some alloys contain other elements that are not metals, such as carbon in steel.",
+      "usage": {
+        "input_seconds": 16.833
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "for example, carbon.",
+    "secondPart": "such as carbon in steel.",
+    "compared": "Some alloys contain other elements that are not metals, such as carbon in steel.",
+    "names": []
+  }
+}

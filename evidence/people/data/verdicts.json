@@ -1,0 +1,3205 @@
+{
+  "marker": "deepseek-ai/DeepSeek-V4-Pro-0813",
+  "readings": {
+    "P641": {
+      "gaze": {
+        "reading": "Some alloys contain other elements that are not metals, such as carbon in steel.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Alloys can include other elements that are not metal.",
+            "why": "The written version says some alloys contain other elements that are not metals.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Carbon is given as an example.",
+            "why": "The written version gives carbon as an example.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Some alloys are combined with other elements, but not metals, for example, carbon.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Alloys can include other elements that are not metal.",
+            "why": "The written version says alloys are combined with other elements that are not metals, matching the fact.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Carbon is given as an example.",
+            "why": "The written version gives carbon as an example.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P298": {
+      "gaze": {
+        "reading": "Yesterday, the U.N. Supreme Court testified nine new members. CEPs are for Haitians.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Martelly swore in the new members.",
+            "why": "written says the U.N. Supreme Court testified, not Martelly swore in",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "There are nine members.",
+            "why": "written says nine new members",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It happened yesterday.",
+            "why": "written says yesterday",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It is an electoral council.",
+            "why": "written does not say it is an electoral council",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Yesterday, U.N. Chairman Martelly announced 9 new members. CEPs are for Haitians.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Martelly swore in the new members.",
+            "why": "written says announced, not swore in",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "There are nine members.",
+            "why": "written says 9 new members",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It happened yesterday.",
+            "why": "written says yesterday",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It is an electoral council.",
+            "why": "written does not say electoral council, only CEPs",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P494": {
+      "view": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The dress or clothing was influenced by, or copied, Byzantine culture.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was at the beginning, or long ago.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The dress or clothing was influenced by, or copied, Byzantine culture.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was at the beginning, or long ago.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P287": {
+      "view": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The person is Adekoya.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It was in Edinburgh Sheriff Court.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The person is charged with, or accused of, murdering their son.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The person is Adekoya.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It was in Edinburgh Sheriff Court.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The person is charged with, or accused of, murdering their son.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P281": {
+      "view": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Police superintendent Chandra Shekhar Solanki said it.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The accused appeared in court with their faces covered.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Police superintendent Chandra Shekhar Solanki said it.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The accused appeared in court with their faces covered.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P137": {
+      "view": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Fire rescue crews put out the fire.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was out by 11:35 pm.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Fire rescue crews put out the fire.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was out by 11:35 pm.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P783": {
+      "gaze": {
+        "reading": "Hot chocolate is at its best in Belgium, and fruit juice there is expensive but good.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The hot chocolate is as good as Belgian hot chocolate.",
+            "why": "The written version says hot chocolate is at its best in Belgium, not that this hot chocolate is as good as Belgian hot chocolate.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The fruit juices are expensive.",
+            "why": "The written version says fruit juice is expensive.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The fruit juices are good.",
+            "why": "The written version says fruit juice is good.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Hot chocolate is top-notch in Belgium, and fruit juice is expensive but good.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The hot chocolate is as good as Belgian hot chocolate.",
+            "why": "The written version says hot chocolate is top-notch in Belgium, not that it meets Belgian standards.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The fruit juices are expensive.",
+            "why": "The written version says fruit juice is expensive.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The fruit juices are good.",
+            "why": "The written version says fruit juice is good.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P30": {
+      "view": {
+        "reading": "This discovery will also help us understand how we can change the farming of birds.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The find helps people understand how feathers evolved.",
+            "why": "The written version says the discovery helps understand changing the farming of birds, not how feathers evolved.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It is about birds.",
+            "why": "The written version mentions birds.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "This discovery will also help us understand how birds have adapted and changed.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The find helps people understand how feathers evolved.",
+            "why": "The written version says birds adapted and changed, not that feathers evolved.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It is about birds.",
+            "why": "The written version mentions birds.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P396": {
+      "view": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about the Hebrew family.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "Most of their life happened outside.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about the Hebrew family.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "Most of their life happened outside.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P518": {
+      "view": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about the internet.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It combines mass communication and communication between individuals.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about the internet.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It combines mass communication and communication between individuals.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P740": {
+      "view": {
+        "reading": "Japanese Coaster Bus.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Most districts have small Japanese Coaster buses.",
+            "why": "The written version only names the bus and does not say most districts have them.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The buses are comfortable.",
+            "why": "The written version does not mention comfort.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The buses are strong.",
+            "why": "The written version does not mention strength.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Japanese Coaster bus.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Most districts have small Japanese Coaster buses.",
+            "why": "The written version only names the bus type; it does not say most districts have them or that they are small.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The buses are comfortable.",
+            "why": "The written version does not mention comfort.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The buses are strong.",
+            "why": "The written version does not mention strength or sturdiness.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P590": {
+      "view": {
+        "reading": "If you're not able to raise the baby, you can make an adoption plan.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about couples.",
+            "why": "The written version addresses \"you\", not \"couples\".",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They may plan adoption for their baby.",
+            "why": "The written version says \"you can make an adoption plan\", not \"they may plan adoption for their baby\".",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "If you cannot have a child, you can plan an adoption.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about couples.",
+            "why": "written says \"you\" rather than \"couples\"",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They may plan adoption for their baby.",
+            "why": "written says \"plan an adoption\" as adopting a child, not planning adoption for their baby",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P939": {
+      "view": {
+        "reading": "Moldova has many different ethnic groups and has suffered a lot of conflicts.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about Moldova.",
+            "why": "The written version names Moldova.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It has many ethnic groups.",
+            "why": "It says many different ethnic groups.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It has suffered from conflict.",
+            "why": "It says has suffered a lot of conflicts.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Moldova's government has a lot of different ethnic groups, and it has suffered a lot of conflict.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about Moldova.",
+            "why": "written mentions Moldova",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It has many ethnic groups.",
+            "why": "written says Moldova's government has a lot of different ethnic groups",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It has suffered from conflict.",
+            "why": "written says it has suffered a lot of conflict",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P51": {
+      "view": {
+        "reading": "The Iraq Study Group has released its report.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The Iraq Study Group presented the report.",
+            "why": "The written version says the group released its report, which conveys that it presented the report.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was at 12.00 GMT.",
+            "why": "The written version does not mention 12.00 GMT.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was today.",
+            "why": "The written version does not mention today.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "The Iraq Study Group has released its report.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The Iraq Study Group presented the report.",
+            "why": "written says \"released\" rather than \"presented\"",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was at 12.00 GMT.",
+            "why": "no time is mentioned",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was today.",
+            "why": "no day is mentioned",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P380": {
+      "view": {
+        "reading": "Photosynthesis and provide shade.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Plants make their food from the sun.",
+            "why": "The written version only mentions photosynthesis, not that plants make food from the sun.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They do it by photosynthesis.",
+            "why": "It says photosynthesis but not that they do it by photosynthesis.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They provide shade.",
+            "why": "It says \"provide shade,\" which states they provide shade.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Photosynthesis and provide shade.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Plants make their food from the sun.",
+            "why": "The written version does not mention plants making food from the sun.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They do it by photosynthesis.",
+            "why": "The written version only says photosynthesis, not that they do it by photosynthesis.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They provide shade.",
+            "why": "The written version says provide shade but does not say who provides it.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P173": {
+      "gaze": {
+        "reading": "They are more likely to enjoy their local East Texas area.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The show first used voice actors who were amateurs.",
+            "why": "The written version does not mention a show, voice actors, or amateurs.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The actors were local to East Texas.",
+            "why": "The written version mentions a local East Texas area but does not say actors were local to East Texas.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "It's more enjoyable in the East Texas area.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The show first used voice actors who were amateurs.",
+            "why": "The written version does not mention voice actors or amateurs.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The actors were local to East Texas.",
+            "why": "The written version mentions East Texas but not that the actors were local.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P433": {
+      "gaze": {
+        "reading": "35mm is actually 36mm by 24mm.",
+        "facts": [
+          {
+            "kind": "number",
+            "fact": "The format is called 35mm.",
+            "why": "The written version names the format as 35mm.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The width is 36mm.",
+            "why": "The written version gives the first dimension as 36mm.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The height is 24mm.",
+            "why": "The written version gives the second dimension as 24mm.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "35 mm is actually 36 mm by 24 mm.",
+        "facts": [
+          {
+            "kind": "number",
+            "fact": "The format is called 35mm.",
+            "why": "The written version uses \"35 mm\" as the subject/name.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The width is 36mm.",
+            "why": "\"36 mm by 24 mm\" gives the width as 36 mm.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The height is 24mm.",
+            "why": "\"36 mm by 24 mm\" gives the height as 24 mm.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P625": {
+      "view": {
+        "reading": "Doesn't it feel like the earth isn't moving?",
+        "facts": [
+          {
+            "kind": "not",
+            "fact": "The Earth does not feel as if it is moving.",
+            "why": "The written version asks whether it feels like the earth isn't moving, which conveys the same idea.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "This seems sensible, or seems to make sense.",
+            "why": "The written version does not say that this seems sensible or makes sense.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Have you ever thought about it? Doesn't it feel like the Earth isn't moving?",
+        "facts": [
+          {
+            "kind": "not",
+            "fact": "The Earth does not feel as if it is moving.",
+            "why": "The written version asks \"Doesn't it feel like the Earth isn't moving?\", which conveys the same idea.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "This seems sensible, or seems to make sense.",
+            "why": "The written version never says this seems sensible or makes sense.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P285": {
+      "view": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about a man.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "He was in the James Paget Hospital.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The hospital is in Great Yarmouth.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about a man.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "He was in the James Paget Hospital.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "The hospital is in Great Yarmouth.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P231": {
+      "view": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The program started.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was 8:30 p.m. local time.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "That is 15.00 UTC.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The program started.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was 8:30 p.m. local time.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "That is 15.00 UTC.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P161": {
+      "view": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "They are cooler than the surrounding surface in the day.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They are warmer at night.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "They are cooler than the surrounding surface in the day.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They are warmer at night.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P859": {
+      "view": {
+        "reading": "Once you're in the Schengen Zone, you can travel anywhere.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about the Schengen zone.",
+            "why": "The written version mentions the Schengen Zone.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Inside it you can move around as if it were one country.",
+            "why": "\"You can travel anywhere\" conveys moving around as if it were one country.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Once you enter the Schengen Zone, you can travel anywhere within it.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about the Schengen zone.",
+            "why": "The written version explicitly mentions the Schengen Zone.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Inside it you can move around as if it were one country.",
+            "why": "It says you can travel anywhere within it, conveying movement as if it were one country.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P658": {
+      "view": {
+        "reading": "The first theory is Maslow's Hierarchy of Needs. rarchy of Needs and Herzberg's Two-Factor Theory.",
+        "facts": [
+          {
+            "kind": "number",
+            "fact": "There are two popular content theories.",
+            "why": "The written version mentions a first theory and another theory but does not state that there are two popular content theories.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "One is Maslow's Hierarchy of Needs.",
+            "why": "The written version says the first theory is Maslow's Hierarchy of Needs.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "One is Hertzberg's Two Factor Theory.",
+            "why": "The written version spells the name as 'Herzberg's' rather than 'Hertzberg's'.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "The theory is Maslow's Hierarchy of Needs. Hierarchy of Needs and Herzberg's Two-Factor Theory.",
+        "facts": [
+          {
+            "kind": "number",
+            "fact": "There are two popular content theories.",
+            "why": "The written version names two theories but does not state there are two popular content theories.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "One is Maslow's Hierarchy of Needs.",
+            "why": "It says Maslow's Hierarchy of Needs.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "One is Hertzberg's Two Factor Theory.",
+            "why": "It spells the name as Herzberg's instead of Hertzberg's.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P313": {
+      "view": {
+        "reading": "Six suspects, including women and children, were released.",
+        "facts": [
+          {
+            "kind": "number",
+            "fact": "Six hostages were released early.",
+            "why": "The written version says six suspects were released, not six hostages, and it omits 'early'.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Children were among them.",
+            "why": "The written version says children were among those released.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The Filipino photographers were released too.",
+            "why": "The written version does not mention Filipino photographers.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Six captives, including women and children, were also released by the principal photographers.",
+        "facts": [
+          {
+            "kind": "number",
+            "fact": "Six hostages were released early.",
+            "why": "The written version says six captives were released, but it does not say they were released early.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Children were among them.",
+            "why": "The written version says women and children were among the captives.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "The Filipino photographers were released too.",
+            "why": "The written version says the principal photographers did the releasing, not that Filipino photographers were released.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P79": {
+      "view": {
+        "reading": "President George W. Bush accepted the announcement.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "President George W. Bush did it.",
+            "why": "The written version names President George W. Bush as the person who accepted the announcement.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "He welcomed or accepted the announcement.",
+            "why": "The written version says he accepted the announcement.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "President George W. Bush accepted the announcement.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "President George W. Bush did it.",
+            "why": "The written version names President George W. Bush as the actor.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "He welcomed or accepted the announcement.",
+            "why": "The written version says he accepted the announcement, which matches 'welcomed or accepted'.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P947": {
+      "view": {
+        "reading": "Outside the church there are many tombs. They are interesting because they have marble sculptures on them.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is in a churchyard, or outside a church.",
+            "why": "The written version says outside the church.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "There are marble sculptures.",
+            "why": "The written version says they have marble sculptures.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The sculptures are of birds or doves on tombs.",
+            "why": "The written version does not say the sculptures are birds or doves.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "There are tombs outside the church, and they are very interesting. Some of the tombs have marble carvings of birds on them.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is in a churchyard, or outside a church.",
+            "why": "The written version says the tombs are outside the church.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "There are marble sculptures.",
+            "why": "The written version says some tombs have marble carvings.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The sculptures are of birds or doves on tombs.",
+            "why": "The written version says the marble carvings are of birds on the tombs.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P85": {
+      "view": {
+        "reading": "One part is 100 feet wide, and the water is shrinking.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Water is spilling over the levee or water wall.",
+            "why": "The written version says the water is shrinking, not spilling over the levee.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The section is 100 feet wide.",
+            "why": "It says one part is 100 feet wide.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "One part is 100 feet wide, and the water is now shrinking.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Water is spilling over the levee or water wall.",
+            "why": "The written version says the water is shrinking, not spilling over the levee.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "The section is 100 feet wide.",
+            "why": "The written version says one part is 100 feet wide.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P1011": {
+      "gaze": {
+        "reading": "In the workplace, it is important to maintain positive relationships, because teamwork is what's emphasized more.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about the workplace.",
+            "why": "The written version explicitly says \"In the workplace.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Group effort or teamwork is what matters.",
+            "why": "The written version says \"teamwork is what's emphasized more.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "Praising individuals is not what matters.",
+            "why": "The written version does not mention praising individuals.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "In the workplace, it is important to maintain positive relationships; the focus is more on teamwork than on praising individuals.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about the workplace.",
+            "why": "The written version says \"In the workplace\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Group effort or teamwork is what matters.",
+            "why": "The written version says the focus is more on teamwork",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "Praising individuals is not what matters.",
+            "why": "The written version says the focus is more on teamwork than on praising individuals, so praising individuals is not what matters",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P618": {
+      "view": {
+        "reading": "These coordinators help organize the planning, design, and operations of roads.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The relationships help in planning.",
+            "why": "The written version says coordinators, not relationships, help in planning.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They help in design.",
+            "why": "The written version says coordinators, not relationships, help in design.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They help in operating roads.",
+            "why": "The written version says coordinators, not relationships, help with road operations.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "This coordination helps with the planning, design, and operation of roads.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The relationships help in planning.",
+            "why": "The written version says coordination, not relationships, helps with planning.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They help in design.",
+            "why": "The written version says coordination, not relationships, helps with design.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They help in operating roads.",
+            "why": "The written version says coordination, not relationships, helps with the operation of roads.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P334": {
+      "view": {
+        "reading": "Cuomo talks about the rumors that he's running for president.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about rumors.",
+            "why": "The written version says Cuomo talks about rumors.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "He called them chatter and silly.",
+            "why": "The written version does not mention calling them chatter or silly.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Cuomo talks about the rumors that he's running for president.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about rumors.",
+            "why": "The written version says Cuomo talks about the rumors, so it is about rumors.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "He called them chatter and silly.",
+            "why": "The written version does not say he called them chatter and silly.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P114": {
+      "gaze": {
+        "reading": "It's confidential.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The disease is carried by pigs.",
+            "why": "The written version does not mention pigs or how the disease is carried.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It passes to humans.",
+            "why": "The written version does not say it passes to humans.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It passes through mosquitos.",
+            "why": "The written version does not mention mosquitos.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "It's a secret.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The disease is carried by pigs.",
+            "why": "The written version only says 'It's a secret' and does not mention pigs.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It passes to humans.",
+            "why": "The written version only says 'It's a secret' and does not mention passing to humans.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It passes through mosquitos.",
+            "why": "The written version only says 'It's a secret' and does not mention mosquitos.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P902": {
+      "view": {
+        "reading": "The Sphinx is a major background and tells a story.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The Sphinx is the backdrop.",
+            "why": "The written version says the Sphinx is a major background, which conveys it is the backdrop.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The Sphinx tells a long story, or a story.",
+            "why": "The written version says it tells a story, matching the fact.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "The Sphinx is a major background figure and tells a story.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The Sphinx is the backdrop.",
+            "why": "The written version says the Sphinx is a major background figure, which conveys being the backdrop.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The Sphinx tells a long story, or a story.",
+            "why": "The written version says the Sphinx tells a story.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P675": {
+      "view": {
+        "reading": "The correlation between brain pathology and behavior supports science in its research.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Brain pathology and behaviour are related.",
+            "why": "The written version states a correlation between brain pathology and behavior, which says they are related.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "This supports scientists in their research.",
+            "why": "The written version says it supports science, not scientists.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Coordinating brain pathology and behavior supports science in his research.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Brain pathology and behaviour are related.",
+            "why": "The written version says 'coordinating' rather than that brain pathology and behaviour are related.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "This supports scientists in their research.",
+            "why": "The written version says 'science in his research' instead of 'scientists in their research'.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P530": {
+      "gaze": {
+        "reading": "What happens if you don't get enough? It can seriously affect your health. For example, slowed growth, lack of nutrition, and possibly death.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Not doing enough has serious consequences.",
+            "why": "The written version says not getting enough can seriously affect your health, which means serious consequences.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Slow or poor growth is one of them.",
+            "why": "The written version lists slowed growth as an example.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Malnutrition is one of them.",
+            "why": "The written version says lack of nutrition, which means malnutrition.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Death is one of them.",
+            "why": "The written version says possibly death, so death is still given as a consequence.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "If there is not enough food, what happens to health? The impact on health is serious. For example, slowed growth, nutrient deficiency, and possibly death.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Not doing enough has serious consequences.",
+            "why": "The written version says not enough food, not not doing enough, has serious impact.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Slow or poor growth is one of them.",
+            "why": "The written version says slowed growth.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Malnutrition is one of them.",
+            "why": "The written version says nutrient deficiency, which conveys malnutrition.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Death is one of them.",
+            "why": "The written version says possibly death.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P113": {
+      "view": {
+        "reading": "The first case of the disease was reported in July.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "They were the first cases of the disease.",
+            "why": "written says \"first case\" singular, not \"first cases\" plural",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was this season.",
+            "why": "written does not mention \"this season\"",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "They were reported in July.",
+            "why": "written says it was reported in July",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "The first case of the disease was reported in July.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "They were the first cases of the disease.",
+            "why": "written says \"first case\" singular, not \"first cases\"",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was this season.",
+            "why": "written does not mention \"this season\"",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "They were reported in July.",
+            "why": "written says one case was reported, not multiple cases",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P346": {
+      "gaze": {
+        "reading": "Did you know that the test is a chemical test? It measures acidic or alkaline levels.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The cabbage juice changes color.",
+            "why": "The written version does not mention cabbage juice or a color change.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It depends on how acidic or alkaline the chemical is.",
+            "why": "The written version says it measures acidic or alkaline levels, not that it depends on how acidic or alkaline the chemical is.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Did you know that the test is a chemical test? It measures acidic level or alkaline level.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The cabbage juice changes color.",
+            "why": "The written version does not mention cabbage juice or color change.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It depends on how acidic or alkaline the chemical is.",
+            "why": "The written version says the test measures acidic/alkaline level, not that something depends on how acidic or alkaline the chemical is.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P375": {
+      "view": {
+        "reading": "Before, there was a large group of people who did not learn sign language.",
+        "facts": [
+          {
+            "kind": "not",
+            "fact": "The original population has not changed.",
+            "why": "The written version says something about a group before not learning sign language, but it does not say whether the original population has changed.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Before, there was a large group of people who didn't learn or change.",
+        "facts": [
+          {
+            "kind": "not",
+            "fact": "The original population has not changed.",
+            "why": "The written version says people didn't change, which conveys the population has not changed.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P306": {
+      "view": {
+        "reading": "Thank you.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Apple postponed the report.",
+            "why": "The written version only says \"Thank you\" and does not mention Apple postponing the report.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The ministry was disappointed or found it regrettable.",
+            "why": "The written version only says \"Thank you\" and does not say the ministry was disappointed or found it regrettable.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Thank you. Questions?",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Apple postponed the report.",
+            "why": "The written version does not mention Apple or a report.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The ministry was disappointed or found it regrettable.",
+            "why": "The written version does not mention the ministry or any regret.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P914": {
+      "gaze": {
+        "reading": "If you plan to skip a year, you should travel and learn.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is an increasingly popular option.",
+            "why": "The written version does not mention popularity.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It is for people who plan a gap year.",
+            "why": "\"Skip a year\" means a gap year.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They travel and learn.",
+            "why": "It says you should travel and learn.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "If you plan to skip a year, you can travel and learn.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is an increasingly popular option.",
+            "why": "The written version does not mention popularity at all.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It is for people who plan a gap year.",
+            "why": "\"Skip a year\" conveys the same idea as a gap year.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They travel and learn.",
+            "why": "It says you can travel and learn, which conveys the same option.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P595": {
+      "view": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Aristotle's views.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The views were accepted.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They covered science, including psychology.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Aristotle's views.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The views were accepted.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They covered science, including psychology.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P1": {
+      "gaze": {
+        "reading": "A four-month-old mouse does not have diabetes, but a six-month-old mouse does.",
+        "facts": [
+          {
+            "kind": "number",
+            "fact": "The mice are 4 months old.",
+            "why": "written says a four-month-old mouse",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The mice are not diabetic now.",
+            "why": "written says a four-month-old mouse does not have diabetes",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The mice used to be diabetic.",
+            "why": "written says a six-month-old mouse does have diabetes, not that the mice used to be diabetic",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "A 4-month-old mouse does not have diabetes, but it has had diabetes in the past.",
+        "facts": [
+          {
+            "kind": "number",
+            "fact": "The mice are 4 months old.",
+            "why": "The written version says one mouse, not multiple mice.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "The mice are not diabetic now.",
+            "why": "The written version says one mouse is not diabetic, not multiple mice.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The mice used to be diabetic.",
+            "why": "The written version says one mouse had diabetes, not multiple mice.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P903": {
+      "view": {
+        "reading": "The scene points up to the roof, and lights illuminate the roof.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Scenes are shown on the pyramids.",
+            "why": "The written version says the scene points up to the roof, not that scenes are shown on the pyramids.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Different pyramids are lit up.",
+            "why": "The written version says lights illuminate the roof, not that different pyramids are lit up.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "The scene is framed by the roof, and the lights illuminate the rooftops.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Scenes are shown on the pyramids.",
+            "why": "The written version says the scene is framed by the roof, not that scenes are shown on the pyramids.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Different pyramids are lit up.",
+            "why": "The written version says the lights illuminate the rooftops, not that different pyramids are lit up.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P119": {
+      "view": {
+        "reading": "for Sweden and 28 other countries.",
+        "facts": [
+          {
+            "kind": "number",
+            "fact": "He made over 1,000 stamps.",
+            "why": "The written version does not mention making over 1,000 stamps.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "They were for Sweden.",
+            "why": "It says for Sweden.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "They were also for 28 other countries.",
+            "why": "It says 28 other countries.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "For Sweden and 28 other countries.",
+        "facts": [
+          {
+            "kind": "number",
+            "fact": "He made over 1,000 stamps.",
+            "why": "The written version does not mention making over 1,000 stamps.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "They were for Sweden.",
+            "why": "It says \"For Sweden\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "They were also for 28 other countries.",
+            "why": "It says \"and 28 other countries\".",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P607": {
+      "view": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "The example is in Borneo.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "People visit, take photographs and learn.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It is about orangutans.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "The example is in Borneo.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "People visit, take photographs and learn.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It is about orangutans.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P96": {
+      "view": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Japan's nuclear agency said it.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Radioactive caesium was found.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Iodine was found.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It was at the plant.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Japan's nuclear agency said it.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Radioactive caesium was found.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "Iodine was found.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "It was at the plant.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P886": {
+      "view": {
+        "reading": "Different foreign governments have a wide range of levels of public recognition and acceptance of the document.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about foreign governments.",
+            "why": "The written version says it is about different foreign governments.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "How far they accept or honour the documents varies.",
+            "why": "The written version says \"the document\" singular, not \"the documents\" plural.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Different foreign governments have varying levels of recognition and acceptance of this document.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about foreign governments.",
+            "why": "The written version mentions foreign governments.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "How far they accept or honour the documents varies.",
+            "why": "The written version says 'this document' singular, not 'the documents' plural.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P40": {
+      "view": {
+        "reading": "During his trip, many problems kept coming up.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Iwasaki.",
+            "why": "The written version does not mention Iwasaki by name.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was during his trip.",
+            "why": "The written version says \"During his trip.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "He ran into trouble many times.",
+            "why": "\"Many problems kept coming up\" conveys that he ran into trouble many times.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "During his trip, many problems kept popping up.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about Iwasaki.",
+            "why": "The written version does not name Iwasaki.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was during his trip.",
+            "why": "It says \"during his trip.\"",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "He ran into trouble many times.",
+            "why": "\"Many problems kept popping up\" means he ran into trouble many times.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P995": {
+      "view": {
+        "reading": "The location can be a good theme for your holiday plans.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about inland waterways.",
+            "why": "The written version says 'The location' instead of 'inland waterways', a different subject.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They can be a good theme for a holiday.",
+            "why": "The written version says 'The location' can be a good theme, not 'they' (inland waterways).",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Rays can be a good theme for your holiday plans.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is about inland waterways.",
+            "why": "The written version says \"Rays\" instead of inland waterways.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They can be a good theme for a holiday.",
+            "why": "The written version says \"Rays\" can be a good theme, not \"they\" / inland waterways.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P443": {
+      "view": {
+        "reading": "After a sudden explosion, a German ship was sent to the scene to prevent further damage.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Britain or England did it.",
+            "why": "The written version says a German ship was sent, not Britain or England.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It was a blockade with ships.",
+            "why": "The written version mentions a ship but not a blockade.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Germany was blockaded.",
+            "why": "The written version does not say Germany was blockaded.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was soon after the fighting began.",
+            "why": "The written version says after an explosion, not after fighting began.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Suddenly, in the night, the boat sped away from Germany.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "Britain or England did it.",
+            "why": "The written version does not say Britain or England did anything.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It was a blockade with ships.",
+            "why": "It says a boat sped away, not a naval blockade with ships.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "Germany was blockaded.",
+            "why": "It does not say Germany was blockaded, only that the boat went away from Germany.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It was soon after the fighting began.",
+            "why": "It does not mention fighting or that this was soon after it began.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P111": {
+      "gaze": {
+        "reading": "The body was 53 years old and covered in blood.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The body was Saroja Balasubramanian's.",
+            "why": "The written version does not identify the body as Saroja Balasubramanian's.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "She was 53.",
+            "why": "\"The body was 53 years old\" gives the age 53.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The body was covered with blood-stained blankets.",
+            "why": "It says covered in blood, not covered with blood-stained blankets.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "The body is 53 years old and bloody.",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "The body was Saroja Balasubramanian's.",
+            "why": "The written version does not name Saroja Balasubramanian.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "She was 53.",
+            "why": "\"The body is 53 years old\" conveys the same age.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The body was covered with blood-stained blankets.",
+            "why": "The written version says bloody but does not mention blood-stained blankets.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P965": {
+      "gaze": {
+        "reading": "The area is home to a wide variety of animals and many species of birds.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The area is home to many kinds of animals.",
+            "why": "The written version says the area is home to a wide variety of animals, which means many kinds of animals.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It is home to many kinds of birds.",
+            "why": "The written version says many species of birds, which means many kinds of birds.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "They have a variety of animals and a variety of species of birds.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The area is home to many kinds of animals.",
+            "why": "The written version says \"they have\" animals, not that the area is home to them.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It is home to many kinds of birds.",
+            "why": "The written version says \"they have\" birds, not that it/area is home to them.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P974": {
+      "gaze": {
+        "reading": "There is a difference between a reference and an object: each has its own different way of being recognized.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is a way to tell verbs and objects apart.",
+            "why": "written says a difference between a reference and an object, not verbs and objects",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The way is important.",
+            "why": "written version does not mention importance",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Refugees and immigrants have different characteristics that are important to recognize.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It is a way to tell verbs and objects apart.",
+            "why": "The written version says refugees and immigrants have different characteristics to recognize, not a way to tell verbs and objects apart.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "The way is important.",
+            "why": "The written version says characteristics are important, not the way.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P139": {
+      "gaze": {
+        "reading": "It is a place to live.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The sediment created sandbars.",
+            "why": "The written version does not mention sandbars.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It created beaches.",
+            "why": "The written version does not mention beaches.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They were places for wildlife to live.",
+            "why": "It says a place to live but does not say wildlife.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "It is a place to live.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "The sediment created sandbars.",
+            "why": "The written version does not mention sandbars or sediment creating them.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "It created beaches.",
+            "why": "The written version does not mention beaches.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They were places for wildlife to live.",
+            "why": "The written version says a place to live but does not say it was for wildlife.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P60": {
+      "view": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "number",
+            "fact": "Over four million people went.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "They went to Rome.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They went to a funeral.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "number",
+            "fact": "Over four million people went.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "place",
+            "fact": "They went to Rome.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "They went to a funeral.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P101": {
+      "gaze": {
+        "reading": "If you get infected, you can spread it to 10 to 15 close contacts.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It is within one year.",
+            "why": "The written version says nothing about one year.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "It is about an infected person.",
+            "why": "\"If you get infected\" describes an infected person.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "They may infect 10 to 15 close contacts.",
+            "why": "\"You can spread it to 10 to 15 close contacts\" matches the fact.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "If you are infected, you can spread the virus to 10 to 15 people who are in close contact with you.",
+        "facts": [
+          {
+            "kind": "when",
+            "fact": "It is within one year.",
+            "why": "The written version does not mention any one-year time frame.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "It is about an infected person.",
+            "why": "It says if you are infected, you can spread the virus.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "They may infect 10 to 15 close contacts.",
+            "why": "It says you can spread the virus to 10 to 15 people in close contact.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P797": {
+      "gaze": {
+        "reading": "Some festivals have reserved a special camp for families with young children.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Some festivals have special camping areas.",
+            "why": "The written version says \"a special camp\" (one), not \"special camping areas\" (plural).",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "They are for families with young children.",
+            "why": "The written version says it is for families with young children.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "view": {
+        "reading": "Some festivals have a special camp for families with young children.",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "Some festivals have special camping areas.",
+            "why": "The written version says some festivals have a special camp, which is a special camping area.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "who",
+            "fact": "They are for families with young children.",
+            "why": "The written version says the camp is for families with young children.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P263": {
+      "view": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It did not make sense to the speaker.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "It was not fair.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "what",
+            "fact": "It did not make sense to the speaker.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "It was not fair.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P761": {
+      "view": {
+        "reading": "Montevideo, in the subtropics, is often at least 30 degrees Celsius in the summer.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "Montevideo is in the subtropics.",
+            "why": "The written version says Montevideo is in the subtropics.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It is about summer.",
+            "why": "The written version says this is about summer.",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Temperatures above 30 degrees are common.",
+            "why": "The written version says at least 30 degrees, not above 30 degrees.",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "Montevideo is in the subtropics, and in the summer it is often at least 30 degrees Celsius.",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "Montevideo is in the subtropics.",
+            "why": "written says Montevideo is in the subtropics",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "when",
+            "fact": "It is about summer.",
+            "why": "written says in the summer",
+            "result": "kept",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "number",
+            "fact": "Temperatures above 30 degrees are common.",
+            "why": "written says at least 30 degrees, not above 30",
+            "result": "changed",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P564": {
+      "view": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about the Australopithecus.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "They did not usually walk upright.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "who",
+            "fact": "It is about the Australopithecus.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "They did not usually walk upright.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    },
+    "P910": {
+      "view": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about remote places.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "There is no phone coverage.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "A satellite phone may be the only or best option.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      },
+      "gaze": {
+        "reading": "",
+        "facts": [
+          {
+            "kind": "place",
+            "fact": "It is about remote places.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "not",
+            "fact": "There is no phone coverage.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          },
+          {
+            "kind": "what",
+            "fact": "A satellite phone may be the only or best option.",
+            "why": "The reading is empty.",
+            "result": "missing",
+            "hand": null,
+            "note": ""
+          }
+        ]
+      }
+    }
+  }
+}

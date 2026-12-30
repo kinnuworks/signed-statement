@@ -6,6 +6,7 @@
 //
 //   node evidence/run.mjs          the 60 answers and 20 warnings
 //   node evidence/run.mjs --people the 60 clips of people signing, from people/PLAN.md
+//   node evidence/run.mjs --framed 40 more clips of people, before and after framing, from people/framed/PLAN.md
 //   node evidence/run.mjs --dry    two building sentences and one building warning, to prove the plumbing
 import { execFile, execFileSync } from 'node:child_process';
 import { createHash, randomUUID } from 'node:crypto';
@@ -16,15 +17,16 @@ import { promisify } from 'node:util';
 const HERE = fileURLToPath(new URL('.', import.meta.url));
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const DRY = process.argv.includes('--dry');
-const PEOPLE = process.argv.includes('--people'); // people sign instead of an avatar, see people/PLAN.md
-const SET = HERE + (PEOPLE ? 'people/' : '');
+const FRAMED = process.argv.includes('--framed'); // more people, read before and after the app frames them, see people/framed/PLAN.md
+const PEOPLE = FRAMED || process.argv.includes('--people'); // people sign instead of an avatar, see people/PLAN.md
+const SET = HERE + (FRAMED ? 'people/framed/' : PEOPLE ? 'people/' : '');
 const DATA = SET + (DRY ? 'data/dry/' : 'data/');
 const PUBLIC_CLIPS = 'https://huggingface.co/datasets/facebook/2M-Flores-ASL/resolve/b450c1a427738e78f06362fc4619674f5d74f774/';
 const API = 'https://api.sign-speak.com/v1';
 const AT_ONCE = 6;
 const POLL_MS = 2000; // 6 answers with 2 readings each stay well under 600 requests a minute
 const JOB_LIMIT_MS = 5 * 60_000;
-const READERS = { view: 'iris.5.view', gaze: 'iris.5.gaze' };
+const READERS = { view: 'iris.5.view', gaze: 'iris.5.gaze', ...(FRAMED && { before: 'iris.5.view' }) };
 const AVATARS = ['v2-subject-2', 'v2-subject-3']; // taken in turn, so each signs half
 
 // Sentences from the prototype. They are not in the test set.
@@ -151,9 +153,31 @@ async function makeClip(text, avatar, file) {
 /** A public recording of a person, made the size of a webcam picture. */
 async function fetchClip(source, file) {
   const small = ['-vf', 'scale=640:-2,fps=30', '-pix_fmt', 'yuv420p', '-c:v', 'libx264', '-crf', '20'];
+  if (FRAMED) return frameClip(source, file);
   await threeTimes(() => run('ffmpeg', ['-v', 'error', '-y', '-i', PUBLIC_CLIPS + source, '-an', ...small, '-f', 'mp4', file + '.part']));
   renameSync(file + '.part', file);
   return { source };
+}
+
+/** The same recording twice, as the app sent it before (the middle) and as it sends it now (around the face). */
+async function frameClip(source, file) {
+  const { frameFor, middle } = await import('../lib/framing.ts');
+  const { faceIn } = await import('./people/framed/face.mjs');
+  const large = file.replace('.mp4', '.large.mp4');
+  await threeTimes(() => run('ffmpeg', ['-v', 'error', '-y', '-i', PUBLIC_CLIPS + source, '-an', '-vf', 'scale=1280:-2,fps=30', '-pix_fmt', 'yuv420p', '-c:v', 'libx264', '-crf', '16', '-f', 'mp4', large + '.part']));
+  renameSync(large + '.part', large);
+  const { face, video } = await faceIn(large);
+  const cut = async (part, to) => {
+    const [x, y, width, height] = [part.x, part.y, part.width, part.height].map(Math.round);
+    const side = Math.max(0, -x); // black at the sides, as in the app
+    const filter = `pad=iw+${2 * side}:ih:${side}:0,crop=${width}:${height}:${x + side}:${y},scale=640:480`;
+    await run('ffmpeg', ['-v', 'error', '-y', '-i', large, '-an', '-vf', filter, '-pix_fmt', 'yuv420p', '-c:v', 'libx264', '-crf', '20', '-f', 'mp4', to + '.part']);
+    renameSync(to + '.part', to);
+  };
+  await cut(middle(video), file.replace('.mp4', '.before.mp4'));
+  await cut(frameFor(face, video), file);
+  rmSync(large);
+  return { source, video, face, sent: frameFor(face, video) };
 }
 
 async function readClip(file, model) {
@@ -187,7 +211,7 @@ async function doAnswer(answer, avatar, compareReadings) {
   }
   if (existsSync(clip)) {
     // Both readings finish, or fail, before a Stop is passed on.
-    const results = await Promise.allSettled(unread.map((name) => step(name, () => readClip(clip, READERS[name]))));
+    const results = await Promise.allSettled(unread.map((name) => step(name, () => readClip(name === 'before' ? clip.replace('.mp4', '.before.mp4') : clip, READERS[name]))));
     const failed = results.find((result) => result.status === 'rejected');
     if (failed) throw failed.reason;
   }
@@ -235,7 +259,7 @@ async function inPool(tasks) {
 
 /** The real run only starts from committed files, and only continues on the same test set. */
 function checkStart() {
-  const tested = PEOPLE ? ['evidence/people', 'evidence/run.mjs', 'lib'] : ['evidence/EVAL_PLAN.md', 'evidence/answers.json', 'evidence/warnings.json', 'evidence/run.mjs', 'lib'];
+  const tested = PEOPLE ? [SET + 'answers.json', SET + 'PLAN.md', 'evidence/run.mjs', 'lib'] : ['evidence/EVAL_PLAN.md', 'evidence/answers.json', 'evidence/warnings.json', 'evidence/run.mjs', 'lib'];
   const changed = git('status', '--porcelain', '--', ...tested);
   if (changed) throw new Error(`Commit these before the run, so the record shows what was tested:\n${changed}`);
 
@@ -286,11 +310,11 @@ async function main() {
     console.log(`Not finished:\n  ${failures.join('\n  ')}\nRun the same command again to do only what is missing.`);
     process.exitCode = 1;
   } else {
-    console.log(`Everything has a result. Next: node evidence/score.mjs${DRY ? ' --dry' : PEOPLE ? ' --people' : ''}`);
+    console.log(`Everything has a result. Next: node evidence/score.mjs${DRY ? ' --dry' : FRAMED ? ' --framed' : PEOPLE ? ' --people' : ''}`);
   }
 }
 
-main().catch((error) => {
+main().then(() => FRAMED && import('./people/framed/face.mjs').then(({ close }) => close())).catch((error) => {
   console.error(error.message);
   process.exitCode = 1;
 });

@@ -1,0 +1,89 @@
+{
+  "id": "P298",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_298_0.mov"
+  },
+  "view": {
+    "text": "Yesterday, U.N. Chairman Martelly announced 9 new members. CEPs are for Haitians.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663456,
+      "confidence": 0.993826509609948,
+      "created_at": 1798663428,
+      "error": null,
+      "id": "slrtx_722f438d335b4136bea88543c0a19382",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.933,
+          "id": "seg_626128354a154b8a83f5441e944ad03d",
+          "start": 1.2,
+          "text": "Yesterday, U.N. Chairman Martelly announced 9 new members."
+        },
+        {
+          "end": 13.8,
+          "id": "seg_ff791131a46f4ca8b974c188209254e5",
+          "start": 10.233,
+          "text": "CEPs are for Haitians."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663428,
+      "status": "completed",
+      "text": "Yesterday, U.N. Chairman Martelly announced 9 new members. CEPs are for Haitians.",
+      "usage": {
+        "input_seconds": 16.1
+      }
+    }
+  },
+  "gaze": {
+    "text": "Yesterday, the U.N. Supreme Court testified nine new members. CEPs are for Haitians.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663468,
+      "confidence": 0.992458422514452,
+      "created_at": 1798663438,
+      "error": null,
+      "id": "slrtx_62b0ab9fcd914b7a8e40f90d5526d122",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.933,
+          "id": "seg_b7abc7ba2db6400e8de5dcacdf52f265",
+          "start": 1.2,
+          "text": "Yesterday, the U.N. Supreme Court testified nine new members."
+        },
+        {
+          "end": 13.8,
+          "id": "seg_1463380b27bf401f83df8b6e62b46f30",
+          "start": 10.233,
+          "text": "CEPs are for Haitians."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663438,
+      "status": "completed",
+      "text": "Yesterday, the U.N. Supreme Court testified nine new members. CEPs are for Haitians.",
+      "usage": {
+        "input_seconds": 16.1
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "U.N. Chairman Martelly announced 9",
+    "secondPart": "the U.N. Supreme Court testified nine",
+    "compared": "Yesterday, the U.N. Supreme Court testified nine new members. CEPs are for Haitians.",
+    "names": [
+      "Martelly"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "P740",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_740_0.MOV"
+  },
+  "gaze": {
+    "text": "Japanese Coaster bus.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663587,
+      "confidence": 0.9999818278504335,
+      "created_at": 1798663561,
+      "error": null,
+      "id": "slrtx_ee0130c2c0264138a1c4eef4617dfedc",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.733,
+          "id": "seg_1b862f66d97b424e958f6ad44a058df8",
+          "start": 4.7,
+          "text": "Japanese Coaster bus."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663562,
+      "status": "completed",
+      "text": "Japanese Coaster bus.",
+      "usage": {
+        "input_seconds": 15.233
+      }
+    }
+  },
+  "view": {
+    "text": "Japanese Coaster Bus.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663586,
+      "confidence": 0.9999453803465348,
+      "created_at": 1798663561,
+      "error": null,
+      "id": "slrtx_9b2b0c9661e941b4a1e626050cf30792",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.733,
+          "id": "seg_75f2ccc964464ac3ae74e774c93956f6",
+          "start": 4.7,
+          "text": "Japanese Coaster Bus."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663561,
+      "status": "completed",
+      "text": "Japanese Coaster Bus.",
+      "usage": {
+        "input_seconds": 15.233
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Japanese Coaster bus.",
+    "names": []
+  }
+}

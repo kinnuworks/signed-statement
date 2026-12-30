@@ -1,0 +1,75 @@
+{
+  "id": "P119",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_119_0.mov"
+  },
+  "view": {
+    "text": "for Sweden and 28 other countries.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664540,
+      "confidence": 0.9997274748043964,
+      "created_at": 1798664516,
+      "error": null,
+      "id": "slrtx_c16204d4fc5142de8031cb0929df93eb",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.267,
+          "id": "seg_7f49bc7f377847d78eb82ef4fb67d055",
+          "start": 5.233,
+          "text": "for Sweden and 28 other countries."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664516,
+      "status": "completed",
+      "text": "for Sweden and 28 other countries.",
+      "usage": {
+        "input_seconds": 11.367
+      }
+    }
+  },
+  "gaze": {
+    "text": "For Sweden and 28 other countries.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664549,
+      "confidence": 0.9997943028353536,
+      "created_at": 1798664521,
+      "error": null,
+      "id": "slrtx_b63b75ed236f429f9ae8a19d45550828",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.267,
+          "id": "seg_83d46e3d4c244c71837ea9be63bc5250",
+          "start": 5.233,
+          "text": "For Sweden and 28 other countries."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664521,
+      "status": "completed",
+      "text": "For Sweden and 28 other countries.",
+      "usage": {
+        "input_seconds": 11.367
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "For Sweden and 28 other countries.",
+    "names": []
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "P40",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_40_0.MOV"
+  },
+  "view": {
+    "text": "During his trip, many problems kept coming up.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664660,
+      "confidence": 0.993340871304512,
+      "created_at": 1798664637,
+      "error": null,
+      "id": "slrtx_7d63bf139316439aa53fbb76289daee9",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.933,
+          "id": "seg_ddb95ac5b38145c5907b40309fae06e5",
+          "start": 5.433,
+          "text": "During his trip, many problems kept coming up."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664637,
+      "status": "completed",
+      "text": "During his trip, many problems kept coming up.",
+      "usage": {
+        "input_seconds": 13.433
+      }
+    }
+  },
+  "gaze": {
+    "text": "During his trip, many problems kept popping up.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664668,
+      "confidence": 0.9915414493317924,
+      "created_at": 1798664643,
+      "error": null,
+      "id": "slrtx_85c56ca2f6cc4843807be3789414f4a6",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.933,
+          "id": "seg_9c0f135cc9a04a25916d8a3ef6b8ebdb",
+          "start": 5.433,
+          "text": "During his trip, many problems kept popping up."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664643,
+      "status": "completed",
+      "text": "During his trip, many problems kept popping up.",
+      "usage": {
+        "input_seconds": 13.433
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "During his trip, many problems kept popping up.",
+    "names": []
+  }
+}

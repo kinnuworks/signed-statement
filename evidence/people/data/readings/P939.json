@@ -1,0 +1,77 @@
+{
+  "id": "P939",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_939_0.MOV"
+  },
+  "view": {
+    "text": "Moldova has many different ethnic groups and has suffered a lot of conflicts.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663729,
+      "confidence": 0.9864972085432688,
+      "created_at": 1798663703,
+      "error": null,
+      "id": "slrtx_033578d62a7e4242b219d1518a419bfc",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.367,
+          "id": "seg_251a37fe8db84e6ab0bfba3c56d964ce",
+          "start": 2.533,
+          "text": "Moldova has many different ethnic groups and has suffered a lot of conflicts."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663703,
+      "status": "completed",
+      "text": "Moldova has many different ethnic groups and has suffered a lot of conflicts.",
+      "usage": {
+        "input_seconds": 15.867
+      }
+    }
+  },
+  "gaze": {
+    "text": "Moldova's government has a lot of different ethnic groups, and it has suffered a lot of conflict.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663734,
+      "confidence": 0.9734574595391932,
+      "created_at": 1798663705,
+      "error": null,
+      "id": "slrtx_d8701252457643159133e7ef0d8e9e9b",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.1,
+          "id": "seg_520668dfa76b4391a4436d9a63aa70a0",
+          "start": 2.533,
+          "text": "Moldova's government has a lot of different ethnic groups, and it has suffered a lot of conflict."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663705,
+      "status": "completed",
+      "text": "Moldova's government has a lot of different ethnic groups, and it has suffered a lot of conflict.",
+      "usage": {
+        "input_seconds": 15.867
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "Moldova has many different ethnic groups and has suffered a lot of conflicts",
+    "secondPart": "Moldova's government has a lot of different ethnic groups, and it has suffered a lot of conflict",
+    "compared": "Moldova's government has a lot of different ethnic groups, and it has suffered a lot of conflict.",
+    "names": [
+      "Moldova"
+    ]
+  }
+}

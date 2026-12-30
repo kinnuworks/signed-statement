@@ -1,0 +1,75 @@
+{
+  "id": "P1011",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_1011_0.MOV"
+  },
+  "view": {
+    "text": "In the workplace, it is important to maintain positive relationships; the focus is more on teamwork than on praising individuals.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664155,
+      "confidence": 0.8579493403055468,
+      "created_at": 1798664128,
+      "error": null,
+      "id": "slrtx_a7a5de95a7714d7b8116320fa3986077",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.033,
+          "id": "seg_d388039d8bd349978f7cf08817c1f69e",
+          "start": 1.133,
+          "text": "In the workplace, it is important to maintain positive relationships; the focus is more on teamwork than on praising individuals."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664128,
+      "status": "completed",
+      "text": "In the workplace, it is important to maintain positive relationships; the focus is more on teamwork than on praising individuals.",
+      "usage": {
+        "input_seconds": 13.8
+      }
+    }
+  },
+  "gaze": {
+    "text": "In the workplace, it is important to maintain positive relationships, because teamwork is what's emphasized more.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664156,
+      "confidence": 0.7934939271057879,
+      "created_at": 1798664129,
+      "error": null,
+      "id": "slrtx_9fecce3f61e647d2b2dd475acf2f98db",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.033,
+          "id": "seg_1098cd129dc24b3a97c30721c8d7159a",
+          "start": 1.133,
+          "text": "In the workplace, it is important to maintain positive relationships, because teamwork is what's emphasized more."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664129,
+      "status": "completed",
+      "text": "In the workplace, it is important to maintain positive relationships, because teamwork is what's emphasized more.",
+      "usage": {
+        "input_seconds": 13.8
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "the focus is more on teamwork than on praising individuals.",
+    "secondPart": "because teamwork is what's emphasized more.",
+    "compared": "In the workplace, it is important to maintain positive relationships, because teamwork is what's emphasized more.",
+    "names": []
+  }
+}

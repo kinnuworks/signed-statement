@@ -1,0 +1,75 @@
+{
+  "id": "P101",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_101_0.mov"
+  },
+  "view": {
+    "text": "If you are infected, you can spread the virus to 10 to 15 people who are in close contact with you.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664976,
+      "confidence": 0.7727227427541656,
+      "created_at": 1798664951,
+      "error": null,
+      "id": "slrtx_fb3add1c0b42421197c6c151bedb1580",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.833,
+          "id": "seg_7e6a016f32914098a13de98c31193cc8",
+          "start": 7.133,
+          "text": "If you are infected, you can spread the virus to 10 to 15 people who are in close contact with you."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664952,
+      "status": "completed",
+      "text": "If you are infected, you can spread the virus to 10 to 15 people who are in close contact with you.",
+      "usage": {
+        "input_seconds": 17.633
+      }
+    }
+  },
+  "gaze": {
+    "text": "If you get infected, you can spread it to 10 to 15 close contacts.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664985,
+      "confidence": 0.9487348646278506,
+      "created_at": 1798664954,
+      "error": null,
+      "id": "slrtx_8a83bff09d0d4d3398f96522de7e83a0",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.833,
+          "id": "seg_0def7bbcf6e4437b86ad4ec6fb3a3802",
+          "start": 7.133,
+          "text": "If you get infected, you can spread it to 10 to 15 close contacts."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664954,
+      "status": "completed",
+      "text": "If you get infected, you can spread it to 10 to 15 close contacts.",
+      "usage": {
+        "input_seconds": 17.633
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "If you get infected, you can spread it to 10 to 15 close contacts.",
+    "names": []
+  }
+}

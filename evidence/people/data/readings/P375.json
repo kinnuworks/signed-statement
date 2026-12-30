@@ -1,0 +1,75 @@
+{
+  "id": "P375",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_375_0.mp4"
+  },
+  "view": {
+    "text": "Before, there was a large group of people who did not learn sign language.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664397,
+      "confidence": 0.7508492550805678,
+      "created_at": 1798664373,
+      "error": null,
+      "id": "slrtx_a0af813c71e146b0be08ed99ed9347dc",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.733,
+          "id": "seg_627e779b2c5f44bf92c8eae6fa9d1e8a",
+          "start": 1.433,
+          "text": "Before, there was a large group of people who did not learn sign language."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664373,
+      "status": "completed",
+      "text": "Before, there was a large group of people who did not learn sign language.",
+      "usage": {
+        "input_seconds": 11.767
+      }
+    }
+  },
+  "gaze": {
+    "text": "Before, there was a large group of people who didn't learn or change.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664401,
+      "confidence": 0.8931765392979506,
+      "created_at": 1798664376,
+      "error": null,
+      "id": "slrtx_beb497ac4bcd45e580998e16a94c3d07",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.733,
+          "id": "seg_68d09dca19f546e8ad8b330851103772",
+          "start": 1.433,
+          "text": "Before, there was a large group of people who didn't learn or change."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664376,
+      "status": "completed",
+      "text": "Before, there was a large group of people who didn't learn or change.",
+      "usage": {
+        "input_seconds": 11.767
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "sign language",
+    "secondPart": "or change",
+    "compared": "Before, there was a large group of people who didn't learn or change.",
+    "names": []
+  }
+}

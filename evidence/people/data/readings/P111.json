@@ -1,0 +1,75 @@
+{
+  "id": "P111",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_111_0.mov"
+  },
+  "view": {
+    "text": "The body is 53 years old and bloody.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664733,
+      "confidence": 0.9823050373835116,
+      "created_at": 1798664702,
+      "error": null,
+      "id": "slrtx_882be53a9aea4ce1b07e7accef9ef0ec",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.3,
+          "id": "seg_50197e3d33be4d25a692183d5dc0f6f4",
+          "start": 9.667,
+          "text": "The body is 53 years old and bloody."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664703,
+      "status": "completed",
+      "text": "The body is 53 years old and bloody.",
+      "usage": {
+        "input_seconds": 17.733
+      }
+    }
+  },
+  "gaze": {
+    "text": "The body was 53 years old and covered in blood.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664733,
+      "confidence": 0.9447568048478876,
+      "created_at": 1798664703,
+      "error": null,
+      "id": "slrtx_4e3a4e56ef7544f3acc54cd26a828344",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.433,
+          "id": "seg_4be5e7070f394873821d3fcf8ab045ee",
+          "start": 9.667,
+          "text": "The body was 53 years old and covered in blood."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664703,
+      "status": "completed",
+      "text": "The body was 53 years old and covered in blood.",
+      "usage": {
+        "input_seconds": 17.733
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "The body was 53 years old and covered in blood.",
+    "names": []
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "P886",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_886_0.MOV"
+  },
+  "view": {
+    "text": "Different foreign governments have a wide range of levels of public recognition and acceptance of the document.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664583,
+      "confidence": 0.9963859786000676,
+      "created_at": 1798664554,
+      "error": null,
+      "id": "slrtx_5405e3148c1a4ea68d6cc26c47df4cd3",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.2,
+          "id": "seg_448a852250bb436abd359ce9cd6020f5",
+          "start": 2.3,
+          "text": "Different foreign governments have a wide range of levels of public recognition and acceptance of the document."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664554,
+      "status": "completed",
+      "text": "Different foreign governments have a wide range of levels of public recognition and acceptance of the document.",
+      "usage": {
+        "input_seconds": 16.933
+      }
+    }
+  },
+  "gaze": {
+    "text": "Different foreign governments have varying levels of recognition and acceptance of this document.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664585,
+      "confidence": 0.9884134693592608,
+      "created_at": 1798664556,
+      "error": null,
+      "id": "slrtx_1a5c3d57aca048aaa7a1505b5ad1f5c1",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.2,
+          "id": "seg_24ba0cfb4d054b6a8baf16031d2f3825",
+          "start": 2.3,
+          "text": "Different foreign governments have varying levels of recognition and acceptance of this document."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664556,
+      "status": "completed",
+      "text": "Different foreign governments have varying levels of recognition and acceptance of this document.",
+      "usage": {
+        "input_seconds": 16.933
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Different foreign governments have varying levels of recognition and acceptance of this document.",
+    "names": []
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "P530",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_530_0.MOV"
+  },
+  "view": {
+    "text": "If there is not enough food, what happens to health? The impact on health is serious. For example, slowed growth, nutrient deficiency, and possibly death.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664367,
+      "confidence": 0.7618198504107212,
+      "created_at": 1798664321,
+      "error": null,
+      "id": "slrtx_c68b827a4c194f739a20c777d0b29b90",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 6.5,
+          "id": "seg_d771e6105028464b96aab2ede02bb1a1",
+          "start": 0.667,
+          "text": "If there is not enough food, what happens to health?"
+        },
+        {
+          "end": 10.633,
+          "id": "seg_fd26ec71f43b4b58babc2049d0c9c655",
+          "start": 6.667,
+          "text": "The impact on health is serious."
+        },
+        {
+          "end": 16.5,
+          "id": "seg_d2173294c44e4d419f4828307ec67336",
+          "start": 10.8,
+          "text": "For example, slowed growth, nutrient deficiency, and possibly death."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664335,
+      "status": "completed",
+      "text": "If there is not enough food, what happens to health? The impact on health is serious. For example, slowed growth, nutrient deficiency, and possibly death.",
+      "usage": {
+        "input_seconds": 19.467
+      }
+    }
+  },
+  "gaze": {
+    "text": "What happens if you don't get enough? It can seriously affect your health. For example, slowed growth, lack of nutrition, and possibly death.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664368,
+      "confidence": 0.7417200739483378,
+      "created_at": 1798664323,
+      "error": null,
+      "id": "slrtx_db15e5e811d64f738aafe418d6866dad",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 3.433,
+          "id": "seg_6431e18cb96a4866a5ab86abb969e2c8",
+          "start": 0.667,
+          "text": "What happens if you don't get enough?"
+        },
+        {
+          "end": 6.633,
+          "id": "seg_00aa5619b2254ff6942a6c1fee8fdd5a",
+          "start": 4.267,
+          "text": "It can seriously affect your health."
+        },
+        {
+          "end": 16.5,
+          "id": "seg_53119d75e99746d7b3b50bc94dccd936",
+          "start": 6.933,
+          "text": "For example, slowed growth, lack of nutrition, and possibly death."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664336,
+      "status": "completed",
+      "text": "What happens if you don't get enough? It can seriously affect your health. For example, slowed growth, lack of nutrition, and possibly death.",
+      "usage": {
+        "input_seconds": 19.467
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "What happens if you don't get enough? It can seriously affect your health. For example, slowed growth, lack of nutrition, and possibly death.",
+    "names": []
+  }
+}

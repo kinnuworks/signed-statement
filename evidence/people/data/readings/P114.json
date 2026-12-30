@@ -1,0 +1,75 @@
+{
+  "id": "P114",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_114_0.mov"
+  },
+  "view": {
+    "text": "It's a secret.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664198,
+      "confidence": 0.8588247494362365,
+      "created_at": 1798664176,
+      "error": null,
+      "id": "slrtx_67bce22c6e7640c78956264e4e03cd87",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.167,
+          "id": "seg_8eea613727994138b4d1496f6ea18a31",
+          "start": 7.867,
+          "text": "It's a secret."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664176,
+      "status": "completed",
+      "text": "It's a secret.",
+      "usage": {
+        "input_seconds": 10.833
+      }
+    }
+  },
+  "gaze": {
+    "text": "It's confidential.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664203,
+      "confidence": 0.6193525754407749,
+      "created_at": 1798664177,
+      "error": null,
+      "id": "slrtx_1316830500b94961adfaa37a2f7e6e9a",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.167,
+          "id": "seg_1e3da790050d4ec6892198136e51efb2",
+          "start": 7.867,
+          "text": "It's confidential."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664177,
+      "status": "completed",
+      "text": "It's confidential.",
+      "usage": {
+        "input_seconds": 10.833
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "secret",
+    "secondPart": "confidential",
+    "compared": "It's confidential.",
+    "names": []
+  }
+}

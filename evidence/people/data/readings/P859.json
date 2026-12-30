@@ -1,0 +1,75 @@
+{
+  "id": "P859",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_859_0.MOV"
+  },
+  "view": {
+    "text": "Once you're in the Schengen Zone, you can travel anywhere.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663919,
+      "confidence": 0.9918955440016324,
+      "created_at": 1798663890,
+      "error": null,
+      "id": "slrtx_4066a23bc2fd409a9070db71ec2991c9",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.833,
+          "id": "seg_cb3a3e77fe9d4da089d59d98fb9e040b",
+          "start": 1.467,
+          "text": "Once you're in the Schengen Zone, you can travel anywhere."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663890,
+      "status": "completed",
+      "text": "Once you're in the Schengen Zone, you can travel anywhere.",
+      "usage": {
+        "input_seconds": 9.267
+      }
+    }
+  },
+  "gaze": {
+    "text": "Once you enter the Schengen Zone, you can travel anywhere within it.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663923,
+      "confidence": 0.9912570026339584,
+      "created_at": 1798663893,
+      "error": null,
+      "id": "slrtx_43d7fa87516649aaae631a1fccd92bee",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.233,
+          "id": "seg_c53fde7907c14f6fa141c4a81da25afd",
+          "start": 1.467,
+          "text": "Once you enter the Schengen Zone, you can travel anywhere within it."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663893,
+      "status": "completed",
+      "text": "Once you enter the Schengen Zone, you can travel anywhere within it.",
+      "usage": {
+        "input_seconds": 9.267
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Once you enter the Schengen Zone, you can travel anywhere within it.",
+    "names": []
+  }
+}

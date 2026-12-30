@@ -1,0 +1,75 @@
+{
+  "id": "P443",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_443_0.mov"
+  },
+  "view": {
+    "text": "After a sudden explosion, a German ship was sent to the scene to prevent further damage.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664701,
+      "confidence": 0.9360043815419136,
+      "created_at": 1798664670,
+      "error": null,
+      "id": "slrtx_ecb8a348b8b641b19f9827b5a59acbdd",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 16.867,
+          "id": "seg_21a3e53a313c43cfb840099e44f23024",
+          "start": 6.233,
+          "text": "After a sudden explosion, a German ship was sent to the scene to prevent further damage."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664670,
+      "status": "completed",
+      "text": "After a sudden explosion, a German ship was sent to the scene to prevent further damage.",
+      "usage": {
+        "input_seconds": 18.6
+      }
+    }
+  },
+  "gaze": {
+    "text": "Suddenly, in the night, the boat sped away from Germany.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664702,
+      "confidence": 0.9360002112711674,
+      "created_at": 1798664671,
+      "error": null,
+      "id": "slrtx_290b5dbeec45457c991a069babd4bd9c",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 15.133,
+          "id": "seg_0a1e188e5b1e41c4937d7f279b551f7f",
+          "start": 6.233,
+          "text": "Suddenly, in the night, the boat sped away from Germany."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664671,
+      "status": "completed",
+      "text": "Suddenly, in the night, the boat sped away from Germany.",
+      "usage": {
+        "input_seconds": 18.6
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "German ship was sent to the scene to prevent further damage",
+    "secondPart": "boat sped away from Germany",
+    "compared": "Suddenly, in the night, the boat sped away from Germany.",
+    "names": []
+  }
+}

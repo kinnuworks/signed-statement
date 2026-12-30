@@ -1,0 +1,75 @@
+{
+  "id": "P903",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_903_0.MOV"
+  },
+  "view": {
+    "text": "The scene points up to the roof, and lights illuminate the roof.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664501,
+      "confidence": 0.9918712015827752,
+      "created_at": 1798664472,
+      "error": null,
+      "id": "slrtx_396830566e5f4f46846e4e42b0ae4558",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 12.9,
+          "id": "seg_a7ed70200fe34668b5c0860ff7e4c2b5",
+          "start": 2.8,
+          "text": "The scene points up to the roof, and lights illuminate the roof."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664472,
+      "status": "completed",
+      "text": "The scene points up to the roof, and lights illuminate the roof.",
+      "usage": {
+        "input_seconds": 16.333
+      }
+    }
+  },
+  "gaze": {
+    "text": "The scene is framed by the roof, and the lights illuminate the rooftops.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664503,
+      "confidence": 0.9651585402111008,
+      "created_at": 1798664473,
+      "error": null,
+      "id": "slrtx_2efe9d61df1644a08bbe32bb136676ae",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.167,
+          "id": "seg_1a953d0ffe0443a6903f96cf49ee2887",
+          "start": 2.8,
+          "text": "The scene is framed by the roof, and the lights illuminate the rooftops."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664473,
+      "status": "completed",
+      "text": "The scene is framed by the roof, and the lights illuminate the rooftops.",
+      "usage": {
+        "input_seconds": 16.333
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "points up to the roof, and lights illuminate the roof",
+    "secondPart": "is framed by the roof, and the lights illuminate the rooftops",
+    "compared": "The scene is framed by the roof, and the lights illuminate the rooftops.",
+    "names": []
+  }
+}

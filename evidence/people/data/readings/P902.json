@@ -1,0 +1,75 @@
+{
+  "id": "P902",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_902_0.MOV"
+  },
+  "view": {
+    "text": "The Sphinx is a major background and tells a story.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664319,
+      "confidence": 0.996417767850968,
+      "created_at": 1798664298,
+      "error": null,
+      "id": "slrtx_c1515e9b1a554ef7863dd486b093e5d8",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.367,
+          "id": "seg_20f1c2632cb54d79bf4c784c7e29e971",
+          "start": 1.2,
+          "text": "The Sphinx is a major background and tells a story."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664298,
+      "status": "completed",
+      "text": "The Sphinx is a major background and tells a story.",
+      "usage": {
+        "input_seconds": 9.6
+      }
+    }
+  },
+  "gaze": {
+    "text": "The Sphinx is a major background figure and tells a story.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664325,
+      "confidence": 0.9910956823247924,
+      "created_at": 1798664301,
+      "error": null,
+      "id": "slrtx_7fc613e8339d4cccb5370c70b6664792",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.367,
+          "id": "seg_86b4f1515b094231ae25bf5b0dbcd602",
+          "start": 1.2,
+          "text": "The Sphinx is a major background figure and tells a story."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664301,
+      "status": "completed",
+      "text": "The Sphinx is a major background figure and tells a story.",
+      "usage": {
+        "input_seconds": 9.6
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "background",
+    "secondPart": "background figure",
+    "compared": "The Sphinx is a major background figure and tells a story.",
+    "names": []
+  }
+}

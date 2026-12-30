@@ -1,0 +1,75 @@
+{
+  "id": "P783",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_783_0.MOV"
+  },
+  "view": {
+    "text": "Hot chocolate is top-notch in Belgium, and fruit juice is expensive but good.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663496,
+      "confidence": 0.9974648253790356,
+      "created_at": 1798663472,
+      "error": null,
+      "id": "slrtx_f9047c39fc2742b5b4deee25a42de5ee",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.8,
+          "id": "seg_0df972c510d341778ddee22ede004f61",
+          "start": 2.167,
+          "text": "Hot chocolate is top-notch in Belgium, and fruit juice is expensive but good."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663472,
+      "status": "completed",
+      "text": "Hot chocolate is top-notch in Belgium, and fruit juice is expensive but good.",
+      "usage": {
+        "input_seconds": 12.833
+      }
+    }
+  },
+  "gaze": {
+    "text": "Hot chocolate is at its best in Belgium, and fruit juice there is expensive but good.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663502,
+      "confidence": 0.9982018727276306,
+      "created_at": 1798663475,
+      "error": null,
+      "id": "slrtx_14aa589b6af94e8590603aa94c9ed05d",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.8,
+          "id": "seg_dd304ad549ad4f408bfda221c92122a7",
+          "start": 2.167,
+          "text": "Hot chocolate is at its best in Belgium, and fruit juice there is expensive but good."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663476,
+      "status": "completed",
+      "text": "Hot chocolate is at its best in Belgium, and fruit juice there is expensive but good.",
+      "usage": {
+        "input_seconds": 12.833
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Hot chocolate is at its best in Belgium, and fruit juice there is expensive but good.",
+    "names": []
+  }
+}

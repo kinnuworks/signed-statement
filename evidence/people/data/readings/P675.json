@@ -1,0 +1,75 @@
+{
+  "id": "P675",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_675_0.MOV"
+  },
+  "view": {
+    "text": "The correlation between brain pathology and behavior supports science in its research.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664285,
+      "confidence": 0.9977818696519368,
+      "created_at": 1798664260,
+      "error": null,
+      "id": "slrtx_1bcdf9c1006e407c9faf598944aa2690",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.267,
+          "id": "seg_468aeee4c7e647138f6ee8d84f5ba172",
+          "start": 1.5,
+          "text": "The correlation between brain pathology and behavior supports science in its research."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664260,
+      "status": "completed",
+      "text": "The correlation between brain pathology and behavior supports science in its research.",
+      "usage": {
+        "input_seconds": 11.7
+      }
+    }
+  },
+  "gaze": {
+    "text": "Coordinating brain pathology and behavior supports science in his research.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664287,
+      "confidence": 0.9980995129808046,
+      "created_at": 1798664261,
+      "error": null,
+      "id": "slrtx_daf9c41df87141f79d32e3670131da24",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.267,
+          "id": "seg_2e02436a602e4e858ab9b00255539cd6",
+          "start": 1.5,
+          "text": "Coordinating brain pathology and behavior supports science in his research."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664261,
+      "status": "completed",
+      "text": "Coordinating brain pathology and behavior supports science in his research.",
+      "usage": {
+        "input_seconds": 11.7
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Coordinating brain pathology and behavior supports science in his research.",
+    "names": []
+  }
+}

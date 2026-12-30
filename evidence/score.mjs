@@ -4,6 +4,7 @@
 //
 //   node evidence/score.mjs          score the run
 //   node evidence/score.mjs --people  score the clips of people signing
+//   node evidence/score.mjs --framed  score the clips read before and after framing
 //   node evidence/score.mjs --dry    score the building sentences from run.mjs --dry
 //
 // To correct a mark by hand, open data/verdicts.json, set "hand" to "right" or "wrong", say why in
@@ -15,9 +16,11 @@ import { fileURLToPath } from 'node:url';
 const HERE = fileURLToPath(new URL('.', import.meta.url));
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const DRY = process.argv.includes('--dry');
-const PEOPLE = process.argv.includes('--people');
-const DATA = HERE + (PEOPLE ? 'people/' : '') + (DRY ? 'data/dry/' : 'data/');
-const SET = DRY ? DATA : HERE + (PEOPLE ? 'people/' : '');
+const FRAMED = process.argv.includes('--framed');
+const PEOPLE = FRAMED || process.argv.includes('--people');
+const FOLDER = HERE + (FRAMED ? 'people/framed/' : PEOPLE ? 'people/' : '');
+const DATA = FOLDER + (DRY ? 'data/dry/' : 'data/');
+const SET = DRY ? DATA : FOLDER;
 const VERDICTS = DATA + 'verdicts.json';
 const MARKER = { url: 'https://api.studio.nebius.com/v1/chat/completions', model: 'deepseek-ai/DeepSeek-V4-Pro-0813' };
 const AT_ONCE = 6;
@@ -98,7 +101,7 @@ async function markAll(answers, records) {
   const verdicts = readIfThere(VERDICTS) ?? { marker: MARKER.model, readings: {} };
   const todo = [];
   for (const answer of answers) {
-    for (const reader of ['view', 'gaze']) {
+    for (const reader of ['view', 'gaze', 'before']) {
       const text = records[answer.id]?.[reader]?.text;
       if (text === undefined) continue; // no reading, so there is nothing to mark
       const saved = verdicts.readings[answer.id]?.[reader];
@@ -279,6 +282,35 @@ function reportWarnings(warnings) {
   section('One claim holding two or more accusations (outside the metric)', all('merged'));
 }
 
+/** The same recordings read before and after the app framed the signer. */
+function reportFraming(answers, records, verdicts) {
+  const rows = answers.map(({ id }) => {
+    const wrong = (reader) => verdicts.readings[id]?.[reader]?.facts.some((fact) => byHand(fact) === 'wrong') ?? true;
+    const facts = (reader) => verdicts.readings[id]?.[reader]?.facts.filter((fact) => byHand(fact) === 'right').length ?? 0;
+    return { id, before: wrong('before'), after: wrong('view'), factsBefore: facts('before'), factsAfter: facts('view') };
+  });
+  const empty = (reader) => answers.filter(({ id }) => !records[id]?.[reader]?.text).length;
+  const facts = answers.reduce((sum, answer) => sum + answer.facts.length, 0);
+  const better = rows.filter((row) => row.before && !row.after).length;
+  const worse = rows.filter((row) => !row.before && row.after).length;
+  heading('Framing: the same recordings, before and after');
+  console.log(`No text at all: ${share(empty('before'), answers.length)} before, ${share(empty('view'), answers.length)} after.`);
+  console.log(`A fact wrong or missing: ${share(rows.filter((row) => row.before).length, answers.length)} before, ${share(rows.filter((row) => row.after).length, answers.length)} after.`);
+  console.log(`Facts kept: ${share(rows.reduce((sum, row) => sum + row.factsBefore, 0), facts)} before, ${share(rows.reduce((sum, row) => sum + row.factsAfter, 0), facts)} after (facts in one clip hang together, so read these intervals as too narrow).`);
+  console.log(`Turned right: ${better}. Turned wrong: ${worse}. Exact McNemar test, two-sided: p = ${mcnemar(better, worse).toPrecision(2)}.`);
+}
+
+function mcnemar(a, b) {
+  const n = a + b;
+  let term = 0.5 ** n;
+  let tail = 0;
+  for (let k = 0; k <= Math.min(a, b); k++) {
+    tail += term;
+    term = (term * (n - k)) / (k + 1);
+  }
+  return Math.min(1, 2 * tail);
+}
+
 /** Name everything that has no result, because it counts against the app. */
 function reportGaps(answers, records, warnings) {
   const gaps = [];
@@ -304,6 +336,7 @@ async function main() {
   console.log(`${DRY ? 'Dry run, not a result. ' : ''}${answers.length} answers, ${warnings.length} warnings. Marked by ${verdicts.marker}.`);
   reportGaps(answers, records, warnings);
   const success = reportAnswers(answers, records, verdicts);
+  if (FRAMED) reportFraming(answers, records, verdicts);
   if (warnings.length) reportWarnings(warnings);
   heading(`Success rule (metrics 1 and 2): ${verdict(success)}`);
 }

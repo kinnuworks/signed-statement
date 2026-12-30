@@ -1,0 +1,75 @@
+{
+  "id": "P173",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_173_0.MOV"
+  },
+  "gaze": {
+    "text": "They are more likely to enjoy their local East Texas area.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663768,
+      "confidence": 0.992576721662945,
+      "created_at": 1798663742,
+      "error": null,
+      "id": "slrtx_2d327330b47541c48bbd77d528c3d920",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.267,
+          "id": "seg_957430774d2b4468a2d79a179eb2a5a7",
+          "start": 8.3,
+          "text": "They are more likely to enjoy their local East Texas area."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663742,
+      "status": "completed",
+      "text": "They are more likely to enjoy their local East Texas area.",
+      "usage": {
+        "input_seconds": 17.767
+      }
+    }
+  },
+  "view": {
+    "text": "It's more enjoyable in the East Texas area.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798663770,
+      "confidence": 0.9891609394812731,
+      "created_at": 1798663741,
+      "error": null,
+      "id": "slrtx_387f1ae4478a43999c8bad3ed606faeb",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.267,
+          "id": "seg_2a6e5bbf393e4fb693e7f5f4c5dff27d",
+          "start": 8.3,
+          "text": "It's more enjoyable in the East Texas area."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798663741,
+      "status": "completed",
+      "text": "It's more enjoyable in the East Texas area.",
+      "usage": {
+        "input_seconds": 17.767
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "It's more enjoyable in the East Texas area.",
+    "secondPart": "They are more likely to enjoy their local East Texas area.",
+    "compared": "They are more likely to enjoy their local East Texas area.",
+    "names": []
+  }
+}

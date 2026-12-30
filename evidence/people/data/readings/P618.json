@@ -1,0 +1,75 @@
+{
+  "id": "P618",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_618_0.MOV"
+  },
+  "gaze": {
+    "text": "This coordination helps with the planning, design, and operation of roads.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664311,
+      "confidence": 0.997931034811592,
+      "created_at": 1798664283,
+      "error": null,
+      "id": "slrtx_7c83169a735d452eac85b6269fac2eff",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.667,
+          "id": "seg_48617619497e4fc2ae39180c56da85e6",
+          "start": 1.9,
+          "text": "This coordination helps with the planning, design, and operation of roads."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664283,
+      "status": "completed",
+      "text": "This coordination helps with the planning, design, and operation of roads.",
+      "usage": {
+        "input_seconds": 17.067
+      }
+    }
+  },
+  "view": {
+    "text": "These coordinators help organize the planning, design, and operations of roads.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664310,
+      "confidence": 0.9890827945472664,
+      "created_at": 1798664281,
+      "error": null,
+      "id": "slrtx_ef3fbfe9fc88472cb9fa5d71a2a1d2a2",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 14.533,
+          "id": "seg_ae1d6b2e40f242f2aa9b0eec5c0e42c2",
+          "start": 1.9,
+          "text": "These coordinators help organize the planning, design, and operations of roads."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664281,
+      "status": "completed",
+      "text": "These coordinators help organize the planning, design, and operations of roads.",
+      "usage": {
+        "input_seconds": 17.067
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "These coordinators help organize the planning, design, and operations",
+    "secondPart": "This coordination helps with the planning, design, and operation",
+    "compared": "This coordination helps with the planning, design, and operation of roads.",
+    "names": []
+  }
+}

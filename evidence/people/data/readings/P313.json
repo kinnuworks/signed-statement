@@ -1,0 +1,75 @@
+{
+  "id": "P313",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_313_0.MOV"
+  },
+  "view": {
+    "text": "Six suspects, including women and children, were released.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664125,
+      "confidence": 0.9911296845177552,
+      "created_at": 1798664096,
+      "error": null,
+      "id": "slrtx_c6dd228d50ac42db8031dd3146615dfb",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 9.467,
+          "id": "seg_d47c95e4f9e24696a40245baa73604ee",
+          "start": 2.833,
+          "text": "Six suspects, including women and children, were released."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664096,
+      "status": "completed",
+      "text": "Six suspects, including women and children, were released.",
+      "usage": {
+        "input_seconds": 17.5
+      }
+    }
+  },
+  "gaze": {
+    "text": "Six captives, including women and children, were also released by the principal photographers.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664130,
+      "confidence": 0.99375314270592,
+      "created_at": 1798664099,
+      "error": null,
+      "id": "slrtx_5fa8a5cc6fc34bf8a98e38fa1f6aa2ea",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 13.867,
+          "id": "seg_daa55eda582544ee9add4bf2bc66a0bc",
+          "start": 2.833,
+          "text": "Six captives, including women and children, were also released by the principal photographers."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664099,
+      "status": "completed",
+      "text": "Six captives, including women and children, were also released by the principal photographers.",
+      "usage": {
+        "input_seconds": 17.5
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "suspects",
+    "secondPart": "",
+    "compared": "Six captives, including women and children, were also released by the principal photographers.",
+    "names": []
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "P346",
+  "avatar": "v2-subject-3",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_346_0.MOV"
+  },
+  "view": {
+    "text": "Did you know that the test is a chemical test? It measures acidic level or alkaline level.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664430,
+      "confidence": 0.9412642264620628,
+      "created_at": 1798664402,
+      "error": null,
+      "id": "slrtx_4a5e312265cf430fa59cf61b9973f872",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 6.733,
+          "id": "seg_9924edbcc09f4d9098bc2490c58f6ce1",
+          "start": 3.7,
+          "text": "Did you know that the test is a chemical test?"
+        },
+        {
+          "end": 15.267,
+          "id": "seg_b87df70ad13f4c5d897ceafc18d801b3",
+          "start": 11.833,
+          "text": "It measures acidic level or alkaline level."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664402,
+      "status": "completed",
+      "text": "Did you know that the test is a chemical test? It measures acidic level or alkaline level.",
+      "usage": {
+        "input_seconds": 20.767
+      }
+    }
+  },
+  "gaze": {
+    "text": "Did you know that the test is a chemical test? It measures acidic or alkaline levels.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664435,
+      "confidence": 0.9723079232603004,
+      "created_at": 1798664405,
+      "error": null,
+      "id": "slrtx_e2930a182421455dbaa1353fb9b7c814",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 6.733,
+          "id": "seg_463000e074924576b265a91416cda043",
+          "start": 3.7,
+          "text": "Did you know that the test is a chemical test?"
+        },
+        {
+          "end": 17.8,
+          "id": "seg_64a6070858cc4ba8b39b48310505e16f",
+          "start": 11.833,
+          "text": "It measures acidic or alkaline levels."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664405,
+      "status": "completed",
+      "text": "Did you know that the test is a chemical test? It measures acidic or alkaline levels.",
+      "usage": {
+        "input_seconds": 20.767
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "Did you know that the test is a chemical test? It measures acidic or alkaline levels.",
+    "names": []
+  }
+}

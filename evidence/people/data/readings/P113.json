@@ -1,0 +1,75 @@
+{
+  "id": "P113",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_113_0.mov"
+  },
+  "gaze": {
+    "text": "The first case of the disease was reported in July.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664335,
+      "confidence": 0.9914270610529065,
+      "created_at": 1798664304,
+      "error": null,
+      "id": "slrtx_a694b30a2fa04771a730a2a5805553ef",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.933,
+          "id": "seg_71488e86c92a463dab0f6a02d50d0c00",
+          "start": 4.233,
+          "text": "The first case of the disease was reported in July."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664311,
+      "status": "completed",
+      "text": "The first case of the disease was reported in July.",
+      "usage": {
+        "input_seconds": 10.233
+      }
+    }
+  },
+  "view": {
+    "text": "The first case of the disease was reported in July.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664335,
+      "confidence": 0.9914270610529065,
+      "created_at": 1798664303,
+      "error": null,
+      "id": "slrtx_65c64297d5ab4d1494e7d6b308dd1b3c",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 7.933,
+          "id": "seg_1815529c4d6e47b3940f064d16119317",
+          "start": 4.233,
+          "text": "The first case of the disease was reported in July."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664310,
+      "status": "completed",
+      "text": "The first case of the disease was reported in July.",
+      "usage": {
+        "input_seconds": 10.233
+      }
+    }
+  },
+  "comparison": {
+    "differ": false,
+    "firstPart": "",
+    "secondPart": "",
+    "compared": "The first case of the disease was reported in July.",
+    "names": []
+  }
+}

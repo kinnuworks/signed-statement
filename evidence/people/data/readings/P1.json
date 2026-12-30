@@ -1,0 +1,75 @@
+{
+  "id": "P1",
+  "avatar": "v2-subject-2",
+  "errors": [],
+  "clip": {
+    "source": "data/devtest/devtest_1_0.mov"
+  },
+  "view": {
+    "text": "A 4-month-old mouse does not have diabetes, but it has had diabetes in the past.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664444,
+      "confidence": 0.959385256820229,
+      "created_at": 1798664419,
+      "error": null,
+      "id": "slrtx_3ea2574466fe479daaa0626b4b98e8be",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.view",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 8.767,
+          "id": "seg_a51bcdca0cdd4127bc1ff70c1aec8bab",
+          "start": 2.667,
+          "text": "A 4-month-old mouse does not have diabetes, but it has had diabetes in the past."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664420,
+      "status": "completed",
+      "text": "A 4-month-old mouse does not have diabetes, but it has had diabetes in the past.",
+      "usage": {
+        "input_seconds": 12.233
+      }
+    }
+  },
+  "gaze": {
+    "text": "A four-month-old mouse does not have diabetes, but a six-month-old mouse does.",
+    "raw": {
+      "caption_file": null,
+      "completed_at": 1798664451,
+      "confidence": 0.9600150678406908,
+      "created_at": 1798664423,
+      "error": null,
+      "id": "slrtx_8d7701733a34486f8c4ec0593ef5a264",
+      "language": "en",
+      "metadata": null,
+      "model": "iris.5.gaze",
+      "object": "sign.translation",
+      "segments": [
+        {
+          "end": 10.367,
+          "id": "seg_6b047981cdbc48e58d39946f934667a8",
+          "start": 2.667,
+          "text": "A four-month-old mouse does not have diabetes, but a six-month-old mouse does."
+        }
+      ],
+      "sign_language": "ase",
+      "started_at": 1798664423,
+      "status": "completed",
+      "text": "A four-month-old mouse does not have diabetes, but a six-month-old mouse does.",
+      "usage": {
+        "input_seconds": 12.233
+      }
+    }
+  },
+  "comparison": {
+    "differ": true,
+    "firstPart": "it has had diabetes in the past.",
+    "secondPart": "a six-month-old mouse does.",
+    "compared": "A four-month-old mouse does not have diabetes, but a six-month-old mouse does.",
+    "names": []
+  }
+}
