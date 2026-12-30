@@ -7,11 +7,11 @@ type Props = { line: string; claim: string; onOpen: () => void; onFix: (line: st
 /** Days, numbers and names, large. These are what a reading gets wrong most, and a tap fixes one without signing it all again. */
 export function Facts({ line, claim, onOpen, onFix }: Props) {
   const [open, setOpen] = useState<number | null>(null);
+  const [any, setAny] = useState(false);
   const facts = findFacts(line);
-  if (!facts.length) return null;
   return (
     <div className="facts">
-      <h3>Tap one if it is wrong</h3>
+      {facts.length > 0 && <h3>Tap one if it is wrong</h3>}
       <ul>
         {facts.map((fact) => {
           const paper = paperSays(fact, claim);
@@ -32,10 +32,33 @@ export function Facts({ line, claim, onOpen, onFix }: Props) {
           );
         })}
       </ul>
-      {facts.map((fact) => open === fact.at && <Fixer key={fact.at} fact={fact} onFix={(to) => onFix(fix(line, fact, to), fact.text, to)} />)}
+      <button
+        className="any"
+        aria-expanded={any}
+        onClick={() => {
+          onOpen();
+          setAny(!any);
+          setOpen(null);
+        }}
+      >
+        Another word is wrong
+      </button>
+      {any && (
+        <p className="every">
+          {wordsOf(line).map((word) => (
+            <button key={word.at} aria-expanded={open === word.at} onClick={() => setOpen(word.at)}>
+              {word.text}
+            </button>
+          ))}
+        </p>
+      )}
+      {(any ? wordsOf(line) : facts).map((fact) => open === fact.at && <Fixer key={fact.at} fact={fact} onFix={(to) => onFix(fix(line, fact, to), fact.text, to)} />)}
     </div>
   );
 }
+
+/** Every word on its own, for the ones the large ones leave out, such as "or" where the worker signed "not". */
+const wordsOf = (line: string): Fact[] => [...line.matchAll(/[\p{L}\d'’-]+/gu)].map((found) => ({ kind: 'name', text: found[0], at: found.index }));
 
 function Fixer({ fact, onFix }: { fact: Fact; onFix: (to: string) => void }) {
   const [text, setText] = useState(fact.text);

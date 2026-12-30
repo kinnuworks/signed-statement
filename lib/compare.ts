@@ -1,5 +1,6 @@
 // Two IRIS 5 models read the same recorded answer. When they tell different facts,
 // the worker is asked. The app never picks a side and never rewrites a line.
+import { findFacts, fix } from './facts.ts';
 import { askModel, list, shape, text, yesNo } from './model.ts';
 
 export type Comparison = {
@@ -8,6 +9,8 @@ export type Comparison = {
   /** The words that disagree, copied from each reading. */
   firstPart: string;
   secondPart: string;
+  /** The second reading with the signer's corrections in it. */
+  compared: string;
   /** People's names in either reading. Signed names are easily misspelled, so each is checked. */
   names: string[];
 };
@@ -28,11 +31,30 @@ names: every person's name that appears in a or b, copied exactly. Not job title
 
 type Answer = { why: string; a_part: string; b_part: string; differ: boolean; names: string[] };
 
-export async function compareReadings(first: string, second: string): Promise<Comparison> {
+/**
+ * Put the signer's corrections into the other reading, in the same place: the second day for the
+ * second day, the first name for the first name. What is left to compare is what they have not settled.
+ */
+export function settle(first: string, second: string, settled: string[]): string {
+  let now = second;
+  for (const word of settled) {
+    const mine = findFacts(first);
+    const fact = mine.find((one) => one.text === word);
+    if (!fact) continue;
+    const place = mine.filter((one) => one.kind === fact.kind).indexOf(fact);
+    const theirs = findFacts(now).filter((one) => one.kind === fact.kind);
+    // With more or fewer of them there is no "same place", and the difference is worth asking about.
+    if (theirs.length === mine.filter((one) => one.kind === fact.kind).length) now = fix(now, theirs[place], word);
+  }
+  return now;
+}
+
+/** `settled` holds the words the signer corrected by hand. Their word stands, but only for those words. */
+export async function compareReadings(first: string, second: string, settled: string[] = []): Promise<Comparison> {
   const a = first.trim();
-  const b = second.trim();
+  const b = settle(a, second.trim(), settled);
   // One model saw nothing: that is a disagreement, and needs no model to say so.
-  if (!a || !b) return { differ: true, firstPart: a, secondPart: b, names: [] };
+  if (!a || !b) return { differ: true, firstPart: a, secondPart: b, compared: b, names: [] };
   const answer = await askModel<Answer>(
     INSTRUCTIONS,
     JSON.stringify({ a, b }),
@@ -45,6 +67,7 @@ export async function compareReadings(first: string, second: string): Promise<Co
     differ: answer.differ && Boolean(firstPart || secondPart),
     firstPart,
     secondPart,
+    compared: b,
     names: [...new Set(answer.names)].filter((name) => name && (a.includes(name) || b.includes(name))),
   };
 }

@@ -1,9 +1,9 @@
 // Ask somebody who was there. They get a link of their own, which shows what the paper says and
 // nothing of the worker's answer, so their words are theirs. Only the worker can read what comes back.
-import { newKey, openJson, sealJson } from './seal.ts';
+import { newKey, open, openJson, seal, sealJson } from './seal.ts';
 
 export type Asked = { worker: string; name: string; claim: string; replyWord: string };
-export type Said = { words: string; how: 'typed' | 'spoken'; date: string };
+export type Said = { words: string; how: 'typed' | 'spoken' | 'signed'; date: string };
 export type Box = { id: string; key: string; owner: string };
 
 const at = (id: string, part = '') => `/api/statements/${id}${part && `/${part}`}`;
@@ -30,7 +30,19 @@ export async function askWitness(ask: Omit<Asked, 'replyWord'>): Promise<Box> {
 
 export const openAsk = (id: string, key: string) => get<Asked>(id, 'page', key);
 export const saidBy = (box: Box) => get<Said>(box.id, 'reply', box.key);
-export const sendSaid = async (id: string, key: string, word: string, said: Said) => put(id, 'reply', word, await sealJson(key, said));
+export async function sendSaid(id: string, key: string, word: string, said: Said, clip?: Blob) {
+  // The video goes first, so the words never arrive without it.
+  if (clip) await put(id, 'clip-reply', word, await seal(key, new Uint8Array(await clip.arrayBuffer())));
+  await put(id, 'reply', word, await sealJson(key, said));
+}
+
+/** The witness's own signing, when they signed. */
+export async function clipBy(box: Box): Promise<Blob | null> {
+  const response = await fetch(at(box.id, 'clip-reply'), { cache: 'no-store' });
+  if (!response.ok) return null;
+  const bytes = await open(box.key, new Uint8Array(await response.arrayBuffer()));
+  return new Blob([bytes], { type: new TextDecoder().decode(bytes.slice(4, 8)) === 'ftyp' ? 'video/mp4' : 'video/webm' });
+}
 
 /** Close the witness's link and delete what was in it. */
 export const closeBox = (box: Box) => fetch(at(box.id), { method: 'DELETE', headers: { 'x-word': box.owner } }).catch(() => undefined);

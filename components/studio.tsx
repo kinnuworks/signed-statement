@@ -2,21 +2,25 @@
 // The conversation: the avatar signs a line of the warning, the worker answers in ASL, the answer
 // is signed back, and only a yes puts it on the page.
 import { useEffect, useMemo, useReducer, useRef, useState } from 'react';
-import type { Claim } from '@/lib/claims';
+import { sayToWorker, type Claim } from '@/lib/claims';
 import type { Comparison } from '@/lib/compare';
+import { dropDraft, saveDraft, type Draft } from '@/lib/draft';
 import { EXAMPLE } from '@/lib/example';
-import { CANCELLED, type LiveCall, type Turn } from '@/lib/live-call';
+import { CANCELLED, SHORT_REST_MS, type LiveCall, type Turn } from '@/lib/live-call';
 import { answersTo, change, readyToHand, witnessesTo, type Answer, type Statement } from '@/lib/statement';
-import { useCall } from '@/lib/use-call';
+import { useCall, type CallState } from '@/lib/use-call';
 import { readVerdict } from '@/lib/yes-no';
 import { findFacts } from '@/lib/facts';
 import { AnswerCard, Marked } from './answer-card';
 import { AskWitness, WitnessCard } from './ask-witness';
 import { Facts } from './facts';
+import type { Kept } from '@/lib/hand-over';
 import { HandOver } from './hand-over';
-import { Names } from './names';
+import { InAsl } from './in-asl';
+import { NameCheck } from './names';
 import { Paper } from './paper';
 import type { Brought } from './start';
+import type { Shown } from '@/lib/states';
 
 /** The same few neutral questions for everyone. No model chooses what to ask. */
 const QUESTIONS = {
@@ -29,7 +33,7 @@ const HELLO = 'Hello. I will sign what the paper says about you. Then you tell m
 type Ask = keyof typeof QUESTIONS;
 
 type TurnState = 'watching' | 'signing' | 'reading';
-type Moment =
+export type Moment =
   | { at: 'before' }
   | { at: 'hello' }
   | { at: 'choose' }
@@ -46,24 +50,49 @@ const TURN_WORDS: Record<TurnState, string> = {
   reading: 'Reading…',
 };
 
-export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words?: string) => void }) {
-  const [statement, dispatch] = useReducer(change, null, (): Statement => ({ ...brought, answers: [], witnesses: [], date: new Date().toLocaleDateString('en-CA') }));
-  const [moment, setMoment] = useState<Moment>({ at: 'before' });
-  const [problem, setProblem] = useState('');
-  const [handing, setHanding] = useState(false);
+export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; draft?: Draft; shown?: Shown; onLeave: (words?: string) => void }) {
+  const [statement, dispatch] = useReducer(change, null, (): Statement => draft?.statement ?? shown?.statement ?? ({ ...brought, answers: [], witnesses: [], date: new Date().toLocaleDateString('en-CA') }));
+  const [moment, setMoment] = useState<Moment>(shown?.moment ?? { at: 'before' });
+  const [problem, setProblem] = useState(shown?.problem ?? '');
+  /** The worker is choosing a line of the paper that was not taken for an accusation. */
+  const [picking, setPicking] = useState(false);
+  const [kept, setKept] = useState<Kept | null>(shown?.kept ?? null);
+  const [handing, setHanding] = useState(shown?.handing ?? false);
   const live = useCall();
+  const line: CallState = shown ? (shown.place ? { at: 'opening', place: shown.place } : shown.lost ? { at: 'lost', why: shown.lost } : { at: 'open' }) : live.state;
   const source = useRef<HTMLVideoElement>(null);
   const turn = useRef<Turn | null>(null);
-  const clips = useRef(new Map<string, Blob>());
+  const clips = useRef(new Map<string, Blob>(draft?.clips));
   /** The second model's words for each answer, so a correction need not read the video again. */
   const seconds = useRef(new Map<string, Promise<string>>());
   /** In the example only: the English each clip was made from, so a visitor who does not sign can check the reading. */
-  const [scripts, setScripts] = useState<Record<string, string>>({});
-  const [videos, setVideos] = useState<Record<string, string>>({});
+  const [scripts, setScripts] = useState<Record<string, string>>(shown?.script ? { a1: shown.script } : {});
+  const [videos, setVideos] = useState<Record<string, string>>(shown?.videos ?? {});
   /** Each new action makes older ones stale, so a slow answer never jumps in over a newer one. */
   const run = useRef(0);
 
   useEffect(() => () => Object.values(videos).forEach((url) => URL.revokeObjectURL(url)), []); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Pick up where a closed tab left off: show the saved videos, and finish any second reading.
+  useEffect(() => {
+    if (!draft) return;
+    setVideos(Object.fromEntries([...draft.clips].map(([id, clip]) => [id, URL.createObjectURL(clip)])));
+    for (const { id, line, second } of draft.statement.answers) {
+      const clip = draft.clips.get(id);
+      if (second === 'reading' && clip) void noteLook(id, line, readAgain(line, { clip }));
+    }
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // The example is never kept. A browser that refuses to store (a private window) still works.
+  const sent = useRef(false);
+  const hadAnswers = useRef(Boolean(draft));
+  useEffect(() => {
+    if (statement.example || shown || sent.current) return;
+    const kept = statement.answers.length > 0;
+    if (kept) void saveDraft(statement, clips.current).catch(() => undefined);
+    else if (hadAnswers.current) void dropDraft().catch(() => undefined);
+    hadAnswers.current = kept;
+  }, [statement, shown]);
 
   const claimOf = (id: string) => statement.claims.find((claim) => claim.id === id)!;
   const sample = useMemo(
@@ -113,7 +142,7 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
 
   const ask = (claim: Claim, question: Ask) =>
     go(async (call, fresh) => {
-      const words = question === 'happened' ? `Your boss says ${claim.toYou.replace(/[.\s]+$/, '')}. Please tell me what happened.` : QUESTIONS[question];
+      const words = question === 'happened' ? `${sayToWorker(claim)} Please tell me what happened.` : QUESTIONS[question];
       setMoment({ at: 'asking', claim: claim.id, words });
       await call.sign(words);
       if (fresh()) await listen(call, fresh, claim, QUESTIONS[question], words);
@@ -123,7 +152,7 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
   const readOut = () =>
     go(async (call, fresh) => {
       for (const claim of statement.claims) {
-        const words = `Your boss says ${claim.toYou.replace(/[.\s]+$/, '')}.`;
+        const words = sayToWorker(claim);
         setMoment({ at: 'reading out', claim: claim.id, words });
         await call.sign(words);
         if (!fresh()) return;
@@ -173,8 +202,8 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
     words.catch(() => undefined);
     seconds.current.set(id, words);
     try {
-      const { second, ...found } = await look;
-      dispatch({ type: 'second reading', id, of: line, line: second, differ: found.differ, firstPart: found.firstPart, secondPart: found.secondPart, names: found.names });
+      const found = await look;
+      dispatch({ type: 'second reading', id, of: line, line: found.compared, differ: found.differ, firstPart: found.firstPart, secondPart: found.secondPart, names: found.names });
     } catch {
       dispatch({ type: 'second reading failed', id, of: line });
     }
@@ -186,7 +215,8 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
       call.hush();
       dispatch({ type: 'corrected', id: answer.id, line, from, to });
       const second = seconds.current.get(answer.id);
-      if (second) void noteLook(answer.id, line, second.then((words) => readAgain(line, { second: words })));
+      const settled = [...answer.corrected.map((one) => one.to), to];
+      if (second && !answer.tookOther) void noteLook(answer.id, line, second.then((words) => readAgain(line, { second: words, settled })));
       await signBack(call, fresh, answer.id, line);
     });
 
@@ -194,19 +224,30 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
     setMoment({ at: 'signing back', answer: id });
     await call.sign(line);
     if (!fresh()) return;
+    dispatch({ type: 'signed back', id, line });
     await call.sign('Is that what you said?');
     if (fresh()) await hearVerdict(call, fresh, id, false);
   }
 
   async function hearVerdict(call: LiveCall, fresh: () => boolean, id: string, unclear: boolean) {
     if (statement.example) return setMoment({ at: 'deciding', answer: id, hands: 'off', unclear: false });
-    const mine = (turn.current = call.turn((hands) => fresh() && setMoment({ at: 'deciding', answer: id, hands, unclear })));
-    const { text } = await mine.reading;
+    const mine = (turn.current = call.turn((hands) => fresh() && setMoment({ at: 'deciding', answer: id, hands, unclear }), true, SHORT_REST_MS));
+    const { text, noticed } = await mine.reading;
     if (!fresh()) return;
-    const verdict = readVerdict(text);
+    const verdict = readVerdict(text, noticed);
     if (verdict === 'yes') sayYes(id);
     else if (verdict === 'no') sayNo(id);
     else await hearVerdict(call, fresh, id, true);
+  }
+
+  /** The reader of the paper can miss something. The worker can answer any sentence of it. */
+  async function addLine(text: string, start: number) {
+    setPicking(false);
+    const form = new FormData();
+    form.set('text', statement.paper);
+    form.set('line', text);
+    const toYou = await fetch('/api/paper', { method: 'POST', body: form }).then((response) => response.json()).then((found) => found.toYou ?? '', () => '');
+    dispatch({ type: 'added line', claim: { id: `own${start}`, text, start, toYou } });
   }
 
   const stop = () => {
@@ -240,8 +281,10 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
     });
 
   const inHand = moment.at === 'signing back' || moment.at === 'deciding' ? statement.answers.find((answer) => answer.id === moment.answer) : undefined;
+  /** A yes counts only for a line the worker has seen signed back to the end. */
+  const wasShown = inHand?.shown === inHand?.line;
   const nowClaim = 'claim' in moment ? moment.claim : inHand?.claimId;
-  const idle = moment.at === 'choose' && live.state.at === 'open';
+  const idle = moment.at === 'choose' && line.at === 'open';
   const next = statement.claims.find((claim) => !answersTo(statement, claim.id).length);
   const hand = readyToHand(statement);
 
@@ -254,6 +297,7 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
           <AnswerCard key={answer.id} answer={answer} video={videos[answer.id]} status={statusOf(answer)}>
             {answer.step === 'doubt' && answer.other && (
               <div className="doubt">
+                <InAsl clip="doubt" />
                 <p>Two readings of your video do not match. Press one to see it signed.</p>
                 <button disabled={!idle} onClick={() => go((call, fresh) => signBack(call, fresh, answer.id, answer.line))}>
                   <Marked line={answer.line} part={answer.other.firstPart} />
@@ -266,8 +310,13 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
                 </button>
               </div>
             )}
-            {answer.step === 'yes' && answer.names.length > 0 && !answer.namesChecked && (
-              <Names names={answer.names} onChecked={(spelling) => dispatch({ type: 'checked names', id: answer.id, spelling })} />
+            {idle && answer.step === 'yes' && answer.names[0] && (
+              <NameCheck
+                key={answer.names[0]}
+                name={answer.names[0]}
+                onRight={() => dispatch({ type: 'name is right', id: answer.id, name: answer.names[0] })}
+                onFix={(to) => correct(answer, answer.line.replaceAll(answer.names[0], to), answer.names[0], to)}
+              />
             )}
             {idle && answer.step === 'waiting' && (
               <button onClick={() => go((call, fresh) => signBack(call, fresh, answer.id, answer.line))}>Show me what it says</button>
@@ -276,7 +325,7 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
           </AnswerCard>
         ))}
         {witnessesTo(statement, claim.id).map((witness) => (
-          <WitnessCard key={witness.id} witness={witness}>
+          <WitnessCard key={witness.id} witness={witness} video={videos[witness.id]}>
             {idle && <button onClick={() => dispatch({ type: 'removed witness', id: witness.id })}>Remove</button>}
           </WitnessCard>
         ))}
@@ -293,6 +342,9 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
                     Ask {name} what they saw
                   </button>
                 ))}
+                {!people(answers).length && !witnessesTo(statement, claim.id).length && (
+                  <button onClick={() => setMoment({ at: 'witness', claim: claim.id, name: '' })}>Ask somebody who was there</button>
+                )}
                 <button onClick={() => ask(claim, 'seen')}>{QUESTIONS.seen}</button>
                 <button onClick={() => ask(claim, 'more')}>Say more</button>
               </>
@@ -305,9 +357,9 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
 
   return (
     <main className="studio">
-      <Paper paper={statement.paper} claims={statement.claims} now={nowClaim} side={side} />
+      <Paper paper={statement.paper} claims={statement.claims} now={nowClaim} side={side} onPick={picking && idle ? addLine : undefined} />
       <aside className="room">
-        <div className="signer" hidden={moment.at === 'before'}>
+        <div className="signer" hidden={moment.at === 'before' || line.at === 'closed'}>
           <video ref={live.avatar} autoPlay playsInline muted aria-label="The avatar that signs to you" />
           <canvas ref={live.picture} className={statement.example && !(moment.at === 'answering' && moment.hands === 'signing') ? 'resting' : ''} aria-label={statement.example ? 'The example signer' : 'You'} />
           <video ref={source} playsInline muted hidden />
@@ -316,9 +368,11 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
         {moment.at === 'before' && (
           <section className="before">
             <h2>Before you answer</h2>
+            <InAsl clip="before" />
             <ul>
               <li>What you say here can also be used against you. If you can, show the warning to a union steward or a lawyer first.</li>
               <li>You can stop at any time. Nothing is shared until you hand it over yourself.</li>
+              {!statement.example && <li>Until then it is kept in this browser for 14 days, so you can come back. On a shared computer, delete it when you leave.</li>}
               <li>This does not replace an interpreter. The page you make asks for one.</li>
             </ul>
             <p>
@@ -332,7 +386,7 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
               </a>
               .
             </p>
-            <button className="go" disabled={live.state.at === 'opening'} onClick={begin}>
+            <button className="go" disabled={line.at === 'opening'} onClick={begin}>
               {statement.example ? 'Start the example' : 'Turn on my camera'}
             </button>
             {!statement.example && <button onClick={() => onLeave(statement.paper)}>Some words are wrong</button>}
@@ -341,10 +395,10 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
         )}
 
         <div aria-live="polite" className="now">
-          {live.state.at === 'opening' && <p>{live.state.place ? `Waiting for a free line. You are number ${live.state.place}.` : 'Opening the live call…'}</p>}
-          {live.state.at === 'lost' && (
+          {line.at === 'opening' && <p>{line.place ? `Waiting for a free line. You are number ${line.place}.` : 'Opening the live call…'}</p>}
+          {line.at === 'lost' && (
             <p role="alert">
-              {live.state.why} <button onClick={begin}>Connect again</button>
+              {line.why} <button onClick={begin}>Connect again</button>
             </p>
           )}
           {problem && <p role="alert">{problem}</p>}
@@ -386,14 +440,21 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
           )}
         </div>
 
-        {moment.at === 'witness' && live.call.current && (
+        {moment.at === 'witness' && (live.call.current || shown) && (
           <AskWitness
             worker={statement.worker || 'Your coworker'}
             claim={claimOf(moment.claim)}
             name={moment.name}
             call={live.call.current}
             stillHere={live.stillHere}
-            onKeep={(witness) => dispatch({ type: 'kept witness', witness })}
+            shown={shown?.witness}
+            onKeep={(witness, clip) => {
+              if (clip) {
+                clips.current.set(witness.id, clip);
+                setVideos((all) => ({ ...all, [witness.id]: URL.createObjectURL(clip) }));
+              }
+              dispatch({ type: 'kept witness', witness });
+            }}
             onClose={() => setMoment({ at: 'choose' })}
           />
         )}
@@ -405,17 +466,39 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
         )}
         {inHand && (
           <div className="buttons">
-            <button className="go" onClick={() => sayYes(inHand.id)}>
-              Yes, put it on the page
-            </button>
+            {moment.at === 'deciding' && !wasShown ? (
+              <button className="go" onClick={() => go((call, fresh) => signBack(call, fresh, inHand.id, inHand.line))}>
+                Sign it back to me
+              </button>
+            ) : (
+              <button className="go" disabled={!wasShown} onClick={() => sayYes(inHand.id)}>
+                {wasShown ? 'Yes, put it on the page' : 'Watch it signed first'}
+              </button>
+            )}
             <button onClick={() => sayNo(inHand.id)}>No, let me sign it again</button>
             <button onClick={() => leaveOut(inHand.id)}>Leave it out</button>
           </div>
         )}
         {(moment.at === 'hello' || moment.at === 'reading out' || moment.at === 'asking' || moment.at === 'answering') && <button onClick={stop}>{moment.at === 'hello' ? 'Skip' : 'Stop'}</button>}
-        {idle && !statement.answers.length && (
+        {line.at === 'closed' && moment.at === 'choose' && (
+          <section className="sent">
+            <h2>{kept ? 'Your statement is ready' : 'The live call is closed'}</h2>
+            <div className="buttons">
+              {kept && (
+                <button className="go" onClick={() => setHanding(true)}>
+                  Show my links
+                </button>
+              )}
+              {!kept && <button onClick={begin}>Go on answering</button>}
+            </div>
+          </section>
+        )}
+        {idle && (
           <div className="buttons">
-            <button onClick={readOut}>Sign the whole warning to me</button>
+            {!statement.answers.length && <button onClick={readOut}>Sign the whole warning to me</button>}
+            <button aria-pressed={picking} onClick={() => setPicking(!picking)}>
+              {picking ? 'Press the line you want to answer' : 'Answer another line'}
+            </button>
           </div>
         )}
         {idle && statement.answers.length > 0 && (
@@ -427,7 +510,21 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
           </div>
         )}
       </aside>
-      {handing && <HandOver statement={statement} clips={clips.current} onSent={() => live.close()} onClose={() => setHanding(false)} />}
+      {handing && (
+        <HandOver
+          statement={statement}
+          clips={clips.current}
+          kept={kept}
+          onKept={(made) => {
+            setKept(made);
+            if (!made) return;
+            live.close();
+            sent.current = true;
+            if (!statement.example) void dropDraft().catch(() => undefined);
+          }}
+          onClose={() => setHanding(false)}
+        />
+      )}
     </main>
   );
 }
@@ -435,11 +532,14 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
 type Look = Comparison & { first: string; second: string };
 
 /** Have the recording read once more. It is made in the browser, so a slow line does not blur it. */
-async function readAgain(line: string, from: { clip: Blob } | { second: string }): Promise<Look> {
+async function readAgain(line: string, from: { clip: Blob } | { second: string; settled: string[] }): Promise<Look> {
   const form = new FormData();
   form.set('first', line);
   if ('clip' in from) form.set('clip', from.clip, 'answer');
-  else form.set('second', from.second);
+  else {
+    form.set('second', from.second);
+    form.set('settled', JSON.stringify(from.settled));
+  }
   const response = await fetch('/api/second-look', { method: 'POST', body: form });
   const found = await response.json();
   if (!response.ok) throw new Error(found.error);
@@ -457,6 +557,6 @@ function statusOf(answer: Answer): string {
   if (answer.step === 'doubt') return 'Taken off the page until you choose.';
   if (answer.second === 'reading') return 'You saw this signed back and said yes. Reading your video a second time…';
   if (answer.second === 'failed') return 'You saw this signed back and said yes. The second reading did not work, so only one model has read it.';
-  if (answer.second === 'differs') return 'You saw this signed back and said yes. A second reading said something else, and you kept this one.';
+  if (answer.second === 'differs') return 'Two readings of your video differed. You saw this one signed back and said yes.';
   return 'You saw this signed back and said yes. A second reading agrees.';
 }

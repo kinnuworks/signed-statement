@@ -14,3 +14,9 @@ it('leaves two accusations in one sentence apart', () => {
 it('keeps the exact place in the paper', () => {
   for (const one of wholeSentences(paper, [claim('Renee ignored me')])) expect(paper.slice(one.start, one.start + one.text.length)).toBe(one.text);
 });
+
+it('does not run into a heading line or stop at "Mr."', () => {
+  const letter = 'Employee: Luis Ortega\nMr. Ortega left early. He was seen.';
+  const [one] = wholeSentences(letter, [{ id: 'c1', text: 'left early', start: letter.indexOf('left early'), toYou: '' }]);
+  expect(one.text).toBe('Mr. Ortega left early.');
+});

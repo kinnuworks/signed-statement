@@ -1,24 +1,26 @@
 'use client';
 import { useState } from 'react';
 
-/** Signed names are easily misspelled, and a wrong name points at the wrong person. */
-export function Names({ names, onChecked }: { names: string[]; onChecked: (spelling: Record<string, string>) => void }) {
-  const [spelling, setSpelling] = useState(() => Object.fromEntries(names.map((name) => [name, name])));
+type Props = { name: string; onRight: () => void; onFix: (to: string) => void };
+
+/** A name the large words did not show. Signed names are easily misspelled, and a wrong one points at the wrong person. */
+export function NameCheck({ name, onRight, onFix }: Props) {
+  const [spelling, setSpelling] = useState(name);
+  const to = spelling.trim();
   return (
     <form
       className="names"
       onSubmit={(event) => {
         event.preventDefault();
-        onChecked(spelling);
+        if (to === name) onRight();
+        else if (to) onFix(to);
       }}
     >
-      {names.map((name) => (
-        <label key={name}>
-          Is this name right?
-          <input value={spelling[name]} autoComplete="off" onChange={(event) => setSpelling({ ...spelling, [name]: event.target.value })} />
-        </label>
-      ))}
-      <button>That’s right</button>
+      <label>
+        Is this name right?
+        <input value={spelling} autoComplete="off" onChange={(event) => setSpelling(event.target.value)} />
+      </label>
+      <button>{to === name ? 'That’s right' : 'Change it'}</button>
     </form>
   );
 }

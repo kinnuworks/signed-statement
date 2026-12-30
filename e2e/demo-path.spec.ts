@@ -12,6 +12,7 @@ test('a worker answers a line in ASL, fixes a name, hands it over, and the reply
   await page.getByRole('button', { name: 'Answer this' }).nth(2).click();
   await expect(page.getByText('Is this what you said?')).toBeVisible({ timeout: 75_000 });
   await expect(page.locator('.said')).toHaveCount(0); // nothing is on the page before a yes
+  await expect(page.getByRole('button', { name: 'Watch it signed first' })).toBeDisabled(); // and no yes before it is signed back
 
   // The sample names Maria, which a signed reading often spells another way. Fix that one word.
   const name = page.locator('.fact.name').first();

@@ -36,7 +36,7 @@ export function findFacts(line: string): Fact[] {
 
 export const fix = (line: string, fact: Fact, to: string) => line.slice(0, fact.at) + to + line.slice(fact.at + fact.text.length);
 
-const valueOf = (text: string) => {
+export const valueOf = (text: string) => {
   const [tens, ones] = text.toLowerCase().split('-').map((word) => (/^\d+$/.test(word) ? Number(word) : wordValue(word)));
   return tens + (ones ?? 0);
 };

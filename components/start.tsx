@@ -6,13 +6,15 @@ import { EXAMPLE } from '@/lib/example';
 
 export type Brought = { worker: string; paper: string; claims: Claim[]; example: boolean };
 
+export const THE_EXAMPLE: Brought = { worker: EXAMPLE.worker, paper: EXAMPLE.paper, claims: EXAMPLE.claims, example: true };
+
 export function Start({ onPaper, before }: { onPaper: (paper: Brought) => void; before?: { words: string; worker: string } }) {
   const [words, setWords] = useState(before?.words ?? '');
   const [worker, setWorker] = useState(before?.worker ?? '');
   const [busy, setBusy] = useState(false);
   const [problem, setProblem] = useState('');
 
-  async function bring(form: FormData, example: boolean) {
+  async function bring(form: FormData) {
     setBusy(true);
     setProblem('');
     try {
@@ -20,7 +22,7 @@ export function Start({ onPaper, before }: { onPaper: (paper: Brought) => void; 
       const found = await response.json();
       if (!response.ok) throw new Error(found.error);
       if (!found.claims.length) throw new Error('That paper does not seem to say anything against you. Check the words, or paste the part about you.');
-      onPaper({ worker: example ? EXAMPLE.worker : worker.trim(), paper: found.paper, claims: found.claims, example });
+      onPaper({ worker: worker.trim(), paper: found.paper, claims: found.claims, example: false });
     } catch (error) {
       setProblem((error as Error).message);
       setBusy(false);
@@ -35,7 +37,7 @@ export function Start({ onPaper, before }: { onPaper: (paper: Brought) => void; 
   return (
     <main className="start">
       <h1>Bring the warning</h1>
-      <button className="go" disabled={busy} onClick={() => bring(withText(EXAMPLE.paper), true)}>
+      <button className="go" disabled={busy} onClick={() => onPaper(THE_EXAMPLE)}>
         Open the example
       </button>
       <p>An example case we wrote. Sign-Speak’s avatar signs for the worker, live, so you can try it with no camera.</p>
@@ -55,7 +57,7 @@ export function Start({ onPaper, before }: { onPaper: (paper: Brought) => void; 
             if (!file) return;
             const form = new FormData();
             form.set('photo', await smaller(file), 'paper.jpg');
-            void bring(form, false);
+            void bring(form);
           }}
         />
       </label>
@@ -63,7 +65,7 @@ export function Start({ onPaper, before }: { onPaper: (paper: Brought) => void; 
         Or paste the words
         <textarea rows={6} value={words} onChange={(event) => setWords(event.target.value)} />
       </label>
-      <button disabled={busy || words.trim().length < 20} onClick={() => bring(withText(words), false)}>
+      <button disabled={busy || words.trim().length < 20} onClick={() => bring(withText(words))}>
         Use these words
       </button>
       {busy && <p role="status">Reading the paper…</p>}

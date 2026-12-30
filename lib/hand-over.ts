@@ -28,10 +28,10 @@ export async function handOver(statement: Statement, clips: Map<string, Blob>): 
   if (!made.ok) throw new Error(doors.error);
   const key = newKey();
   await Promise.all(
-    statement.answers.map(async (answer) => {
-      const clip = clips.get(answer.id);
+    [...statement.answers, ...statement.witnesses.filter((one) => one.how === 'signed')].map(async ({ id }) => {
+      const clip = clips.get(id);
       if (!clip) throw new Error('One of the videos is missing.');
-      await put(doors.id, `clip-${answer.id}`, doors.owner, await seal(key, new Uint8Array(await clip.arrayBuffer())));
+      await put(doors.id, `clip-${id}`, doors.owner, await seal(key, new Uint8Array(await clip.arrayBuffer())));
     }),
   );
   // The page goes last, so a link never opens on a half-sent statement.

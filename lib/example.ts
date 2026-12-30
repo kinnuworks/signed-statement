@@ -1,10 +1,10 @@
 // The example case. We wrote it, and Sign-Speak's avatar signs for the worker. The page says both.
+import type { Claim } from './claims.ts';
+
 const LEFT = 'On Monday night, my machine stopped working. I went to the office to ask for help, but nobody was there.';
 const IGNORED = 'My boss was behind me. He called me. I am deaf, so I did not hear him.';
 
-export const EXAMPLE = {
-  worker: 'Renee Carter',
-  paper: `WRITTEN WARNING
+const PAPER = `WRITTEN WARNING
 
 Employee: Renee Carter, packing, night shift
 Date: 29 December 2026
@@ -13,7 +13,18 @@ On Monday 28 December, Renee left her machine without permission. When I called 
 
 Leaving your post without asking is against company rules. Another incident may lead to dismissal.
 
-Please sign below to show you have read this.`,
+Please sign below to show you have read this.`;
+const line = (id: string, text: string, toYou: string): Claim => ({ id, text, start: PAPER.indexOf(text), toYou });
+
+export const EXAMPLE = {
+  worker: 'Renee Carter',
+  paper: PAPER,
+  /** Written down, so the example is the same every time. A real letter is read by a model (lib/claims.ts). */
+  claims: [
+    line('c1', 'On Monday 28 December, Renee left her machine without permission.', 'you left your machine without permission on Monday 28 December'),
+    line('c2', 'When I called her, Renee ignored me and kept walking.', 'you ignored your boss when he called you, and you kept walking'),
+    line('c3', 'She was gone for twenty minutes.', 'you were gone for twenty minutes'),
+  ],
   /** Which clip answers which line, the English it was made from, and what to sign after a “no”. */
   clips: [
     { about: 'left her machine', first: { video: '/sample/left.mp4', signs: LEFT }, again: { video: '/sample/left.mp4', signs: LEFT } },
@@ -23,4 +34,4 @@ Please sign below to show you have read this.`,
   ],
   yes: '/sample/yes.mp4',
   no: '/sample/no.mp4',
-} as const;
+};

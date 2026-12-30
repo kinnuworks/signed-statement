@@ -4,7 +4,7 @@
 import { useEffect, useState } from 'react';
 import QRCode from 'qrcode';
 import { openClip, openHanded, openReply, sendReply, type Handed } from '@/lib/hand-over';
-import { answersTo, witnessesTo, type Reply } from '@/lib/statement';
+import { answersTo, witnessesTo, type Reply, type Statement } from '@/lib/statement';
 import { AnswerCard } from './answer-card';
 import { WitnessCard } from './ask-witness';
 import { Paper } from './paper';
@@ -32,19 +32,28 @@ export function Reader({ id }: { id: string }) {
     const word = parts.get('k') ?? '';
     const wanted = parts.get('a');
     setKey(word);
+    // The worker's own link carries the word that marks the statement as theirs. Keep it here and take it out of the address bar.
+    const own = parts.get('o');
+    if (own) {
+      localStorage.setItem(`mine:${id}`, own);
+      history.replaceState(null, '', `#${word}`);
+    }
     setMine(Boolean(localStorage.getItem(`mine:${id}`)));
     (async () => {
       const found = word && (await openHanded(id, word));
       if (!found) throw new Error('Nothing opens here. The link may be cut short, or the statement was taken back.');
       setHanded(found);
       setReply(await openReply(id, word));
+      const show = (part: string) =>
+        openClip(id, word, part).then((clip) => {
+          if (clip) setVideos((all) => ({ ...all, [part]: URL.createObjectURL(clip) }));
+        });
+      for (const witness of found.statement.witnesses) if (witness.how === 'signed') void show(witness.id);
       for (const answer of found.statement.answers) {
         const url = `${location.origin}/s/${id}#${word}&a=${answer.id}`;
         const code = await QRCode.toString(url, { type: 'svg', margin: 0 });
         setCodes((all) => ({ ...all, [answer.id]: `data:image/svg+xml,${encodeURIComponent(code)}` }));
-        void openClip(id, word, answer.id).then((clip) => {
-          if (clip) setVideos((all) => ({ ...all, [answer.id]: URL.createObjectURL(clip) }));
-        });
+        void show(answer.id);
       }
       if (wanted) requestAnimationFrame(() => document.getElementById(wanted)?.scrollIntoView({ block: 'center' }));
     })().catch((error) => setProblem((error as Error).name === 'OperationError' ? 'This link’s key does not fit the statement. Copy the whole link again.' : (error as Error).message));
@@ -53,7 +62,13 @@ export function Reader({ id }: { id: string }) {
   if (problem) return <main className="start"><p role="alert">{problem}</p></main>;
   if (!handed) return <main className="start"><p role="status">Opening the statement…</p></main>;
 
-  const { statement } = handed;
+  const send = (words: Reply) => sendReply(id, key, handed.replyWord, words).then(() => setReply(words));
+  return <ReaderView statement={handed.statement} videos={videos} codes={codes} reply={reply} mine={mine} send={send} />;
+}
+
+type View = { statement: Statement; videos: Record<string, string>; codes: Record<string, string>; reply: Reply | null; mine: boolean; send?: (reply: Reply) => Promise<void> };
+
+export function ReaderView({ statement, videos, codes, reply, mine, send }: View) {
   const name = statement.worker || 'The worker';
   return (
     <main className="reader">
@@ -75,7 +90,7 @@ export function Reader({ id }: { id: string }) {
         }
         side={(claim) => {
           const answers = answersTo(statement, claim.id);
-          if (!answers.length) return <p className="none">Not answered here.</p>;
+          if (!answers.length && !witnessesTo(statement, claim.id).length) return <p className="later">Still to answer, in the meeting with an interpreter.</p>;
           return [
             ...answers.map((answer) => (
             <div id={answer.id} key={answer.id}>
@@ -88,15 +103,15 @@ export function Reader({ id }: { id: string }) {
               </AnswerCard>
             </div>
             )),
-            ...witnessesTo(statement, claim.id).map((witness) => <WitnessCard key={witness.id} witness={witness} />),
+            ...witnessesTo(statement, claim.id).map((witness) => <WitnessCard key={witness.id} witness={witness} video={videos[witness.id]} />),
           ];
         }}
       />
       <div className="buttons no-print">
         <button onClick={() => print()}>Print it</button>
       </div>
-      {!reply && !mine && <ReplyForm name={name} send={(words) => sendReply(id, key, handed.replyWord, words).then(() => setReply(words))} />}
-      {!reply && mine && <p className="no-print">No reply yet. When your employer writes back, open this page again on this device and the reply will be signed to you.</p>}
+      {!reply && !mine && <ReplyForm name={name} send={send ?? (async () => undefined)} />}
+      {!reply && mine && <p className="no-print">No reply yet. When your employer writes back, open your own link again and the reply will be signed to you.</p>}
     </main>
   );
 }

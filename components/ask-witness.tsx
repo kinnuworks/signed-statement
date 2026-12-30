@@ -5,19 +5,47 @@ import QRCode from 'qrcode';
 import type { Claim } from '@/lib/claims';
 import type { LiveCall } from '@/lib/live-call';
 import type { Witness } from '@/lib/statement';
-import { askWitness, closeBox, saidBy, type Box, type Said } from '@/lib/witness';
+import { askWitness, clipBy, closeBox, saidBy, type Box, type Said } from '@/lib/witness';
 
 const LOOK_EVERY_MS = 4_000;
 
-type Props = { worker: string; claim: Claim; name: string; call: LiveCall; stillHere: () => void; onKeep: (witness: Witness) => void; onClose: () => void };
+type Props = { worker: string; claim: Claim; name: string; call: LiveCall | null; /** For looking at this screen without a call. */ shown?: { box: Box; said?: Said }; stillHere: () => void; onKeep: (witness: Witness, clip?: Blob) => void; onClose: () => void };
 
-export function AskWitness({ worker, claim, name, call, stillHere, onKeep, onClose }: Props) {
-  const [box, setBox] = useState<Box | null>(null);
+/** A name read from the signing opens the link at once. Otherwise the worker types who it was. */
+export function AskWitness(props: Props) {
+  const [name, setName] = useState(props.name);
+  if (name) return <Asking {...props} name={name} />;
+  return (
+    <form
+      className="ask-witness"
+      onSubmit={(event) => {
+        event.preventDefault();
+        setName(String(new FormData(event.currentTarget).get('name')).trim());
+      }}
+    >
+      <h2>Ask somebody who was there</h2>
+      <label>
+        Their name
+        <input name="name" required maxLength={60} autoComplete="off" />
+      </label>
+      <div className="buttons">
+        <button className="go">Make a link for them</button>
+        <button type="button" onClick={props.onClose}>
+          Close
+        </button>
+      </div>
+    </form>
+  );
+}
+
+function Asking({ worker, claim, name, call, shown, stillHere, onKeep, onClose }: Props) {
+  const [box, setBox] = useState<Box | null>(shown?.box ?? null);
   const [code, setCode] = useState('');
-  const [said, setSaid] = useState<Said | null>(null);
+  const [said, setSaid] = useState<Said | null>(shown?.said ?? null);
+  const [clip, setClip] = useState<{ blob: Blob; url: string } | null>(null);
   const [note, setNote] = useState('');
-  const asked = useRef(false);
-  const link = box && `${location.origin}/w/${box.id}#${box.key}`;
+  const asked = useRef(Boolean(shown));
+  const link = box && `${typeof location === 'undefined' ? '' : location.origin}/w/${box.id}#${box.key}`;
 
   useEffect(() => {
     if (asked.current) return;
@@ -32,21 +60,24 @@ export function AskWitness({ worker, claim, name, call, stillHere, onKeep, onClo
   }, [worker, name, claim]);
 
   useEffect(() => {
-    if (!box || said) return;
+    if (!box || said || shown) return;
     const look = window.setInterval(async () => {
       const found = await saidBy(box).catch(() => null);
       if (!found) return;
       window.clearInterval(look);
       stillHere();
+      const signed = found.how === 'signed' ? await clipBy(box) : null;
+      if (signed) setClip({ blob: signed, url: URL.createObjectURL(signed) });
       setSaid(found);
-      void call.sign(`${name} says. ${found.words}`).catch((error) => setNote((error as Error).message));
+      // Another Deaf person's own signing needs no avatar.
+      if (!signed) void call?.sign(`${name} says. ${found.words}`).catch((error) => setNote((error as Error).message));
     }, LOOK_EVERY_MS);
     return () => window.clearInterval(look);
-  }, [box, said, name, call, stillHere]);
+  }, [box, said, name, call, shown, stillHere]);
 
   const finish = (keep: boolean) => {
-    call.hush();
-    if (keep && said && box) onKeep({ id: box.id.slice(0, 8), claimId: claim.id, name, ...said });
+    call?.hush();
+    if (keep && said && box) onKeep({ id: crypto.randomUUID().slice(0, 8), claimId: claim.id, name, ...said }, clip?.blob);
     if (box) void closeBox(box);
     onClose();
   };
@@ -55,6 +86,7 @@ export function AskWitness({ worker, claim, name, call, stillHere, onKeep, onClo
     return (
       <section className="ask-witness">
         <h2>{name} says</h2>
+        {clip && <video className="signs" src={clip.url} autoPlay controls muted playsInline aria-label={`${name}, signing`} />}
         <p className="words">{said.words}</p>
         <div className="buttons">
           <button className="go" onClick={() => finish(true)}>
@@ -69,7 +101,7 @@ export function AskWitness({ worker, claim, name, call, stillHere, onKeep, onClo
   return (
     <section className="ask-witness">
       <h2>Ask {name} what they saw</h2>
-      <p>{name} sees only what the warning says, not your answer. Their words will be signed to you, and you decide whether they go on the page.</p>
+      <p>{name} sees only what the warning says, not your answer. They can sign, speak or type. You see it in ASL, and you decide whether they go on the page.</p>
       {link ? (
         <>
           {code && <img src={code} alt={`Code that opens the question for ${name}`} width={150} height={150} />}
@@ -90,12 +122,15 @@ export function AskWitness({ worker, claim, name, call, stillHere, onKeep, onClo
   );
 }
 
-export function WitnessCard({ witness, children }: { witness: Witness; children?: React.ReactNode }) {
+const HOW = { typed: 'wrote this in English', spoken: 'said this in English', signed: 'signed this in ASL. The English is a machine translation that they checked' } as const;
+
+export function WitnessCard({ witness, video, children }: { witness: Witness; video?: string; children?: React.ReactNode }) {
   return (
     <div className="witness-card">
+      {video && <video className="signs" src={video} controls muted playsInline preload="metadata" aria-label={`${witness.name}, signing`} />}
       <p className="said">{witness.words}</p>
       <p className="status">
-        {witness.name}, a witness, {witness.how === 'spoken' ? 'said this in English' : 'wrote this in English'}.
+        {witness.name}, a witness, {HOW[witness.how]}.
       </p>
       {children}
     </div>

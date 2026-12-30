@@ -14,19 +14,24 @@ const line = 'I was gone for five minutes. Mary saw me.';
 const answered: Change = { type: 'answered', answer: { id: 'a', claimId: 'c1', question: 'What happened?', line } };
 const agrees: Change = { type: 'second reading', id: 'a', of: line, line: 'I was gone five minutes. Mary saw me.', differ: false, firstPart: '', secondPart: '', names: ['Mary'] };
 const differs: Change = { ...agrees, line: 'I was gone for fifty minutes.', differ: true, firstPart: 'five', secondPart: 'fifty' };
+const shown = (words = line): Change => ({ type: 'signed back', id: 'a', line: words });
+const yes: Change = { type: 'said yes', id: 'a' };
 const run = (...changes: Change[]) => changes.reduce(change, blank);
+
+const sixLine = 'I was gone for six minutes. Mary saw me.';
+const six: Change = { type: 'corrected', id: 'a', line: sixLine, from: 'five', to: 'six' };
 
 describe('nothing leaves without a yes', () => {
   it('is not ready with no answers', () => expect(readyToHand(blank).ready).toBe(false));
   it('is not ready while a line waits', () => expect(readyToHand(run(answered, agrees)).ready).toBe(false));
-  it('is not ready before the second reading', () => expect(readyToHand(run(answered, { type: 'said yes', id: 'a' })).ready).toBe(false));
-  it('is not ready while a name is unchecked', () => expect(readyToHand(run(answered, agrees, { type: 'said yes', id: 'a' })).ready).toBe(false));
+  it('is not ready before the second reading', () => expect(readyToHand(run(answered, shown(), yes)).ready).toBe(false));
+  it('is not ready while a name is unchecked', () => expect(readyToHand(run(answered, agrees, shown(), yes)).ready).toBe(false));
   it('is ready after a yes, an agreeing second reading and checked names', () =>
-    expect(readyToHand(run(answered, agrees, { type: 'said yes', id: 'a' }, { type: 'checked names', id: 'a', spelling: {} })).ready).toBe(true));
+    expect(readyToHand(run(answered, agrees, shown(), yes, { type: 'name is right', id: 'a', name: 'Mary' })).ready).toBe(true));
 });
 
 describe('a second reading that tells other facts', () => {
-  it('takes back an earlier yes', () => expect(run(answered, { type: 'said yes', id: 'a' }, differs).answers[0].step).toBe('doubt'));
+  it('takes back an earlier yes', () => expect(run(answered, shown(), yes, differs).answers[0].step).toBe('doubt'));
   it('never changes the line by itself', () => expect(run(answered, differs).answers[0].line).toBe(line));
   it('asks for a new yes when the worker picks the other reading', () => {
     const answer = run(answered, differs, { type: 'chose the other reading', id: 'a' }).answers[0];
@@ -38,30 +43,38 @@ describe('a second reading that tells other facts', () => {
   });
 });
 
-it('keeps both spellings of a name the worker corrected', () => {
-  const answer = run(answered, agrees, { type: 'checked names', id: 'a', spelling: { Mary: 'Maria' } }).answers[0];
-  expect(answer.line).toBe('I was gone for five minutes. Maria saw me.');
-  expect(answer.corrected).toEqual([{ from: 'Mary', to: 'Maria' }]);
+describe('a yes counts only for a line that was signed back in full', () => {
+  it('ignores a yes before the avatar has finished', () => expect(run(answered, yes).answers[0].step).toBe('waiting'));
+  it('ignores a yes for a corrected line that was not signed back again', () => {
+    expect(run(answered, shown(), yes, six, yes).answers[0].step).toBe('waiting');
+    expect(run(answered, shown(), yes, six, shown(sixLine), yes).answers[0].step).toBe('yes');
+  });
 });
 
 describe('a part corrected by hand', () => {
-  const five: Change = { type: 'corrected', id: 'a', line: 'I was gone for six minutes. Mary saw me.', from: 'five', to: 'six' };
   it('needs a new yes and keeps what was read', () => {
-    const answer = run(answered, agrees, { type: 'said yes', id: 'a' }, five).answers[0];
+    const answer = run(answered, agrees, shown(), yes, six).answers[0];
     expect([answer.step, answer.second, answer.corrected]).toEqual(['waiting', 'reading', [{ from: 'five', to: 'six' }]]);
   });
   it('remembers the first reading when corrected twice', () => {
     const again: Change = { type: 'corrected', id: 'a', line: 'I was gone for seven minutes. Mary saw me.', from: 'six', to: 'seven' };
-    expect(run(answered, five, again).answers[0].corrected).toEqual([{ from: 'five', to: 'seven' }]);
+    expect(run(answered, six, again).answers[0].corrected).toEqual([{ from: 'five', to: 'seven' }]);
   });
-  it('is not overruled by a second reading', () => {
-    const late: Change = { ...differs, of: 'I was gone for six minutes. Mary saw me.' };
-    expect(run(answered, five, { type: 'said yes', id: 'a' }, late).answers[0]).toMatchObject({ step: 'yes', second: 'differs' });
+  it('does not silence the second reading about the rest of the line', () => {
+    const late: Change = { ...differs, of: sixLine, firstPart: 'saw me', secondPart: 'did not see me' };
+    expect(run(answered, six, shown(sixLine), yes, late).answers[0]).toMatchObject({ step: 'doubt', second: 'differs' });
   });
 });
 
+it('never says two readings agree when the worker had to choose between them', () => {
+  const chosen = run(answered, differs, { type: 'chose the other reading', id: 'a' });
+  expect(chosen.answers[0]).toMatchObject({ second: 'differs', other: { line } });
+  const fixed = change(chosen, { type: 'corrected', id: 'a', line: 'I was gone for sixty minutes.', from: 'fifty', to: 'sixty' });
+  expect(change(fixed, { ...agrees, of: 'I was gone for sixty minutes.' }).answers[0].second).toBe('differs');
+});
+
 it('does not ask again about a name that was shown large when they said yes', () => {
-  expect(readyToHand(run(answered, { type: 'said yes', id: 'a', seen: ['five', 'Mary'] }, agrees)).ready).toBe(true);
+  expect(readyToHand(run(answered, shown(), { ...yes, seen: ['five', 'Mary'] }, agrees)).ready).toBe(true);
 });
 
 it('puts a witness on the page only when the worker keeps their words, and takes them off again', () => {

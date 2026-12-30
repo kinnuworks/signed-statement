@@ -27,7 +27,7 @@ export function openSession() {
         sign_activity_detection: { enabled: true },
       },
       // The avatar must sign the whole line. Shortening it would hide what the English says.
-      slg: { model: 'slg.3.md', avatar: 'v2-subject-1', discourse_management: false },
+      slg: { model: 'slg.3.md', avatar: 'v2-subject-1', discourse_management: false, fps: 29, bitrate: 1_800_000 },
     },
   };
   return call('POST', '/realtime/client_secrets', session, 'sign-activity-detection');

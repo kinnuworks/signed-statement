@@ -4,8 +4,9 @@ import type { Reply } from '@/lib/statement';
 import { useCall } from '@/lib/use-call';
 import { replyInWords } from './reader';
 
-/** The employer's reply, signed to the worker by the avatar. */
-export function ReplySigned({ reply }: { reply: Reply }) {
+/** Some English, signed by the avatar when asked. */
+/** `onDone` also runs when the avatar cannot be reached, so nobody is stuck behind it. */
+export function SignIt({ words, ask, onDone }: { words: string; ask: string; onDone?: (signed: boolean) => void }) {
   const live = useCall();
   const nothing = useRef<HTMLVideoElement>(null);
   const [state, setState] = useState<'idle' | 'opening' | 'signing' | 'done'>('idle');
@@ -16,25 +17,34 @@ export function ReplySigned({ reply }: { reply: Reply }) {
     try {
       setState('opening');
       const call = live.call.current ?? (await live.open(nothing.current!));
-      await call.sign(replyInWords(reply), () => setState('signing'));
+      await call.sign(words, () => setState('signing'));
       setState('done');
+      onDone?.(true);
     } catch (error) {
       setProblem((error as Error).message);
       setState('idle');
+      onDone?.(false);
     }
   }
 
   return (
-    <section className="reply no-print">
-      <h2>{reply.from} replied</h2>
-      <video ref={live.avatar} autoPlay playsInline muted hidden={state === 'idle' || state === 'opening'} aria-label="The reply, signed" />
+    <>
+      <video ref={live.avatar} className="signs" autoPlay playsInline muted hidden={state === 'idle' || state === 'opening'} aria-label="The avatar that signs to you" />
       <canvas ref={live.picture} hidden />
       <video ref={nothing} hidden muted playsInline />
-      <p>{replyInWords(reply)}</p>
-      <button className="go" disabled={state === 'opening' || state === 'signing'} onClick={play}>
-        {state === 'done' ? 'Sign it again' : state === 'opening' ? 'Opening…' : state === 'signing' ? 'Signing…' : 'Sign it to me'}
+      <button className={state === 'done' ? '' : 'go'} disabled={state === 'opening' || state === 'signing'} onClick={play}>
+        {state === 'done' ? 'Sign it again' : state === 'opening' ? 'Opening…' : state === 'signing' ? 'Signing…' : ask}
       </button>
       {problem && <p role="alert">{problem}</p>}
-    </section>
+    </>
   );
 }
+
+/** The employer's reply, signed to the worker by the avatar. */
+export const ReplySigned = ({ reply }: { reply: Reply }) => (
+  <section className="reply no-print">
+    <h2>{reply.from} replied</h2>
+    <p>{replyInWords(reply)}</p>
+    <SignIt words={replyInWords(reply)} ask="Sign it to me" />
+  </section>
+);

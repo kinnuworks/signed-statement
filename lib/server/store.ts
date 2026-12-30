@@ -32,8 +32,8 @@ async function mayWrite(id: string, part: string, word: string) {
   const bytes = await read(place(id, 'doors'));
   if (!bytes || !word) return false;
   const doors = JSON.parse(new TextDecoder().decode(bytes)) as Doors;
-  // The employer can write a reply and nothing else. Only the worker can write the statement.
-  return matches(word, part === 'reply' ? doors.reader : doors.owner);
+  // The person who opens the link can write a reply, signed or in words, and nothing else.
+  return matches(word, part === 'reply' || part === 'clip-reply' ? doors.reader : doors.owner);
 }
 
 export async function save(id: string, part: string, word: string, bytes: Buffer): Promise<boolean> {

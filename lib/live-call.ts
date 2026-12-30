@@ -1,10 +1,14 @@
 // One live call to Sign-Speak: the worker's camera goes out, IRIS 5's reading comes back as text,
 // and the avatar that signs to the worker comes back as video. Browser only.
 import { InOrder } from './in-order.ts';
+import { Motion, SMALL } from './motion.ts';
+import { SayAgain } from './say-again.ts';
 
 export type Reading = {
   text: string;
   confidence: number;
+  /** Whether Sign-Speak's detector saw signing, or only the picture moved. */
+  noticed: boolean;
   clip: Blob;
 };
 
@@ -33,14 +37,26 @@ const CALLS = 'https://api.sign-speak.com/v1/realtime/calls';
 const WIDTH = 640;
 const HEIGHT = 480;
 const FRAMES = 30;
-/** Keep sending for a moment after the last sign, so its end is not cut off. */
+/** After a button press, keep sending for a moment so the last sign is not cut off. */
 const TAIL_MS = 500;
-/** Hands still this long means the answer is over. Signers pause inside a story, so not too short. */
-const STILL_MS = 1_600;
-/** Frames from just before the hands were noticed, so the first sign is whole. */
-const PREROLL_FRAMES = 15;
+/**
+ * Moving hands are reported 1.2 to 1.8 seconds late (measured), so reading starts two seconds back.
+ * With less, the first signs of every answer were lost.
+ */
+const PREROLL_FRAMES = 60;
+/** Still hands are reported about two seconds late, which already allows for a pause. Wait only a little more. */
+const STILL_MS = 700;
+/** Hands still in the picture itself for this long also end the turn. Signers pause inside a story, so not too short. */
+const AT_REST_MS = 2_000;
+/** A yes or a no has no pause in it. */
+export const SHORT_REST_MS = 900;
+/** Movement this long starts a turn when the detector still believes the last one is going on. */
+const MOVING_MS = 700;
+const LOOK_MS = 100;
 /** The avatar signs one sentence at a time. This much quiet after a sentence means it has finished. */
 const AVATAR_QUIET_MS = 900;
+/** It usually starts within two seconds. Once in a while a line never starts, and asking again works. */
+const AVATAR_LATE_MS = 7_000;
 
 const pause = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -53,9 +69,13 @@ export class LiveCall {
   private source?: HTMLVideoElement;
   private painter: number;
   private order = new InOrder();
+  private sayAgain = new SayAgain();
   private listeners = new Set<(event: ServerEvent) => void>();
   private hangUpUrl?: URL;
   private secret = '';
+  /** What the detector last said. It can stay on "signing" long after the hands have stopped. */
+  private detector = 'idle';
+  private small = Object.assign(document.createElement('canvas'), SMALL);
 
   constructor(
     picture: HTMLCanvasElement,
@@ -92,6 +112,7 @@ export class LiveCall {
     const events = (this.events = peer.createDataChannel('sign-speak-events'));
     events.onmessage = (message) => {
       const event = JSON.parse(message.data) as ServerEvent;
+      if (event.type === 'sign_activity_detection.activity') this.detector = event.state ?? 'idle';
       if (event.type === 'slr.transcript.done') event.number = this.order.arrived();
       for (const listener of this.listeners) listener(event);
     };
@@ -142,6 +163,13 @@ export class LiveCall {
     early.forEach((candidate) => send(candidate));
   }
 
+  /** The picture, very small, to see whether anything in it moves. */
+  private glance() {
+    const context = this.small.getContext('2d', { willReadFrequently: true })!;
+    context.drawImage(this.picture, 0, 0, SMALL.width, SMALL.height);
+    return context.getImageData(0, 0, SMALL.width, SMALL.height).data;
+  }
+
   /** Fingers blur first when the picture is squeezed, so ask for a high bitrate and keep the frame rate. */
   private async sendGoodPicture(peer: RTCPeerConnection) {
     const sender = peer.getSenders().find((one) => one.track?.kind === 'video');
@@ -166,9 +194,11 @@ export class LiveCall {
   async sign(line: string, onStart?: () => void): Promise<void> {
     let open = 0;
     let lastDone = 0;
+    let started = false;
     const watch = (event: ServerEvent) => {
       if (event.type === 'slg.render.started') {
         open += 1;
+        started = true;
         onStart?.();
         onStart = undefined;
       }
@@ -178,9 +208,17 @@ export class LiveCall {
       }
     };
     this.listeners.add(watch);
-    this.send({ type: 'slg.render', text: line });
+    this.send({ type: 'slg.render', text: this.sayAgain.next(line) });
     const giveUp = performance.now() + 45_000;
-    while (performance.now() < giveUp && !(lastDone && open <= 0 && performance.now() - lastDone > AVATAR_QUIET_MS)) await pause(80);
+    let askAgain = performance.now() + AVATAR_LATE_MS;
+    while (performance.now() < giveUp && !(lastDone && open <= 0 && performance.now() - lastDone > AVATAR_QUIET_MS)) {
+      if (!started && performance.now() > askAgain) {
+        askAgain = giveUp;
+        this.send({ type: 'slg.cancel' });
+        this.send({ type: 'slg.render', text: this.sayAgain.next(line) });
+      }
+      await pause(80);
+    }
     this.listeners.delete(watch);
     if (!lastDone) throw new Error('The avatar did not answer');
   }
@@ -194,7 +232,7 @@ export class LiveCall {
    * when they have been still for a moment, so nobody has to reach for a button between signs.
    * The buttons call begin() and done() and always win.
    */
-  turn(onState: (state: 'watching' | 'signing' | 'reading') => void, handsFree = true): Turn {
+  turn(onState: (state: 'watching' | 'signing' | 'reading') => void, handsFree = true, restMs = AT_REST_MS): Turn {
     const type = ['video/mp4;codecs=avc3.42E01F', 'video/mp4;codecs=avc1.42E01F', 'video/webm;codecs=vp9', 'video/webm'].find((one) => MediaRecorder.isTypeSupported(one));
     const recorder = new MediaRecorder(this.stream, { mimeType: type, videoBitsPerSecond: 1_200_000 });
     const parts: Blob[] = [];
@@ -206,8 +244,19 @@ export class LiveCall {
     let settle!: { resolve: (reading: Reading) => void; reject: (error: Error) => void };
     const reading = new Promise<Reading>((resolve, reject) => (settle = { resolve, reject }));
 
+    const motion = new Motion();
+    let noticed = false;
+    const look = window.setInterval(() => {
+      if (!handsFree) return;
+      const now = performance.now();
+      motion.add(this.glance(), now);
+      if (phase === 'watching' && this.detector === 'signing' && motion.movingFor(now) > MOVING_MS) begin();
+      if (phase === 'signing' && motion.stillFor(now) > restMs) void done(0);
+    }, LOOK_MS);
+
     const end = () => {
       phase = 'over';
+      window.clearInterval(look);
       window.clearTimeout(still);
       this.listeners.delete(watch);
       if (recorder.state !== 'inactive') recorder.stop();
@@ -218,13 +267,13 @@ export class LiveCall {
       onState('signing');
       this.send({ type: 'slr.start', preroll_frames: PREROLL_FRAMES });
     };
-    const done = async () => {
+    const done = async (tail = TAIL_MS) => {
       if (phase !== 'signing') return;
       phase = 'reading';
       onState('reading');
       window.clearTimeout(still);
       try {
-        await pause(TAIL_MS);
+        await pause(tail);
         const number = this.stopReading();
         const finished = this.next((event) => event.type === 'slr.transcript.done' && event.number === number, 25_000);
         const recorded = new Promise((resolve) => (recorder.onstop = resolve));
@@ -234,6 +283,7 @@ export class LiveCall {
         settle.resolve({
           text: event.text?.trim() ?? '',
           confidence: event.confidence ?? 0,
+          noticed,
           clip: new Blob(parts, { type: recorder.mimeType.split(';')[0] }),
         });
       } catch (error) {
@@ -246,8 +296,11 @@ export class LiveCall {
     const watch = (event: ServerEvent) => {
       if (event.type !== 'sign_activity_detection.activity') return;
       window.clearTimeout(still);
-      if (event.state === 'signing') begin();
-      else if (phase === 'signing') still = window.setTimeout(done, STILL_MS);
+      if (event.state === 'signing') {
+        noticed = true;
+        begin();
+      }
+      else if (phase === 'signing') still = window.setTimeout(() => void done(0), STILL_MS);
     };
     if (handsFree) this.listeners.add(watch);
     onState('watching');
@@ -256,7 +309,7 @@ export class LiveCall {
       end();
       settle.reject(new Error(CANCELLED));
     };
-    return { reading, begin, done, cancel };
+    return { reading, begin, done: () => void done(), cancel };
   }
 
   private stopReading(): number {
