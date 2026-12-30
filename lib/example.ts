@@ -2,7 +2,7 @@
 import type { Claim } from './claims.ts';
 
 const LEFT = 'On Monday night, my machine stopped working. I went to the office to ask for help, but nobody was there.';
-const IGNORED = 'My boss was behind me. He called me. I am deaf, so I did not hear him.';
+const IGNORED = 'I am deaf. He called me, but I did not hear him.';
 
 const PAPER = `WRITTEN WARNING
 
@@ -32,8 +32,8 @@ export const EXAMPLE = {
   clips: [
     { about: 'left her machine', first: { video: '/sample/left.mp4', signs: LEFT }, again: { video: '/sample/left.mp4', signs: LEFT } },
     { about: 'ignored me', first: { video: '/sample/ignored.mp4', signs: IGNORED }, again: { video: '/sample/ignored.mp4', signs: IGNORED } },
-    { about: 'twenty minutes', first: { video: '/sample/twenty.mp4', signs: 'I was gone for five minutes, not twenty minutes. My coworker Maria saw me.' },
-      again: { video: '/sample/twenty-again.mp4', signs: 'I was gone for five minutes, not twenty. My coworker Maria saw me leave and come back.' } },
+    { about: 'twenty minutes', first: { video: '/sample/twenty.mp4', signs: 'I left for five minutes, not twenty. My coworker Maria saw me.' },
+      again: { video: '/sample/twenty-again.mp4', signs: 'I came back after five minutes, not twenty. My coworker Maria saw me.' } },
   ],
   yes: '/sample/yes.mp4',
   no: '/sample/no.mp4',

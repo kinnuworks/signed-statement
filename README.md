@@ -85,7 +85,7 @@ Every reading and every mark is in [evidence/](evidence/).
 - It does not replace an interpreter. The page says so and asks for one.
 - It does not give legal advice, and it tells the worker to show the warning to a union steward or a lawyer first.
 - It does not know who is signing, and a witness's name is whatever the worker typed.
-- No Deaf person has tested it yet. The example case is ours and an avatar signs in it.
+- No Deaf person has tested it yet. The example case is ours and an avatar signs in it. We picked sentences for it that IRIS 5 reads well most of the time; the table above shows how often others go wrong.
 - Anyone who has the private link can open it. The worker can delete the statement at any time.
 
 ## Run it

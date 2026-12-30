@@ -39,7 +39,7 @@ export function Exchange() {
           onTimeUpdate={(event) => event.currentTarget.currentTime > ANSWERS_AT && setAnswered(true)}
         />
         <figcaption>
-          <q>I am deaf, so I did not hear him.</q>
+          <q>I’m deaf. He called me, but I didn’t hear him.</q>
           <span>Example case written by us; an avatar signs.</span>
           <button type="button" onClick={() => (playing ? video.current?.pause() : void video.current?.play())}>
             {playing ? 'Pause' : 'Play'}
