@@ -33,13 +33,11 @@ export function openSession() {
   return call('POST', '/realtime/client_secrets', session, 'sign-activity-detection');
 }
 
-export type Reader = 'iris.5.gaze' | 'iris.5.view';
-
-/** Read a recorded answer. Gaze is the slower and stronger model. */
-export async function readRecording(clip: Buffer, mimeType: string, model: Reader = 'iris.5.gaze'): Promise<string> {
+/** Read a recorded answer with IRIS 5 Gaze, the slower and stronger model. */
+export async function readRecording(clip: Buffer, mimeType: string): Promise<string> {
   const deadline = Date.now() + 55_000;
   let job = await call('POST', '/sign/translations', {
-    model,
+    model: 'iris.5.gaze',
     input: { data: clip.toString('base64'), mime_type: mimeType },
   });
   while (!['completed', 'failed'].includes(job.status) && Date.now() < deadline) {

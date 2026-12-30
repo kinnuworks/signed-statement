@@ -33,7 +33,6 @@ type Moment =
   | { at: 'reading out'; claim: string; words: string }
   | { at: 'asking'; claim: string; words: string }
   | { at: 'answering'; claim: string; words: string; hands: TurnState }
-  | { at: 'slow line'; claim: string }
   | { at: 'signing back'; answer: string }
   | { at: 'deciding'; answer: string; hands: TurnState | 'off'; unclear: boolean };
 
@@ -91,14 +90,12 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
       if (statement.example) {
         video.src = EXAMPLE.clips[0].first.video;
         await video.play();
-        video.loop = true;
+        video.pause();
       } else {
         video.srcObject = await navigator.mediaDevices.getUserMedia({ video: { width: 640, height: 480, frameRate: 30 } });
         await video.play();
       }
       const call = await live.open(video);
-      // The hello is useful twice: it says how this works, and while the avatar signs it the line
-      // speeds up, so the first answer arrives sharp.
       setMoment({ at: 'hello' });
       await call.sign(HELLO).catch(() => undefined);
       setMoment((now) => (now.at === 'hello' ? { at: 'choose' } : now));
@@ -136,54 +133,33 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
     });
 
   async function listen(call: LiveCall, fresh: () => boolean, claim: Claim, question: string, words: string, again?: string) {
-    const mine = (turn.current = call.turn((hands) => fresh() && setMoment({ at: 'answering', claim: claim.id, words, hands })));
+    const mine = (turn.current = call.turn((hands) => fresh() && setMoment({ at: 'answering', claim: claim.id, words, hands }), !statement.example));
     const clip = sample(claim) ?? EXAMPLE.clips[0];
     const played = again ? clip.again : clip.first;
     if (statement.example) void playSample(played.video, mine);
     const reading = await mine.reading;
     if (!fresh()) return;
     const id = again ?? crypto.randomUUID().slice(0, 8);
-    let line = reading.text;
-    let look: Promise<Look> | undefined;
-    if (!reading.clear) {
-      // The live picture was blurred, so its reading is thrown away. The recording is sharp.
-      setMoment({ at: 'slow line', claim: claim.id });
-      const found = await readAgain(reading.clip);
-      if (!fresh()) return;
-      line = found.first;
-      look = Promise.resolve(found);
-    }
+    const line = reading.text;
     if (!line) throw new Error('No signing was read. Check the light and that both hands are in the picture, then try again.');
     clips.current.set(id, reading.clip);
     if (statement.example) setScripts((all) => ({ ...all, [id]: played.signs }));
     setVideos((all) => ({ ...all, [id]: URL.createObjectURL(reading.clip) }));
     if (again) dispatch({ type: 'signed again', id, line });
     else dispatch({ type: 'answered', answer: { id, claimId: claim.id, question, line } });
-    void noteLook(id, line, look ?? readAgain(reading.clip, line));
+    void noteLook(id, line, readAgain(reading.clip, line));
     await signBack(call, fresh, id, line);
-  }
-
-  /**
-   * A still picture lets the line slow down, and then the first signs arrive blurred. A camera never
-   * sends a still picture; the example's clip does, so keep it moving, out of sight, between answers.
-   */
-  function keepMoving() {
-    const video = source.current!;
-    if (!statement.example) return;
-    video.loop = true;
-    void video.play().catch(() => undefined);
   }
 
   /** The example’s signer: play the clip through the same picture the camera would use. */
   async function playSample(src: string, mine: Turn) {
     const video = source.current!;
-    video.loop = false;
     video.src = src;
     await video.play();
     mine.begin();
     await new Promise((resolve) => (video.onended = resolve));
     mine.done();
-    keepMoving();
+
   }
 
   async function noteLook(id: string, line: string, look: Promise<Look>) {
@@ -350,7 +326,6 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
               <p className={`hands ${moment.hands}`}>{statement.example && moment.hands !== 'reading' ? `${statement.worker.split(' ')[0]} is answering…` : TURN_WORDS[moment.hands]}</p>
             </>
           )}
-          {moment.at === 'slow line' && <p className="hands reading">Your connection is slow, so I am reading your recording instead. This takes about half a minute.</p>}
           {inHand && (
             <>
               <h2>Is this what you said?</h2>
@@ -404,10 +379,10 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
 
 type Look = Comparison & { first: string; second: string };
 
-/** Have the recording read. With the live line, once more; without it, by both models. */
-async function readAgain(clip: Blob, live?: string): Promise<Look> {
+/** Have the recording read once more. It is made in the browser, so a slow line does not blur it. */
+async function readAgain(clip: Blob, live: string): Promise<Look> {
   const form = new FormData();
-  if (live !== undefined) form.set('first', live);
+  form.set('first', live);
   form.set('clip', clip, 'answer');
   const response = await fetch('/api/second-look', { method: 'POST', body: form });
   const found = await response.json();

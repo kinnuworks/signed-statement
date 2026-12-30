@@ -4,24 +4,15 @@ import { readRecording } from '@/lib/server/sign-speak';
 
 export const maxDuration = 60;
 
-/**
- * Read the recorded answer and say whether two models tell the same facts. The clip is not kept.
- * With `first` (the live reading), the recording gets one more reading. Without it, the line was too
- * slow for a live reading, so both models read the recording and the stronger one's line comes first.
- */
+/** Read the recorded answer with a second model and say whether both tell the same facts. The clip is not kept. */
 export async function POST(request: Request) {
   if (tooMany(request, 'second-look', 60, 60)) return slowDown();
   try {
     const form = await request.formData();
     const clip = form.get('clip');
     if (!(clip instanceof File)) return Response.json({ error: 'No recording.' }, { status: 400 });
-    const video = Buffer.from(await clip.arrayBuffer());
-    const kind = clip.type.split(';')[0];
-    const live = form.get('first');
-    const [first, second] =
-      typeof live === 'string'
-        ? [live, await readRecording(video, kind, 'iris.5.gaze')]
-        : await Promise.all([readRecording(video, kind, 'iris.5.gaze'), readRecording(video, kind, 'iris.5.view')]);
+    const first = String(form.get('first') ?? '');
+    const second = await readRecording(Buffer.from(await clip.arrayBuffer()), clip.type.split(';')[0]);
     return Response.json({ first, second, ...(await compareReadings(first, second)) });
   } catch (error) {
     return failed('second look', error);

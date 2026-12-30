@@ -1,19 +1,27 @@
 // One live call to Sign-Speak: the worker's camera goes out, IRIS 5's reading comes back as text,
 // and the avatar that signs to the worker comes back as video. Browser only.
+import { InOrder } from './in-order.ts';
 
 export type Reading = {
   text: string;
   confidence: number;
   clip: Blob;
-  /** False when the line was too slow while they signed: the picture that was read live was blurred. */
-  clear: boolean;
 };
 
 /** One turn at signing. */
 export type Turn = { reading: Promise<Reading>; begin: () => void; done: () => void; cancel: () => void };
 export const CANCELLED = 'cancelled';
 
-type ServerEvent = { type: string; text?: string; state?: 'signing' | 'idle'; confidence?: number; error?: { code?: string; message?: string }; queue_position?: number | null };
+type ServerEvent = {
+  type: string;
+  text?: string;
+  /** Which transcript this is, counted from the start of the call. */
+  number?: number;
+  state?: 'signing' | 'idle';
+  confidence?: number;
+  error?: { code?: string; message?: string };
+  queue_position?: number | null;
+};
 
 type Hooks = {
   onAvatar: (stream: MediaStream) => void;
@@ -31,11 +39,6 @@ const TAIL_MS = 500;
 const STILL_MS = 1_600;
 /** Frames from just before the hands were noticed, so the first sign is whole. */
 const PREROLL_FRAMES = 15;
-/**
- * Below this many thousand bits a second, fingers blur and live readings go wrong. The recording is
- * made in the browser, so it stays sharp whatever the line does.
- */
-export const CLEAR_KBPS = 700;
 /** The avatar signs one sentence at a time. This much quiet after a sentence means it has finished. */
 const AVATAR_QUIET_MS = 900;
 
@@ -49,6 +52,7 @@ export class LiveCall {
   private stream: MediaStream;
   private source?: HTMLVideoElement;
   private painter: number;
+  private order = new InOrder();
   private listeners = new Set<(event: ServerEvent) => void>();
   private hangUpUrl?: URL;
   private secret = '';
@@ -88,6 +92,7 @@ export class LiveCall {
     const events = (this.events = peer.createDataChannel('sign-speak-events'));
     events.onmessage = (message) => {
       const event = JSON.parse(message.data) as ServerEvent;
+      if (event.type === 'slr.transcript.done') event.number = this.order.arrived();
       for (const listener of this.listeners) listener(event);
     };
     peer.ontrack = ({ track }) => {
@@ -189,7 +194,7 @@ export class LiveCall {
    * when they have been still for a moment, so nobody has to reach for a button between signs.
    * The buttons call begin() and done() and always win.
    */
-  turn(onState: (state: 'watching' | 'signing' | 'reading') => void): Turn {
+  turn(onState: (state: 'watching' | 'signing' | 'reading') => void, handsFree = true): Turn {
     const type = ['video/mp4;codecs=avc3.42E01F', 'video/mp4;codecs=avc1.42E01F', 'video/webm;codecs=vp9', 'video/webm'].find((one) => MediaRecorder.isTypeSupported(one));
     const recorder = new MediaRecorder(this.stream, { mimeType: type, videoBitsPerSecond: 1_200_000 });
     const parts: Blob[] = [];
@@ -198,15 +203,12 @@ export class LiveCall {
 
     let phase: 'watching' | 'signing' | 'reading' | 'over' = 'watching';
     let still = 0;
-    const speeds: number[] = [];
-    const meter = window.setInterval(async () => phase === 'signing' && speeds.push(await this.lineSpeed()), 500);
     let settle!: { resolve: (reading: Reading) => void; reject: (error: Error) => void };
     const reading = new Promise<Reading>((resolve, reject) => (settle = { resolve, reject }));
 
     const end = () => {
       phase = 'over';
       window.clearTimeout(still);
-      window.clearInterval(meter);
       this.listeners.delete(watch);
       if (recorder.state !== 'inactive') recorder.stop();
     };
@@ -223,20 +225,21 @@ export class LiveCall {
       window.clearTimeout(still);
       try {
         await pause(TAIL_MS);
-        const finished = this.next((event) => event.type === 'slr.transcript.done', 25_000);
+        const number = this.stopReading();
+        const finished = this.next((event) => event.type === 'slr.transcript.done' && event.number === number, 25_000);
         const recorded = new Promise((resolve) => (recorder.onstop = resolve));
-        this.send({ type: 'slr.stop' });
         recorder.stop();
         const [event] = await Promise.all([finished, recorded]);
         end();
         settle.resolve({
           text: event.text?.trim() ?? '',
           confidence: event.confidence ?? 0,
-          clear: middle(speeds) >= CLEAR_KBPS,
           clip: new Blob(parts, { type: recorder.mimeType.split(';')[0] }),
         });
       } catch (error) {
         end();
+        // Without its transcript the count is off, so nothing after this could be trusted.
+        this.hooks.onLost?.();
         settle.reject(error as Error);
       }
     };
@@ -246,14 +249,19 @@ export class LiveCall {
       if (event.state === 'signing') begin();
       else if (phase === 'signing') still = window.setTimeout(done, STILL_MS);
     };
-    this.listeners.add(watch);
+    if (handsFree) this.listeners.add(watch);
     onState('watching');
     const cancel = () => {
-      if (phase === 'signing') this.send({ type: 'slr.stop' });
+      if (phase === 'signing') this.stopReading();
       end();
       settle.reject(new Error(CANCELLED));
     };
     return { reading, begin, done, cancel };
+  }
+
+  private stopReading(): number {
+    this.send({ type: 'slr.stop' });
+    return this.order.stopped();
   }
 
   hangUp() {
@@ -293,13 +301,18 @@ export class LiveCall {
   }
 }
 
-const middle = (numbers: number[]) => numbers.toSorted((a, b) => a - b)[Math.floor(numbers.length / 2)] ?? 0;
-
 const kindOf = (peer: RTCPeerConnection, mid: string | null) =>
   peer.getTransceivers().find((one) => one.mid === mid)?.receiver.track.kind ?? 'audio';
 
-/** Browsers start video at a low bitrate and climb slowly. Start high, or the first answer is blurred. */
+const SPEED = 'x-google-start-bitrate=1800;x-google-min-bitrate=900';
+/**
+ * Chrome starts a video call at about 300 kbps and climbs slowly, which blurs the first signs. These
+ * settings start it higher. VP8, the usual choice, comes with no settings line, so it gets one.
+ */
 const startFast = (sdp: string) =>
-  sdp.replace(/^a=fmtp:(\d+) (?!apt)(.*)$/gm, (line, _id, settings: string) =>
-    /minptime|useinbandfec/.test(settings) ? line : `${line};x-google-start-bitrate=1800;x-google-min-bitrate=900`,
+  sdp.replace(/^a=rtpmap:(\d+) (VP8|VP9|H264)\/90000\r\n/gm, (line, id: string) => {
+    const has = sdp.match(new RegExp(`^a=fmtp:${id} (.*)$`, 'm'));
+    return has ? line : `${line}a=fmtp:${id} ${SPEED}\r\n`;
+  }).replace(/^a=fmtp:(\d+) (?!apt|x-google)(.*?)(\r?)$/gm, (line, id: string, settings: string, end: string) =>
+    /minptime|useinbandfec/.test(settings) ? line : `a=fmtp:${id} ${settings};${SPEED}${end}`,
   );
