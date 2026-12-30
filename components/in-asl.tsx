@@ -6,6 +6,7 @@ const TITLES = {
   doubt: 'Two readings do not match, in ASL',
   'hand-over': 'What the link does, in ASL',
   home: 'What this is, in ASL',
+  bring: 'What to do first, in ASL',
   witness: 'What this page asks you, in ASL',
 } as const;
 

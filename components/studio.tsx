@@ -131,6 +131,8 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
         await video.play();
       }
       const call = await live.open(video);
+      // The example goes straight to the first line. A worker is greeted first.
+      if (statement.example) return void ask(statement.claims[0], 'happened');
       setMoment({ at: 'hello' });
       await call.sign(HELLO).catch(() => undefined);
       setMoment((now) => (now.at === 'hello' ? { at: 'choose' } : now));
@@ -204,6 +206,10 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
     try {
       const found = await look;
       dispatch({ type: 'second reading', id, of: line, line: found.compared, differ: found.differ, firstPart: found.firstPart, secondPart: found.secondPart, names: found.names });
+      // A yes to a line in dispute could mean either reading, so the choice comes first.
+      const [now, answer] = [momentNow.current, answerNow.current.answers.find((one) => one.id === id)];
+      const asked = (now.at === 'signing back' || now.at === 'deciding') && now.answer === id;
+      if (found.differ && asked && answer?.line === line && !answer.tookOther && !answer.keptFirst) stop();
     } catch {
       dispatch({ type: 'second reading failed', id, of: line });
     }
@@ -216,7 +222,7 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
       dispatch({ type: 'corrected', id: answer.id, line, from, to });
       const second = seconds.current.get(answer.id);
       const settled = [...answer.corrected.map((one) => one.to), to];
-      if (second && !answer.tookOther) void noteLook(answer.id, line, second.then((words) => readAgain(line, { second: words, settled })));
+      if (second && !answer.tookOther && !answer.keptFirst) void noteLook(answer.id, line, second.then((words) => readAgain(line, { second: words, settled })));
       await signBack(call, fresh, answer.id, line);
     });
 
@@ -264,6 +270,8 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
   };
   const answerNow = useRef(statement);
   answerNow.current = statement;
+  const momentNow = useRef(moment);
+  momentNow.current = moment;
   const sayNo = (id: string) => {
     live.call.current?.hush();
     const answer = answerNow.current.answers.find((one) => one.id === id);
@@ -274,6 +282,11 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
     clips.current.delete(id);
     dispatch({ type: 'left out', id });
   };
+  const useFirst = (answer: Answer) =>
+    go(async (call, fresh) => {
+      dispatch({ type: 'chose the first reading', id: answer.id });
+      await signBack(call, fresh, answer.id, answer.line);
+    });
   const useOther = (answer: Answer) =>
     go(async (call, fresh) => {
       dispatch({ type: 'chose the other reading', id: answer.id });
@@ -305,7 +318,7 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
               <div className="doubt">
                 <InAsl clip="doubt" />
                 <p>Two readings of your video do not match. Press one to see it signed.</p>
-                <button disabled={!idle} onClick={() => go((call, fresh) => signBack(call, fresh, answer.id, answer.line))}>
+                <button disabled={!idle} onClick={() => useFirst(answer)}>
                   <Marked line={answer.line} part={answer.other.firstPart} />
                 </button>
                 <button disabled={!idle} onClick={() => useOther(answer)}>

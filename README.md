@@ -12,7 +12,7 @@ Signed Statement puts one there. Each accusation gets the worker's own signed an
 2. **Be asked in ASL.** Sign-Speak's avatar signs the accusation and one neutral question: what happened? It never says "you" did something when the paper doesn't. If no safe wording is found, it signs the paper's own sentence.
 3. **Answer in ASL.** The turn starts and ends with the hands. The English appears and the avatar signs it straight back.
 4. **Check it.** Days, numbers and names are shown large, with the paper's own figure beside them. Tap a wrong word to fix it, sign the answer again, or leave it out. A yes counts only after that exact line has been signed back to the end, and only a yes puts it on the page.
-5. **A second look.** A stronger model reads the recording in the background. If it tells other facts, the line comes off the page until the worker chooses. Fixing one word settles that word and nothing else.
+5. **A second look.** A stronger model reads the recording in the background. If it tells other facts, the line comes off the page, and no yes counts, until the worker has picked one of the two and seen it signed. Fixing one word settles that word and nothing else.
 6. **Ask a witness.** A coworker gets their own link. It shows what the paper says and nothing of the worker's answer. They sign, speak or type; the worker sees it in ASL and decides whether it goes on the page.
 7. **Hand it over.** The page and the videos are locked in the browser and opened with a private link. The employer reads the English beside the signing, replies, and says whether an interpreter is booked. The worker has a second link of their own, where the reply is signed to them on any device.
 
@@ -62,7 +62,7 @@ We have changed the comparison and the letter reader since. Today's code on the 
 | Right readings it questions anyway | 3 of 10 (30%, 11 to 60) | 25%, **missed** |
 | Accusations found in 20 warning letters | 45 of 46 (98%, 89 to 100) | 95%, met |
 
-So a second model is not enough, and the app does not rely on it. That is why every line is signed back and waits for the worker's own yes, and why days, numbers and names are shown large: they were wrong most. The marking is strict (a missing detail counts as wrong), the signer was an avatar, and an avatar's own mistakes are in these numbers.
+So a wrong line came with no warning at all in 20 of the 60 answers here, and in 5 of the 40 framed recordings below. A second model is not enough, and the app does not rely on it. That is why every line is signed back and waits for the worker's own yes, and why days, numbers and names are shown large: they were wrong most. The marking is strict (a missing detail counts as wrong), the signer was an avatar, and an avatar's own mistakes are in these numbers.
 
 ### And when people sign?
 

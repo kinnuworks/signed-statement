@@ -8,7 +8,8 @@ test('a worker answers a line in ASL, fixes a name, hands it over, and the reply
   await expect(page.getByText('No statement taken.')).toHaveCount(3, { timeout: 30_000 });
 
   await page.getByRole('button', { name: 'Start the example' }).click();
-  await page.getByRole('button', { name: 'Skip' }).click({ timeout: 40_000 });
+  // The example asks about the first line by itself. This test wants the third, which has a name in it.
+  await page.getByRole('button', { name: 'Stop' }).click({ timeout: 40_000 });
   await page.getByRole('button', { name: 'Answer this' }).nth(2).click();
   await expect(page.getByText('Is this what you said?')).toBeVisible({ timeout: 75_000 });
   await expect(page.locator('.said')).toHaveCount(0); // nothing is on the page before a yes

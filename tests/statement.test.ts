@@ -16,6 +16,7 @@ const agrees: Change = { type: 'second reading', id: 'a', of: line, line: 'I was
 const differs: Change = { ...agrees, line: 'I was gone for fifty minutes.', differ: true, firstPart: 'five', secondPart: 'fifty' };
 const shown = (words = line): Change => ({ type: 'signed back', id: 'a', line: words });
 const yes: Change = { type: 'said yes', id: 'a' };
+const first: Change = { type: 'chose the first reading', id: 'a' };
 const run = (...changes: Change[]) => changes.reduce(change, blank);
 
 const sixLine = 'I was gone for six minutes. Mary saw me.';
@@ -32,6 +33,15 @@ describe('nothing leaves without a yes', () => {
 
 describe('a second reading that tells other facts', () => {
   it('takes back an earlier yes', () => expect(run(answered, shown(), yes, differs).answers[0].step).toBe('doubt'));
+  it('does not take a yes while the two are in dispute, even if the line was just signed back', () => {
+    expect(run(answered, differs, shown(), yes).answers[0].step).toBe('doubt');
+    expect(run(answered, shown(), differs, yes).answers[0].step).toBe('doubt');
+  });
+  it('takes the yes once the worker picked the first reading, and does not ask again after a correction', () => {
+    const picked = run(answered, differs, first, shown(), yes);
+    expect(picked.answers[0].step).toBe('yes');
+    expect([six, { ...differs, of: sixLine }, shown(sixLine), yes].reduce(change, picked).answers[0]).toMatchObject({ step: 'yes', second: 'differs' });
+  });
   it('never changes the line by itself', () => expect(run(answered, differs).answers[0].line).toBe(line));
   it('asks for a new yes when the worker picks the other reading', () => {
     const answer = run(answered, differs, { type: 'chose the other reading', id: 'a' }).answers[0];
@@ -86,7 +96,7 @@ it('puts a witness on the page only when the worker keeps their words, and takes
 
 describe('the page the employer opens', () => {
   it('does not carry the reading the worker turned down', () => {
-    const handed = JSON.stringify(pageOf(run(answered, differs, shown(), yes)));
+    const handed = JSON.stringify(pageOf(run(answered, differs, first, shown(), yes)));
     expect(handed).toContain(line);
     expect(handed).not.toContain('fifty');
   });

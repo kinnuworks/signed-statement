@@ -21,6 +21,8 @@ export type Answer = {
   second: 'reading' | 'agrees' | 'differs' | 'failed';
   /** The worker picked the second reading. From then on it cannot be called a second opinion. */
   tookOther: boolean;
+  /** The two readings differed and the worker picked the first one. The matter is settled. */
+  keptFirst?: boolean;
   other?: { line: string; firstPart: string; secondPart: string };
   /** People's names the worker has not had in front of them yet. A wrong name points at the wrong person. */
   names: string[];
@@ -57,6 +59,7 @@ export type Change =
   | { type: 'corrected'; id: string; line: string; from: string; to: string }
   | { type: 'signed back'; id: string; line: string }
   | { type: 'chose the other reading'; id: string }
+  | { type: 'chose the first reading'; id: string }
   | { type: 'name is right'; id: string; name: string }
   | { type: 'left out'; id: string }
   | { type: 'added line'; claim: Claim }
@@ -69,7 +72,7 @@ const isName = (name: string) => /^\p{Lu}/u.test(name) && !JOBS.test(name.trim()
 /** Names in the line that the worker has not looked at yet. */
 const unseen = (answer: Answer, names: string[]) => names.filter((name) => isName(name) && answer.line.includes(name) && !answer.seen.includes(name));
 
-const newAnswer = { step: 'waiting', second: 'reading', other: undefined, tookOther: false, names: [], seen: [], shown: '', corrected: [] } satisfies Partial<Answer>;
+const newAnswer = { step: 'waiting', second: 'reading', other: undefined, tookOther: false, keptFirst: false, names: [], seen: [], shown: '', corrected: [] } satisfies Partial<Answer>;
 
 export function change(statement: Statement, action: Change): Statement {
   if (action.type === 'answered') return { ...statement, answers: [...statement.answers, { ...action.answer, ...newAnswer }] };
@@ -89,7 +92,7 @@ function changeAnswer(answer: Answer, action: Exclude<Change, { type: 'answered'
       return { ...answer, ...newAnswer, line: action.line };
     case 'second reading': {
       // It may arrive after the worker signed the line again. Then it is about an old recording.
-      if (action.of !== answer.line || answer.tookOther) return answer;
+      if (action.of !== answer.line || answer.tookOther || answer.keptFirst) return answer;
       const other = { line: action.line, firstPart: action.firstPart, secondPart: action.secondPart };
       // A disagreement takes back an earlier yes: the worker said yes before anyone knew.
       // Words they corrected by hand are already settled in the comparison (lib/compare.ts).
@@ -102,14 +105,17 @@ function changeAnswer(answer: Answer, action: Exclude<Change, { type: 'answered'
     case 'signed back':
       return { ...answer, shown: action.line };
     case 'said yes':
-      if (answer.shown !== answer.line) return answer;
+      // While two readings differ, a yes could mean either. The worker picks one first.
+      if (answer.shown !== answer.line || answer.step === 'doubt') return answer;
       return { ...answer, step: 'yes', seen: [...answer.seen, ...(action.seen ?? [])], names: answer.names.filter((name) => !action.seen?.includes(name)) };
     case 'corrected': {
       const before = answer.corrected.find((one) => one.to === action.from);
       const corrected = [...answer.corrected.filter((one) => one !== before), { from: before?.from ?? action.from, to: action.to }];
       // A corrected line is a new line: it is signed back again and needs a new yes.
-      return { ...answer, line: action.line, step: 'waiting', second: answer.tookOther ? 'differs' : 'reading', seen: [...answer.seen, action.to], corrected: corrected.filter((one) => one.from !== one.to) };
+      return { ...answer, line: action.line, step: 'waiting', second: answer.tookOther || answer.keptFirst ? 'differs' : 'reading', seen: [...answer.seen, action.to], corrected: corrected.filter((one) => one.from !== one.to) };
     }
+    case 'chose the first reading':
+      return { ...answer, step: 'waiting', keptFirst: true };
     case 'chose the other reading':
       // The page goes on saying that the two readings differed. The line they gave up becomes the other one.
       return answer.other
