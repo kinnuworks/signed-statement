@@ -19,6 +19,7 @@ differ is true when:
 - one names a person, a time, a number, a "not", or a reason ("because", "I'm deaf, so") that is missing from the other.
 differ is false when the only differences are:
 - wording, word order, or 5 against five;
+- a unit said once in one and twice in the other: "five minutes, not twenty" and "5 minutes, not 20 minutes" are the same;
 - the tense: "sees" and "saw", "is" and "was" are the same here;
 - he, she or they;
 - how somebody stood, moved or called, when who did what stays the same.

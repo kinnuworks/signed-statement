@@ -300,11 +300,11 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => 
             </ul>
             <p>
               Your signing is read by Sign-Speak. By going on you accept their{' '}
-              <a href="https://www.sign-speak.com/eula" target="_blank" rel="noreferrer">
+              <a href="https://develop.sign-speak.com/eula" target="_blank" rel="noreferrer">
                 terms
               </a>{' '}
               and{' '}
-              <a href="https://www.sign-speak.com/privacy" target="_blank" rel="noreferrer">
+              <a href="https://develop.sign-speak.com/privacy" target="_blank" rel="noreferrer">
                 privacy policy
               </a>
               .
