@@ -18,7 +18,7 @@ type Props = { answer: Answer; video?: string; status: string; children?: React.
 export function AnswerCard({ answer, video, status, children }: Props) {
   return (
     <div className={`answer ${answer.step}`}>
-      {video && <video src={video} controls playsInline muted preload="metadata" aria-label={`Signed answer: ${answer.line}`} />}
+      {video ? <video src={video} controls playsInline muted preload="metadata" aria-label={`Signed answer: ${answer.line}`} /> : <div className="clip-loading" aria-hidden />}
       <div>
         {answer.step === 'yes' ? <p className="said">{answer.line}</p> : null}
         <p className="status">{status}</p>
