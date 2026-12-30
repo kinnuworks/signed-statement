@@ -6,6 +6,7 @@ const TITLES = {
   doubt: 'Two readings do not match, in ASL',
   'hand-over': 'What the link does, in ASL',
   home: 'What this is, in ASL',
+  witness: 'What this page asks you, in ASL',
 } as const;
 
 export const InAsl = ({ clip }: { clip: keyof typeof TITLES }) => <Clip className="in-asl" src={`/asl/${clip}.mp4`} auto label={TITLES[clip]} who="An avatar signs this page" />;
