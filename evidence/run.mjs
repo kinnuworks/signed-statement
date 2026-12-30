@@ -20,7 +20,7 @@ const API = 'https://api.sign-speak.com/v1';
 const AT_ONCE = 6;
 const POLL_MS = 2000; // 6 answers with 2 readings each stay well under 600 requests a minute
 const JOB_LIMIT_MS = 5 * 60_000;
-const READERS = { glance: 'iris.5.glance', gaze: 'iris.5.gaze' };
+const READERS = { view: 'iris.5.view', gaze: 'iris.5.gaze' };
 const AVATARS = ['v2-subject-2', 'v2-subject-3']; // taken in turn, so each signs half
 
 // Sentences from the prototype. They are not in the test set.
@@ -179,8 +179,8 @@ async function doAnswer(answer, avatar, compareReadings) {
     const failed = results.find((result) => result.status === 'rejected');
     if (failed) throw failed.reason;
   }
-  if (record.glance && record.gaze) {
-    await step('comparison', () => threeTimes(() => compareReadings(record.glance.text, record.gaze.text)));
+  if (record.view && record.gaze) {
+    await step('comparison', () => threeTimes(() => compareReadings(record.view.text, record.gaze.text)));
   }
   return record.errors;
 }

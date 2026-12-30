@@ -25,13 +25,13 @@ When the app reads a signed answer wrong, does it notice before the English can 
 - Split: none of these answers is used while building. Building uses the prototype's own sentences.
 
 ## Baseline
-- Whose: Sign-Speak's IRIS 5 Glance alone, taken as it comes, which is what an app gets with one reading. It never asks, so it catches none; the number that matters beside it is how many of its 60 readings have a wrong fact.
+- Whose: Sign-Speak's IRIS 5 View alone (changed from Glance on 31 Dec, before any run), taken as it comes, which is what an app gets with one reading. It never asks, so it catches none; the number that matters beside it is how many of its 60 readings have a wrong fact.
 
 ## Success rule
 Both thresholds in metrics 1 and 2 are met on the 60 answers, in one run, with no answer dropped. If a call to the API fails it is retried; an answer that still has no reading counts as not caught.
 
 ## Models and seeds
-- Models: IRIS 5 Glance for the first reading, IRIS 5 Gaze for the second, and an AI model that compares them. A different AI model marks each listed fact right or wrong without knowing which reading it sees or what the app decided. We read every verdict of "wrong" by hand, and every correction we make to a verdict is listed.
+- Models: IRIS 5 View for the first reading (changed from Glance on 31 Dec, before any run, because the app now uses View), IRIS 5 Gaze for the second, and an AI model that compares them. A different AI model marks each listed fact right or wrong without knowing which reading it sees or what the app decided. We read every verdict of "wrong" by hand, and every correction we make to a verdict is listed.
 - Seeds: none; temperature 0 where the model has one.
 
 ## How results are reported

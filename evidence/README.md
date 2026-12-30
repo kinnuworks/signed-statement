@@ -8,7 +8,7 @@ Signed Statement reads each signed answer with two IRIS 5 models and asks the wo
 
 - `answers.json`: 60 short answers to a warning at work. Each lists the facts a reading has to keep, 200 in all.
 - `warnings.json`: 20 warning letters with 46 accusations, copied word for word from each letter.
-- `run.mjs`: an avatar signs each answer, IRIS 5 Glance and IRIS 5 Gaze read the clip, and the app's own code in `lib/` compares the two readings and lists the accusations.
+- `run.mjs`: an avatar signs each answer, IRIS 5 View and IRIS 5 Gaze read the clip, and the app's own code in `lib/` compares the two readings and lists the accusations.
 - `score.mjs`: an AI model, different from the one in the app, marks each fact as kept, changed or missing. Changed and missing both count as wrong. The script then prints the three metrics and every miss.
 - `interval.py`: works out the 95% intervals.
 - `data/`: the readings, claims and marks. Clips are left out of git because they are large; `run.mjs` makes them again.
@@ -44,7 +44,7 @@ To correct a mark, open `data/verdicts.json`, set `hand` to `right` or `wrong`, 
 
 - No person signs here, Deaf or hearing. An avatar faces the camera and has no pauses or slips, so the results say nothing about how a real signer would be read.
 - We did not check that the avatar signed each sentence correctly. A wrong reading may start with the avatar.
-- Both models read a recorded clip. In the app, Glance reads live video, which can go worse on a slow line. The clips are also shrunk to 640 pixels wide at 30 frames a second before they are read.
+- Both models read a recorded clip. In the app, View reads live video, which can go worse on a slow line. The clips are also shrunk to 640 pixels wide at 30 frames a second before they are read.
 - When both models make the same mistake, the app has nothing to compare. Those answers are printed under "Wrong and not caught".
 - The app throws away any accusation that is not in the letter word for word, so "none invented" checks that this filter works. It does not measure the model behind it.
 - With 60 answers the intervals are wide, and the letters are tidier than a photo of a creased page.

@@ -22,11 +22,13 @@ const QUESTIONS = {
   more: 'Is there anything else you want to say about this?',
   again: 'Please tell me that part again.',
 } as const;
+const HELLO = 'Hello. I will sign what the paper says about you. Then you tell me what happened. You can stop at any time.';
 type Ask = keyof typeof QUESTIONS;
 
 type TurnState = 'watching' | 'signing' | 'reading';
 type Moment =
   | { at: 'before' }
+  | { at: 'hello' }
   | { at: 'choose' }
   | { at: 'asking'; claim: string; words: string }
   | { at: 'answering'; claim: string; words: string; hands: TurnState }
@@ -91,8 +93,12 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => 
         video.srcObject = await navigator.mediaDevices.getUserMedia({ video: { width: 640, height: 480, frameRate: 30 } });
         await video.play();
       }
-      await live.open(video);
-      setMoment({ at: 'choose' });
+      const call = await live.open(video);
+      // The hello is useful twice: it says how this works, and while the avatar signs it the line
+      // speeds up, so the first answer arrives sharp.
+      setMoment({ at: 'hello' });
+      await call.sign(HELLO).catch(() => undefined);
+      setMoment((now) => (now.at === 'hello' ? { at: 'choose' } : now));
     } catch (error) {
       const refused = (error as Error).name === 'NotAllowedError';
       setProblem(refused ? 'The camera is off for this page. Allow it in your browser, or open the example.' : (error as Error).message);
@@ -318,6 +324,7 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => 
             </p>
           )}
           {problem && <p role="alert">{problem}</p>}
+          {moment.at === 'hello' && <p className="words">{HELLO}</p>}
           {moment.at === 'asking' && <p className="words">{moment.words}</p>}
           {moment.at === 'answering' && (
             <>
@@ -352,7 +359,7 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => 
             <button onClick={() => leaveOut(inHand.id)}>Leave it out</button>
           </div>
         )}
-        {(moment.at === 'asking' || moment.at === 'answering') && <button onClick={stop}>Stop</button>}
+        {(moment.at === 'hello' || moment.at === 'asking' || moment.at === 'answering') && <button onClick={stop}>{moment.at === 'hello' ? 'Skip' : 'Stop'}</button>}
         {idle && statement.answers.length > 0 && (
           <div className="buttons">
             <button className={next ? '' : 'go'} disabled={!hand.ready} onClick={() => setHanding(true)}>

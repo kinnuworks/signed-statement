@@ -13,13 +13,14 @@ async function call(method: 'GET' | 'POST', path: string, body?: unknown, previe
   return json;
 }
 
-/** One live call that both reads the worker's signing (IRIS 5 Glance) and carries the avatar that signs back. */
+/** One live call that both reads the worker's signing (IRIS 5 View) and carries the avatar that signs back. */
 export function openSession() {
   const session = {
     session: {
       modalities: ['slr', 'slg'],
       slr: {
-        model: 'iris.5.glance',
+        // The best of the four on short answers, and still about two seconds after the last sign.
+        model: 'iris.5.view',
         fps: 30,
         interim: { model: 'iris.5.glimpse' },
         // Tells us when hands start and stop. We decide when to read, so a pause does not cut an answer in two.
@@ -32,7 +33,7 @@ export function openSession() {
   return call('POST', '/realtime/client_secrets', session, 'sign-activity-detection');
 }
 
-export type Reader = 'iris.5.gaze' | 'iris.5.glance';
+export type Reader = 'iris.5.gaze' | 'iris.5.view';
 
 /** Read a recorded answer. Gaze is the slower and stronger model. */
 export async function readRecording(clip: Buffer, mimeType: string, model: Reader = 'iris.5.gaze'): Promise<string> {

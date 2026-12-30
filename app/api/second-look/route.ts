@@ -21,7 +21,7 @@ export async function POST(request: Request) {
     const [first, second] =
       typeof live === 'string'
         ? [live, await readRecording(video, kind, 'iris.5.gaze')]
-        : await Promise.all([readRecording(video, kind, 'iris.5.gaze'), readRecording(video, kind, 'iris.5.glance')]);
+        : await Promise.all([readRecording(video, kind, 'iris.5.gaze'), readRecording(video, kind, 'iris.5.view')]);
     return Response.json({ first, second, ...(await compareReadings(first, second)) });
   } catch (error) {
     return failed('second look', error);

@@ -96,7 +96,7 @@ async function markAll(answers, records) {
   const verdicts = readIfThere(VERDICTS) ?? { marker: MARKER.model, readings: {} };
   const todo = [];
   for (const answer of answers) {
-    for (const reader of ['glance', 'gaze']) {
+    for (const reader of ['view', 'gaze']) {
       const text = records[answer.id]?.[reader]?.text;
       if (text === undefined) continue; // no reading, so there is nothing to mark
       const saved = verdicts.readings[answer.id]?.[reader];
@@ -149,7 +149,7 @@ function share(k, n) {
  */
 function countAnswers(answers, records, verdicts, judge) {
   const rows = answers.map((answer) => {
-    const facts = verdicts.readings[answer.id]?.glance?.facts;
+    const facts = verdicts.readings[answer.id]?.view?.facts;
     const record = records[answer.id];
     const compared = record?.comparison;
     const wrong = !facts || facts.some((fact) => judge(fact) === 'wrong');
@@ -164,7 +164,7 @@ function countAnswers(answers, records, verdicts, judge) {
 function describe({ answer, record, facts, compared }) {
   const lines = [
     `  ${answer.id}  signed: ${answer.text}`,
-    `       Glance: ${record?.glance?.text ?? '(no reading)'}`,
+    `       View: ${record?.view?.text ?? '(no reading)'}`,
     `       Gaze:   ${record?.gaze?.text ?? '(no reading)'}`,
   ];
   for (const fact of facts?.filter((one) => byHand(one) === 'wrong') ?? []) {
@@ -218,11 +218,11 @@ function reportAnswers(answers, records, verdicts) {
   );
   const corrected = facts.filter((fact) => fact.hand && fact.hand !== byModel(fact));
 
-  heading('Baseline: the first reading (IRIS 5 Glance) taken as it comes');
+  heading('Baseline: the first reading (IRIS 5 View) taken as it comes');
   console.log(`Readings with a wrong fact: ${share(final.wrong.length, answers.length)}`);
   console.log('It never asks, so it catches none of them.');
   for (const kind of ['who', 'when', 'number', 'place', 'not', 'what']) {
-    const ofKind = facts.filter((fact) => fact.reader === 'glance' && fact.kind === kind);
+    const ofKind = facts.filter((fact) => fact.reader === 'view' && fact.kind === kind);
     if (ofKind.length) console.log(`  ${kind.padEnd(7)} ${ofKind.filter((fact) => byHand(fact) === 'wrong').length} wrong of ${ofKind.length} facts`);
   }
 
@@ -281,7 +281,7 @@ function reportWarnings(warnings) {
 function reportGaps(answers, records, warnings) {
   const gaps = [];
   for (const { id } of answers) {
-    for (const part of ['glance', 'gaze', 'comparison']) if (!records[id]?.[part]) gaps.push(`${id} ${part}`);
+    for (const part of ['view', 'gaze', 'comparison']) if (!records[id]?.[part]) gaps.push(`${id} ${part}`);
   }
   for (const { id } of warnings) if (!existsSync(`${DATA}claims/${id}.json`)) gaps.push(`${id} claims`);
   if (gaps.length) {

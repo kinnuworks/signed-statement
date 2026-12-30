@@ -12,10 +12,17 @@ export type Comparison = {
   names: string[];
 };
 
-const INSTRUCTIONS = `Two readings, a and b, of the same signed answer. It will go into a written statement about something at work.
-differ is true when a reader would believe different facts: another person, action, place, day, time, length or number; or one says it happened and the other says it did not; or one leaves out a person, a time, a number or a "not" that the other has.
-differ is false when only the wording, the word order, the tense, or he/she/they changes, or when one is just less detailed about what somebody was doing.
-a_part and b_part: the words that disagree, copied exactly from each reading, or "" when that reading has nothing there.
+const INSTRUCTIONS = `Two readings, a and b, of the same signed answer. It will go into a written statement about something at work. Decide whether a manager who read only a would believe different facts from one who read only b.
+differ is true when:
+- a person, action, thing, place, day, time, length or number is different;
+- one says it happened and the other says it did not;
+- one names a person, a time, a number, a "not", or a reason ("because", "I'm deaf, so") that is missing from the other.
+differ is false when the only differences are:
+- wording, word order, or 5 against five;
+- the tense: "sees" and "saw", "is" and "was" are the same here;
+- he, she or they;
+- how somebody stood, moved or called, when who did what stays the same.
+a_part and b_part: the words that disagree, copied exactly from each reading, or "" when that reading has nothing there. Both are "" when differ is false.
 names: every person's name that appears in a or b, copied exactly. Not job titles.`;
 
 type Answer = { why: string; a_part: string; b_part: string; differ: boolean; names: string[] };
@@ -30,10 +37,13 @@ export async function compareReadings(first: string, second: string): Promise<Co
     JSON.stringify({ a, b }),
     shape({ why: text, a_part: text, b_part: text, differ: yesNo, names: list(text) }),
   );
+  const firstPart = a.includes(answer.a_part) ? answer.a_part : '';
+  const secondPart = b.includes(answer.b_part) ? answer.b_part : '';
   return {
-    differ: answer.differ,
-    firstPart: a.includes(answer.a_part) ? answer.a_part : '',
-    secondPart: b.includes(answer.b_part) ? answer.b_part : '',
+    // A difference nobody can point to is not one the worker can settle.
+    differ: answer.differ && Boolean(firstPart || secondPart),
+    firstPart,
+    secondPart,
     names: [...new Set(answer.names)].filter((name) => name && (a.includes(name) || b.includes(name))),
   };
 }
