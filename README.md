@@ -62,7 +62,7 @@ We have changed the comparison and the letter reader since. Today's code on the 
 | Right readings it questions anyway | 3 of 10 (30%, 11 to 60) | 25%, **missed** |
 | Accusations found in 20 warning letters | 45 of 46 (98%, 89 to 100) | 95%, met |
 
-So a wrong line came with no warning at all in 20 of the 60 answers here, and in 5 of the 40 framed recordings below. A second model is not enough, and the app does not rely on it. That is why every line is signed back and waits for the worker's own yes, and why days, numbers and names are shown large: they were wrong most. The marking is strict (a missing detail counts as wrong), the signer was an avatar, and an avatar's own mistakes are in these numbers.
+So a wrong line came with no warning at all in 20 of the 60 answers here, in 17 of the 60 public recordings below, and in 5 of the 40 framed ones. A second model is not enough, and the app does not rely on it. That is why every line is signed back and waits for the worker's own yes, and why days, numbers and names are shown large: they were wrong most. The marking is strict (a missing detail counts as wrong), the signer was an avatar, and an avatar's own mistakes are in these numbers.
 
 ### And when people sign?
 
