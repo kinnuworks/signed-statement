@@ -537,6 +537,13 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
           </section>
         )}
         {idle && <p className="words">{!statement.answers.length ? 'Press “Answer this” under a line of the warning.' : !hand.ready ? hand.why : next ? 'Answer the next line, or hand it over as it is.' : 'Every line has your answer.'}</p>}
+        {line.at === 'lost' && moment.at === 'choose' && hand.ready && (
+          <div className="buttons">
+            <button className="go" onClick={() => setHanding(true)}>
+              Hand it over
+            </button>
+          </div>
+        )}
         {idle && statement.answers.length > 0 && (
           <div className="buttons">
             <button className={next ? '' : 'go'} disabled={!hand.ready} onClick={() => setHanding(true)}>
