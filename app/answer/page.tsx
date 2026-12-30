@@ -5,5 +5,11 @@ import { Studio } from '@/components/studio';
 
 export default function AnswerPage() {
   const [brought, setBrought] = useState<Brought | null>(null);
-  return brought ? <Studio brought={brought} onLeave={() => setBrought(null)} /> : <Start onPaper={setBrought} />;
+  const [before, setBefore] = useState<{ words: string; worker: string }>();
+  if (!brought) return <Start onPaper={setBrought} before={before} />;
+  const leave = (words?: string) => {
+    setBefore(words ? { words, worker: brought.worker } : undefined);
+    setBrought(null);
+  };
+  return <Studio brought={brought} onLeave={leave} />;
 }

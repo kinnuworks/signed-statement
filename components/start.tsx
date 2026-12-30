@@ -6,9 +6,9 @@ import { EXAMPLE } from '@/lib/example';
 
 export type Brought = { worker: string; paper: string; claims: Claim[]; example: boolean };
 
-export function Start({ onPaper }: { onPaper: (paper: Brought) => void }) {
-  const [words, setWords] = useState('');
-  const [worker, setWorker] = useState('');
+export function Start({ onPaper, before }: { onPaper: (paper: Brought) => void; before?: { words: string; worker: string } }) {
+  const [words, setWords] = useState(before?.words ?? '');
+  const [worker, setWorker] = useState(before?.worker ?? '');
   const [busy, setBusy] = useState(false);
   const [problem, setProblem] = useState('');
 
@@ -45,11 +45,10 @@ export function Start({ onPaper }: { onPaper: (paper: Brought) => void }) {
         <input value={worker} autoComplete="name" onChange={(event) => setWorker(event.target.value)} />
       </label>
       <label className="button">
-        Take a photo of the paper
+        Photo of the paper
         <input
           type="file"
           accept="image/*"
-          capture="environment"
           disabled={busy}
           onChange={async (event) => {
             const file = event.target.files?.[0];

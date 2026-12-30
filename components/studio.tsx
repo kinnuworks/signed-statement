@@ -30,6 +30,7 @@ type Moment =
   | { at: 'before' }
   | { at: 'hello' }
   | { at: 'choose' }
+  | { at: 'reading out'; claim: string; words: string }
   | { at: 'asking'; claim: string; words: string }
   | { at: 'answering'; claim: string; words: string; hands: TurnState }
   | { at: 'slow line'; claim: string }
@@ -42,7 +43,7 @@ const TURN_WORDS: Record<TurnState, string> = {
   reading: 'Reading…',
 };
 
-export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => void }) {
+export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words?: string) => void }) {
   const [statement, dispatch] = useReducer(change, null, (): Statement => ({ ...brought, answers: [], date: new Date().toISOString().slice(0, 10) }));
   const [moment, setMoment] = useState<Moment>({ at: 'before' });
   const [problem, setProblem] = useState('');
@@ -51,6 +52,8 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => 
   const source = useRef<HTMLVideoElement>(null);
   const turn = useRef<Turn | null>(null);
   const clips = useRef(new Map<string, Blob>());
+  /** In the example only: the English each clip was made from, so a visitor who does not sign can check the reading. */
+  const [scripts, setScripts] = useState<Record<string, string>>({});
   const [videos, setVideos] = useState<Record<string, string>>({});
   /** Each new action makes older ones stale, so a slow answer never jumps in over a newer one. */
   const run = useRef(0);
@@ -86,7 +89,7 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => 
     try {
       const video = source.current!;
       if (statement.example) {
-        video.src = EXAMPLE.clips[0].first;
+        video.src = EXAMPLE.clips[0].first.video;
         await video.play();
         video.loop = true;
       } else {
@@ -113,6 +116,18 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => 
       if (fresh()) await listen(call, fresh, claim, QUESTIONS[question], words);
     });
 
+  /** The whole paper in ASL, line by line, before any question is asked. */
+  const readOut = () =>
+    go(async (call, fresh) => {
+      for (const claim of statement.claims) {
+        const words = `Your boss says ${claim.toYou.replace(/[.\s]+$/, '')}.`;
+        setMoment({ at: 'reading out', claim: claim.id, words });
+        await call.sign(words);
+        if (!fresh()) return;
+      }
+      setMoment({ at: 'choose' });
+    });
+
   const signAgain = (answer: Answer) =>
     go(async (call, fresh) => {
       setMoment({ at: 'asking', claim: answer.claimId, words: QUESTIONS.again });
@@ -122,10 +137,9 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => 
 
   async function listen(call: LiveCall, fresh: () => boolean, claim: Claim, question: string, words: string, again?: string) {
     const mine = (turn.current = call.turn((hands) => fresh() && setMoment({ at: 'answering', claim: claim.id, words, hands })));
-    if (statement.example) {
-      const clip = sample(claim);
-      void playSample(clip ? (again ? clip.again : clip.first) : EXAMPLE.clips[0].first, mine);
-    }
+    const clip = sample(claim) ?? EXAMPLE.clips[0];
+    const played = again ? clip.again : clip.first;
+    if (statement.example) void playSample(played.video, mine);
     const reading = await mine.reading;
     if (!fresh()) return;
     const id = again ?? crypto.randomUUID().slice(0, 8);
@@ -141,6 +155,7 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => 
     }
     if (!line) throw new Error('No signing was read. Check the light and that both hands are in the picture, then try again.');
     clips.current.set(id, reading.clip);
+    if (statement.example) setScripts((all) => ({ ...all, [id]: played.signs }));
     setVideos((all) => ({ ...all, [id]: URL.createObjectURL(reading.clip) }));
     if (again) dispatch({ type: 'signed again', id, line });
     else dispatch({ type: 'answered', answer: { id, claimId: claim.id, question, line } });
@@ -183,6 +198,8 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => 
   async function signBack(call: LiveCall, fresh: () => boolean, id: string, line: string) {
     setMoment({ at: 'signing back', answer: id });
     await call.sign(line);
+    if (!fresh()) return;
+    await call.sign('Is that what you said?');
     if (fresh()) await hearVerdict(call, fresh, id, false);
   }
 
@@ -227,7 +244,7 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => 
     });
 
   const inHand = moment.at === 'signing back' || moment.at === 'deciding' ? statement.answers.find((answer) => answer.id === moment.answer) : undefined;
-  const nowClaim = moment.at === 'asking' || moment.at === 'answering' || moment.at === 'slow line' ? moment.claim : inHand?.claimId;
+  const nowClaim = 'claim' in moment ? moment.claim : inHand?.claimId;
   const idle = moment.at === 'choose' && live.state.at === 'open';
   const next = statement.claims.find((claim) => !answersTo(statement, claim.id).length);
   const hand = readyToHand(statement);
@@ -241,8 +258,8 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => 
           <AnswerCard key={answer.id} answer={answer} video={videos[answer.id]} status={statusOf(answer)}>
             {answer.step === 'doubt' && answer.other && (
               <div className="doubt">
-                <p>Two readings of your video do not match. Which did you say?</p>
-                <button disabled={!idle} onClick={() => sayYes(answer.id)}>
+                <p>Two readings of your video do not match. Press one to see it signed.</p>
+                <button disabled={!idle} onClick={() => go((call, fresh) => signBack(call, fresh, answer.id, answer.line))}>
                   <Marked line={answer.line} part={answer.other.firstPart} />
                 </button>
                 <button disabled={!idle} onClick={() => useOther(answer)}>
@@ -312,7 +329,8 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => 
             <button className="go" disabled={live.state.at === 'opening'} onClick={begin}>
               {statement.example ? 'Start the example' : 'Turn on my camera'}
             </button>
-            <button onClick={onLeave}>Use another paper</button>
+            {!statement.example && <button onClick={() => onLeave(statement.paper)}>Some words are wrong</button>}
+            <button onClick={() => onLeave()}>Use another paper</button>
           </section>
         )}
 
@@ -325,7 +343,7 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => 
           )}
           {problem && <p role="alert">{problem}</p>}
           {moment.at === 'hello' && <p className="words">{HELLO}</p>}
-          {moment.at === 'asking' && <p className="words">{moment.words}</p>}
+          {(moment.at === 'asking' || moment.at === 'reading out') && <p className="words">{moment.words}</p>}
           {moment.at === 'answering' && (
             <>
               <p className="words">{moment.words}</p>
@@ -337,6 +355,11 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => 
             <>
               <h2>Is this what you said?</h2>
               <p className="words">{inHand.line}</p>
+              {scripts[inHand.id] && (
+                <p className="script">
+                  If you do not sign: the avatar was given this to sign as {statement.worker.split(' ')[0]}: “{scripts[inHand.id]}” Press No if the reading above got it wrong.
+                </p>
+              )}
             </>
           )}
           {moment.at === 'deciding' && moment.hands !== 'off' && (
@@ -359,7 +382,12 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: () => 
             <button onClick={() => leaveOut(inHand.id)}>Leave it out</button>
           </div>
         )}
-        {(moment.at === 'hello' || moment.at === 'asking' || moment.at === 'answering') && <button onClick={stop}>{moment.at === 'hello' ? 'Skip' : 'Stop'}</button>}
+        {(moment.at === 'hello' || moment.at === 'reading out' || moment.at === 'asking' || moment.at === 'answering') && <button onClick={stop}>{moment.at === 'hello' ? 'Skip' : 'Stop'}</button>}
+        {idle && !statement.answers.length && (
+          <div className="buttons">
+            <button onClick={readOut}>Sign the whole warning to me</button>
+          </div>
+        )}
         {idle && statement.answers.length > 0 && (
           <div className="buttons">
             <button className={next ? '' : 'go'} disabled={!hand.ready} onClick={() => setHanding(true)}>

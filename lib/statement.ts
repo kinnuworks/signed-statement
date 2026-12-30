@@ -49,6 +49,10 @@ export type Change =
   | { type: 'checked names'; id: string; spelling: Record<string, string> }
   | { type: 'left out'; id: string };
 
+/** "Boss" is not a name to spell, even when a model lists it as one. */
+const JOBS = /^(the |my )?(boss|manager|supervisor|co-?worker|colleague|steward|lawyer|owner|security|hr|human resources)$/i;
+const isName = (name: string) => /^\p{Lu}/u.test(name) && !JOBS.test(name.trim());
+
 const newAnswer = { step: 'waiting', second: 'reading', other: undefined, names: [], namesChecked: false, respelled: [] } satisfies Partial<Answer>;
 
 export function change(statement: Statement, action: Change): Statement {
@@ -69,8 +73,8 @@ function changeAnswer(answer: Answer, action: Exclude<Change, { type: 'answered'
       if (action.of !== answer.line) return answer;
       const other = { line: action.line, firstPart: action.firstPart, secondPart: action.secondPart };
       // A disagreement takes back an earlier yes: the worker said yes before anyone knew.
-      if (action.differ) return { ...answer, step: 'doubt', second: 'differs', other, names: action.names };
-      return { ...answer, second: 'agrees', other, names: action.names };
+      if (action.differ) return { ...answer, step: 'doubt', second: 'differs', other, names: action.names.filter(isName) };
+      return { ...answer, second: 'agrees', other, names: action.names.filter(isName) };
     }
     case 'second reading failed':
       return action.of === answer.line ? { ...answer, second: 'failed' } : answer;

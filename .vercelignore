@@ -1,0 +1,10 @@
+# Send only the app.
+/*
+!/app
+!/components
+!/lib
+!/public
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/next.config.ts
