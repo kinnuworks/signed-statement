@@ -6,7 +6,7 @@ const LONGEST = 6_000;
 
 /** The warning as pasted text, or as a photo of the paper. */
 export async function POST(request: Request) {
-  if (tooMany(request, 'paper', 20, 60)) return slowDown();
+  if (tooMany(request, 'paper', 60, 60)) return slowDown();
   try {
     const form = await request.formData();
     const photo = form.get('photo');

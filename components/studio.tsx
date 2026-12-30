@@ -372,7 +372,7 @@ export function Studio({ brought, onLeave }: { brought: Brought; onLeave: (words
           </div>
         )}
       </aside>
-      {handing && <HandOver statement={statement} clips={clips.current} onClose={() => setHanding(false)} />}
+      {handing && <HandOver statement={statement} clips={clips.current} onSent={() => live.close()} onClose={() => setHanding(false)} />}
     </main>
   );
 }

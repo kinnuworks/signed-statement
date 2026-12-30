@@ -4,7 +4,7 @@ import { handOver, takeBack, type Kept } from '@/lib/hand-over';
 import type { Statement } from '@/lib/statement';
 
 /** The last step is always the worker's own: make the link, open it, send it themselves. */
-export function HandOver({ statement, clips, onClose }: { statement: Statement; clips: Map<string, Blob>; onClose: () => void }) {
+export function HandOver({ statement, clips, onSent, onClose }: { statement: Statement; clips: Map<string, Blob>; onSent: () => void; onClose: () => void }) {
   const [kept, setKept] = useState<Kept | null>(null);
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState('');
@@ -17,6 +17,7 @@ export function HandOver({ statement, clips, onClose }: { statement: Statement; 
       const made = await handOver(statement, clips);
       localStorage.setItem(`mine:${made.id}`, made.owner);
       setKept(made);
+      onSent();
     } catch (error) {
       setNote((error as Error).message);
     }
