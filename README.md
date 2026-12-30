@@ -1,6 +1,6 @@
 # Signed Statement
 
-**Answer a written warning at work in ASL.** Live: https://signed-statement.vercel.app (press "See the example"; it needs no camera and no account)
+**Answer a written warning at work in ASL.** Live: https://signed-statement.vercel.app (press "See the example". An avatar signs for the worker and IRIS 5 reads it live, so you need no camera and no account)
 
 A write-up at work is on paper, in English, in the boss's words. A Deaf worker who signs has an answer to it, and the page has no place for that answer.
 
