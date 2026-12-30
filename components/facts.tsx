@@ -11,7 +11,7 @@ export function Facts({ line, claim, onOpen, onFix }: Props) {
   const facts = findFacts(line);
   return (
     <div className="facts">
-      {facts.length > 0 && <h3>Tap one if it is wrong</h3>}
+      {facts.length > 0 && <h3>Is a word wrong? Tap it.</h3>}
       <ul>
         {facts.map((fact) => {
           const paper = paperSays(fact, claim);

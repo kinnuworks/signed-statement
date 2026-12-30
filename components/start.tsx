@@ -37,10 +37,14 @@ export function Start({ onPaper, before }: { onPaper: (paper: Brought) => void; 
   return (
     <main className="start">
       <h1>Bring the warning</h1>
-      <button className="go" disabled={busy} onClick={() => onPaper(THE_EXAMPLE)}>
-        Open the example
-      </button>
-      <p>An example case we wrote. Sign-Speak’s avatar signs for the worker, live, so you can try it with no camera.</p>
+      <section className="panel">
+        <h2>Try it with ours</h2>
+        <p>An example case we wrote. Sign-Speak’s avatar signs for the worker, live, so you can try it with no camera.</p>
+        <button className="go" disabled={busy} onClick={() => onPaper(THE_EXAMPLE)}>
+          Open the example
+        </button>
+      </section>
+      <section className="panel">
       <h2>Or use your own</h2>
       <p className="small">An AI model run by Nebius or Groq reads the paper. We keep nothing until you hand the page over.</p>
       <label>
@@ -71,6 +75,7 @@ export function Start({ onPaper, before }: { onPaper: (paper: Brought) => void; 
       </button>
       {busy && <p role="status">Reading the paper…</p>}
       {problem && <p role="alert">{problem}</p>}
+      </section>
     </main>
   );
 }

@@ -287,6 +287,12 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
   const idle = moment.at === 'choose' && line.at === 'open';
   const next = statement.claims.find((claim) => !answersTo(statement, claim.id).length);
   const hand = readyToHand(statement);
+  const first = statement.worker.split(' ')[0];
+  const signer = statement.example ? `${first}, played by an avatar` : first || 'You';
+  /** One person at a time fills the picture: whoever is signing now. */
+  const inView = moment.at === 'answering' ? 'worker' : moment.at === 'deciding' && moment.hands !== 'off' ? 'both' : 'avatar';
+  const whoSigns =
+    inView === 'worker' ? (statement.example ? signer : 'You, signing') : inView === 'both' ? 'The avatar, and you' : inHand ? (statement.example ? `The avatar signs ${first}’s answer back` : 'The avatar signs your answer back') : moment.at === 'witness' && moment.name ? `The avatar signs what ${moment.name} says` : 'The avatar signs to you';
 
   const side = (claim: Claim) => {
     const answers = answersTo(statement, claim.id);
@@ -294,7 +300,7 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
       <>
         {!answers.length && <p className="none">No statement taken.</p>}
         {answers.map((answer) => (
-          <AnswerCard key={answer.id} answer={answer} video={videos[answer.id]} status={statusOf(answer)}>
+          <AnswerCard key={answer.id} answer={answer} video={videos[answer.id]} who={signer} status={statusOf(answer)}>
             {answer.step === 'doubt' && answer.other && (
               <div className="doubt">
                 <InAsl clip="doubt" />
@@ -321,12 +327,12 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
             {idle && answer.step === 'waiting' && (
               <button onClick={() => go((call, fresh) => signBack(call, fresh, answer.id, answer.line))}>Show me what it says</button>
             )}
-            {idle && answer.step === 'yes' && <button onClick={() => leaveOut(answer.id)}>Remove</button>}
+            {idle && answer.step === 'yes' && <button className="quiet" onClick={() => leaveOut(answer.id)}>Remove</button>}
           </AnswerCard>
         ))}
         {witnessesTo(statement, claim.id).map((witness) => (
           <WitnessCard key={witness.id} witness={witness} video={videos[witness.id]}>
-            {idle && <button onClick={() => dispatch({ type: 'removed witness', id: witness.id })}>Remove</button>}
+            {idle && <button className="quiet" onClick={() => dispatch({ type: 'removed witness', id: witness.id })}>Remove</button>}
           </WitnessCard>
         ))}
         {idle && (
@@ -342,11 +348,16 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
                     Ask {name} what they saw
                   </button>
                 ))}
-                {!people(answers).length && !witnessesTo(statement, claim.id).length && (
-                  <button onClick={() => setMoment({ at: 'witness', claim: claim.id, name: '' })}>Ask somebody who was there</button>
-                )}
-                <button onClick={() => ask(claim, 'seen')}>{QUESTIONS.seen}</button>
-                <button onClick={() => ask(claim, 'more')}>Say more</button>
+                <details className="more">
+                  <summary>Add to this answer</summary>
+                  <div className="buttons">
+                    <button onClick={() => ask(claim, 'more')}>Say more</button>
+                    <button onClick={() => ask(claim, 'seen')}>{QUESTIONS.seen}</button>
+                    {!people(answers).length && !witnessesTo(statement, claim.id).length && (
+                      <button onClick={() => setMoment({ at: 'witness', claim: claim.id, name: '' })}>Ask somebody who was there</button>
+                    )}
+                  </div>
+                </details>
               </>
             )}
           </div>
@@ -356,25 +367,34 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
   };
 
   return (
-    <main className="studio">
+    <main className="studio" data-at={moment.at}>
       <Paper paper={statement.paper} claims={statement.claims} now={nowClaim} side={side} onPick={picking && idle ? addLine : undefined} />
       <aside className="room">
-        <div className="signer" hidden={moment.at === 'before' || line.at === 'closed'}>
-          <video ref={live.avatar} autoPlay playsInline muted aria-label="The avatar that signs to you" />
-          <canvas ref={live.picture} className={statement.example && !(moment.at === 'answering' && moment.hands === 'signing') ? 'resting' : ''} aria-label={statement.example ? 'The example signer' : 'You'} />
-          <video ref={source} playsInline muted hidden />
-        </div>
+        <figure className={`signer ${inView}`} hidden={moment.at === 'before' || line.at === 'closed'}>
+          <div className="stage">
+            <video ref={live.avatar} autoPlay playsInline muted aria-label="The avatar that signs to you" />
+            <canvas ref={live.picture} aria-label={statement.example ? 'The example signer' : 'You'} />
+            <video ref={source} playsInline muted hidden />
+          </div>
+          <figcaption>{whoSigns}</figcaption>
+        </figure>
 
         {moment.at === 'before' && (
           <section className="before">
-            <h2>Before you answer</h2>
-            <InAsl clip="before" />
+            <h2>{line.at === 'opening' ? 'Watch this while the call opens' : 'Before you answer'}</h2>
+            <InAsl key={line.at} clip="before" />
+            {line.at === 'opening' && (
+              <p className="opening" role="status">
+                {line.place ? `Waiting for a free line. You are number ${line.place}.` : 'Opening the live call. It usually takes 17 to 25 seconds.'}
+              </p>
+            )}
             <ul>
               <li>What you say here can also be used against you. If you can, show the warning to a union steward or a lawyer first.</li>
               <li>You can stop at any time. Nothing is shared until you hand it over yourself.</li>
               {!statement.example && <li>Until then it is kept in this browser for 14 days, so you can come back. On a shared computer, delete it when you leave.</li>}
               <li>This does not replace an interpreter. The page you make asks for one.</li>
             </ul>
+            <div className="agree">
             <p>
               Your signing is read by Sign-Speak. By going on you accept their{' '}
               <a href="https://develop.sign-speak.com/eula" target="_blank" rel="noreferrer">
@@ -386,16 +406,21 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
               </a>
               .
             </p>
-            <button className="go" disabled={line.at === 'opening'} onClick={begin}>
-              {statement.example ? 'Start the example' : 'Turn on my camera'}
-            </button>
-            {!statement.example && <button onClick={() => onLeave(statement.paper)}>Some words are wrong</button>}
-            <button onClick={() => onLeave()}>Use another paper</button>
+            <div className="buttons">
+              <button className="go" disabled={line.at === 'opening'} onClick={begin}>
+                {statement.example ? 'Start the example' : 'Turn on my camera'}
+              </button>
+              {!statement.example && <button onClick={() => onLeave(statement.paper)}>Fix the words</button>}
+              <button className="quiet" onClick={() => onLeave()}>
+                Use another paper
+              </button>
+            </div>
+            </div>
           </section>
         )}
 
         <div aria-live="polite" className="now">
-          {line.at === 'opening' && <p>{line.place ? `Waiting for a free line. You are number ${line.place}.` : 'Opening the live call…'}</p>}
+          {line.at === 'opening' && moment.at !== 'before' && <p>{line.place ? `Waiting for a free line. You are number ${line.place}.` : 'Opening the live call…'}</p>}
           {line.at === 'lost' && (
             <p role="alert">
               {line.why} <button onClick={begin}>Connect again</button>
@@ -407,32 +432,13 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
           {moment.at === 'answering' && (
             <>
               <p className="words">{moment.words}</p>
-              <p className={`hands ${moment.hands}`}>{statement.example && moment.hands !== 'reading' ? `${statement.worker.split(' ')[0]} is answering…` : TURN_WORDS[moment.hands]}</p>
+              <p className={`hands ${moment.hands}`}>{statement.example && moment.hands !== 'reading' ? `${first} is answering…` : TURN_WORDS[moment.hands]}</p>
             </>
           )}
           {inHand && (
             <>
               <h2>Is this what you said?</h2>
               <p className="words">{inHand.line}</p>
-              <Facts
-                key={inHand.line}
-                line={inHand.line}
-                claim={claimOf(inHand.claimId).text}
-                onOpen={() => {
-                  // Stop signing and listening while they fix it; nothing they do now is a yes or a no.
-                  run.current += 1;
-                  turn.current?.cancel();
-                  turn.current = null;
-                  live.call.current?.hush();
-                  setMoment({ at: 'deciding', answer: inHand.id, hands: 'off', unclear: false });
-                }}
-                onFix={(line, from, to) => correct(inHand, line, from, to)}
-              />
-              {scripts[inHand.id] && (
-                <p className="script">
-                  If you do not sign: the avatar was given this to sign as {statement.worker.split(' ')[0]}: “{scripts[inHand.id]}” Press No if the reading above got it wrong.
-                </p>
-              )}
             </>
           )}
           {moment.at === 'deciding' && moment.hands !== 'off' && (
@@ -465,21 +471,45 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
           </div>
         )}
         {inHand && (
-          <div className="buttons">
-            {moment.at === 'deciding' && !wasShown ? (
-              <button className="go" onClick={() => go((call, fresh) => signBack(call, fresh, inHand.id, inHand.line))}>
-                Sign it back to me
-              </button>
-            ) : (
-              <button className="go" disabled={!wasShown} onClick={() => sayYes(inHand.id)}>
-                {wasShown ? 'Yes, put it on the page' : 'Watch it signed first'}
-              </button>
+          <>
+            <div className="verdict">
+              {moment.at === 'deciding' && !wasShown ? (
+                <button onClick={() => go((call, fresh) => signBack(call, fresh, inHand.id, inHand.line))}>Sign it back to me</button>
+              ) : (
+                <button disabled={!wasShown} onClick={() => sayYes(inHand.id)}>
+                  {wasShown ? 'Yes, put it on the page' : 'Watch it signed first'}
+                </button>
+              )}
+              <button onClick={() => sayNo(inHand.id)}>No, let me sign it again</button>
+            </div>
+            <Facts
+              key={inHand.line}
+              line={inHand.line}
+              claim={claimOf(inHand.claimId).text}
+              onOpen={() => {
+                // Stop signing and listening while they fix it; nothing they do now is a yes or a no.
+                run.current += 1;
+                turn.current?.cancel();
+                turn.current = null;
+                live.call.current?.hush();
+                setMoment({ at: 'deciding', answer: inHand.id, hands: 'off', unclear: false });
+              }}
+              onFix={(line, from, to) => correct(inHand, line, from, to)}
+            />
+            {scripts[inHand.id] && (
+              <details className="script">
+                <summary>You do not sign? Check the reading</summary>
+                <p>
+                  The avatar was given this to sign as {first}: “{scripts[inHand.id]}” Press No if the reading above got it wrong.
+                </p>
+              </details>
             )}
-            <button onClick={() => sayNo(inHand.id)}>No, let me sign it again</button>
-            <button onClick={() => leaveOut(inHand.id)}>Leave it out</button>
-          </div>
+            <button className="quiet" onClick={() => leaveOut(inHand.id)}>
+              Leave it out
+            </button>
+          </>
         )}
-        {(moment.at === 'hello' || moment.at === 'reading out' || moment.at === 'asking' || moment.at === 'answering') && <button onClick={stop}>{moment.at === 'hello' ? 'Skip' : 'Stop'}</button>}
+        {(moment.at === 'hello' || moment.at === 'reading out' || moment.at === 'asking' || moment.at === 'answering') && <button className="stop" onClick={stop}>{moment.at === 'hello' ? 'Skip' : 'Stop'}</button>}
         {line.at === 'closed' && moment.at === 'choose' && (
           <section className="sent">
             <h2>{kept ? 'Your statement is ready' : 'The live call is closed'}</h2>
@@ -493,20 +523,20 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
             </div>
           </section>
         )}
-        {idle && (
-          <div className="buttons">
-            {!statement.answers.length && <button onClick={readOut}>Sign the whole warning to me</button>}
-            <button aria-pressed={picking} onClick={() => setPicking(!picking)}>
-              {picking ? 'Press the line you want to answer' : 'Answer another line'}
-            </button>
-          </div>
-        )}
+        {idle && <p className="words">{!statement.answers.length ? 'Press “Answer this” under a line of the warning.' : !hand.ready ? hand.why : next ? 'Answer the next line, or hand it over as it is.' : 'Every line has your answer.'}</p>}
         {idle && statement.answers.length > 0 && (
           <div className="buttons">
             <button className={next ? '' : 'go'} disabled={!hand.ready} onClick={() => setHanding(true)}>
               Hand it over
             </button>
-            {!hand.ready && <p>{hand.why}</p>}
+          </div>
+        )}
+        {idle && (
+          <div className="buttons picking">
+            {!statement.answers.length && <button onClick={readOut}>Sign the whole warning to me</button>}
+            <button className="quiet" aria-pressed={picking} onClick={() => setPicking(!picking)}>
+              {picking ? 'Press the line you want to answer' : 'Answer a line that has no box'}
+            </button>
           </div>
         )}
       </aside>

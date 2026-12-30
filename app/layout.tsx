@@ -1,5 +1,10 @@
 import type { Metadata, Viewport } from 'next';
+import { Courier_Prime, Libre_Caslon_Condensed } from 'next/font/google';
+import Link from 'next/link';
 import './globals.css';
+
+const display = Libre_Caslon_Condensed({ subsets: ['latin'], variable: '--f-display' });
+const typed = Courier_Prime({ subsets: ['latin'], weight: ['400', '700'], variable: '--f-typed' });
 
 export const metadata: Metadata = {
   title: 'Signed Statement',
@@ -10,8 +15,14 @@ export const viewport: Viewport = { width: 'device-width', initialScale: 1 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
-      <body>{children}</body>
+    <html lang="en" className={`${display.variable} ${typed.variable}`}>
+      <body>
+        <header className="bar">
+          <Link href="/">Signed Statement</Link>
+          <p>For Deaf workers written up at work</p>
+        </header>
+        {children}
+      </body>
     </html>
   );
 }

@@ -30,6 +30,7 @@ export function SignIt({ words, ask, onDone }: { words: string; ask: string; onD
   return (
     <>
       <video ref={live.avatar} className="signs" autoPlay playsInline muted hidden={state === 'idle' || state === 'opening'} aria-label="The avatar that signs to you" />
+      {(state === 'signing' || state === 'done') && <p className="small">An avatar signs the English on this page.</p>}
       <canvas ref={live.picture} hidden />
       <video ref={nothing} hidden muted playsInline />
       <button className={state === 'done' ? '' : 'go'} disabled={state === 'opening' || state === 'signing'} onClick={play}>

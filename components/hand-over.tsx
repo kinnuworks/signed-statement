@@ -57,9 +57,14 @@ export function HandOver({ statement, clips, kept, onKept, onClose }: Props) {
           <InAsl clip="hand-over" />
           <p>Anyone with the link can read your page. Show it to your steward or lawyer first, if you can. You can delete it at any time.</p>
           <p>Your page and videos are locked in this browser first, and the key is only inside the link, so we cannot read what we store.</p>
-          <button className="go" disabled={busy} onClick={make}>
-            {busy ? 'Locking and sending…' : 'Make my link'}
-          </button>
+          <div className="buttons">
+            <button className="go" disabled={busy} onClick={make}>
+              {busy ? 'Locking and sending…' : 'Make my link'}
+            </button>
+            <button className="quiet" onClick={onClose}>
+              Close
+            </button>
+          </div>
         </>
       ) : (
         <>
@@ -67,26 +72,34 @@ export function HandOver({ statement, clips, kept, onKept, onClose }: Props) {
           <section>
             <h3>For your employer</h3>
             <input readOnly value={link} aria-label="Your private link" onFocus={(event) => event.target.select()} />
-            <button className="go" onClick={() => copy(link)}>
-              Copy the link
-            </button>
-            <a className="button" href={link} target="_blank" rel="noreferrer">
-              Open it and see what they will see
-            </a>
+            <div className="buttons">
+              <button className="go" onClick={() => copy(link)}>
+                Copy the link
+              </button>
+              <a className="button" href={link} target="_blank" rel="noreferrer">
+                Open it and see what they will see
+              </a>
+            </div>
           </section>
           <section className="own">
             <h3>For you only</h3>
             <p>Your employer’s reply is signed to you here, on any phone or computer. Do not send this one to anybody.</p>
-            {code && <img src={code} alt="Code that opens your own link on your phone" width={120} height={120} />}
-            <button onClick={() => copy(mine)}>Copy my own link</button>
+            <div className="buttons">
+              {code && <img src={code} alt="Code that opens your own link on your phone" width={120} height={120} />}
+              <button onClick={() => copy(mine)}>Copy my own link</button>
+            </div>
           </section>
-          <button disabled={busy} onClick={undo}>
-            {busy ? 'Deleting…' : 'Take it back and delete it'}
-          </button>
+          <div className="buttons">
+            <button disabled={busy} onClick={undo}>
+              {busy ? 'Deleting…' : 'Take it back and delete it'}
+            </button>
+            <button className="quiet" onClick={onClose}>
+              Close
+            </button>
+          </div>
         </>
       )}
       {note && <p role="status">{note}</p>}
-      <button onClick={onClose}>Close</button>
     </dialog>
   );
 }

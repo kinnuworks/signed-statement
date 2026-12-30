@@ -1,4 +1,5 @@
 import type { Answer } from '@/lib/statement';
+import { Clip } from './clip';
 
 /** The words that disagree, marked inside the line they came from. */
 export function Marked({ line, part }: { line: string; part: string }) {
@@ -13,13 +14,13 @@ export function Marked({ line, part }: { line: string; part: string }) {
   );
 }
 
-type Props = { answer: Answer; video?: string; status: string; children?: React.ReactNode };
+type Props = { answer: Answer; video?: string; /** Who signs in the video. */ who: string; status: string; children?: React.ReactNode };
 
-export function AnswerCard({ answer, video, status, children }: Props) {
+export function AnswerCard({ answer, video, who, status, children }: Props) {
   return (
     <div className={`answer ${answer.step}`}>
-      {video ? <video src={video} controls playsInline muted preload="metadata" aria-label={`Signed answer: ${answer.line}`} /> : <div className="clip-loading" aria-hidden />}
-      <div>
+      {video ? <Clip src={video} who={who} label={`Signed answer: ${answer.line}`} /> : <div className="clip-loading" aria-hidden />}
+      <div className="in-words">
         {answer.step === 'yes' ? <p className="said">{answer.line}</p> : null}
         <p className="status">{status}</p>
         {answer.corrected.map((one) => (

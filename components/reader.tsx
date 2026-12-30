@@ -73,6 +73,7 @@ type View = { statement: Statement; videos: Record<string, string>; codes: Recor
 export function ReaderView({ statement, videos, codes, reply, mine, send, undo }: View) {
   const [undoing, setUndoing] = useState('');
   const name = statement.worker || 'The worker';
+  const first = name === statement.worker ? name.split(' ')[0] : name;
   return (
     <main className="reader">
       {reply && (mine ? <ReplySigned reply={reply} /> : <section className="reply"><h2>Your reply was sent</h2><p>{reply.words}</p></section>)}
@@ -100,6 +101,7 @@ export function ReaderView({ statement, videos, codes, reply, mine, send, undo }
               <AnswerCard
                 answer={answer}
                 video={videos[answer.id]}
+                who={statement.example ? `${first}, played by an avatar` : `${first}, signing`}
                 status={answer.corrected.length ? 'Corrected and confirmed by the signer.' : answer.second === 'agrees' ? 'Read by two models that agree. Confirmed by the signer.' : answer.second === 'differs' ? 'Two models read this differently. The signer chose this line.' : 'Read by one model. Confirmed by the signer.'}
               >
                 {codes[answer.id] && <img className="code" src={codes[answer.id]} alt="Scan to watch this answer signed" />}

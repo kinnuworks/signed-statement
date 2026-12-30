@@ -1,6 +1,7 @@
 'use client';
 // What the witness opens, often on a phone: one question, and room for their own words.
 import { useEffect, useRef, useState } from 'react';
+import { Clip } from './clip';
 import { SignIt } from './reply-signed';
 import { openAsk, sendSaid, type Asked, type Said } from '@/lib/witness';
 
@@ -128,7 +129,7 @@ export function WitnessPage({ id }: { id: string }) {
         .
       </p>
       <video ref={camera} className="signs" autoPlay muted playsInline hidden={state !== 'signing'} aria-label="You, signing" />
-      {clip && state !== 'signing' && <video className="signs" src={clip.url} controls muted playsInline aria-label="Your signed answer" />}
+      {clip && state !== 'signing' && <Clip className="signs" src={clip.url} who="You, signing" label="Your signed answer" />}
       <label>
         {clip ? 'What your signing was read as. Change anything that is wrong.' : 'In your own words'}
         <textarea

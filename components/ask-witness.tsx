@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import QRCode from 'qrcode';
 import type { Claim } from '@/lib/claims';
+import { Clip } from './clip';
 import type { LiveCall } from '@/lib/live-call';
 import type { Witness } from '@/lib/statement';
 import { askWitness, clipBy, closeBox, saidBy, type Box, type Said } from '@/lib/witness';
@@ -91,7 +92,7 @@ function Asking({ worker, claim, name, call, shown, stillHere, onKeep, onClose }
     return (
       <section className="ask-witness">
         <h2>{name} says</h2>
-        {clip && <video className="signs" src={clip.url} autoPlay controls muted playsInline aria-label={`${name}, signing`} />}
+        {clip && <Clip className="signs" src={clip.url} auto who={`${name}, signing`} label={`${name}, signing`} />}
         <p className="words">{said.words}</p>
         <div className="buttons">
           <button className="go" onClick={() => finish(true)}>
@@ -132,7 +133,7 @@ const HOW = { typed: 'wrote this in English', spoken: 'said this in English', si
 export function WitnessCard({ witness, video, children }: { witness: Witness; video?: string; children?: React.ReactNode }) {
   return (
     <div className="witness-card">
-      {video && <video className="signs" src={video} controls muted playsInline preload="metadata" aria-label={`${witness.name}, signing`} />}
+      {video && <Clip className="signs" src={video} who={`${witness.name}, signing`} label={`${witness.name}, signing`} />}
       <p className="said">{witness.words}</p>
       <p className="status">
         {witness.name}, a witness, {HOW[witness.how]}.
