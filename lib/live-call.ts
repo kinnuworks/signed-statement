@@ -1,14 +1,22 @@
 // One live call to Sign-Speak: the worker's camera goes out, IRIS 5's reading comes back as text,
 // and the avatar that signs to the worker comes back as video. Browser only.
 
-export type Reading = { text: string; confidence: number; clip: Blob };
+export type Reading = {
+  text: string;
+  confidence: number;
+  clip: Blob;
+  /** False when the line was too slow while they signed: the picture that was read live was blurred. */
+  clear: boolean;
+};
 
-type ServerEvent = { type: string; text?: string; confidence?: number; error?: { code?: string; message?: string }; queue_position?: number | null };
+/** One turn at signing. */
+export type Turn = { reading: Promise<Reading>; begin: () => void; done: () => void; cancel: () => void };
+export const CANCELLED = 'cancelled';
+
+type ServerEvent = { type: string; text?: string; state?: 'signing' | 'idle'; confidence?: number; error?: { code?: string; message?: string }; queue_position?: number | null };
 
 type Hooks = {
   onAvatar: (stream: MediaStream) => void;
-  /** Words so far, while the worker is still signing. A draft: never shown as the answer. */
-  onDraft?: (text: string) => void;
   onWaiting?: (position: number | null) => void;
   onLost?: () => void;
 };
@@ -19,6 +27,15 @@ const HEIGHT = 480;
 const FRAMES = 30;
 /** Keep sending for a moment after the last sign, so its end is not cut off. */
 const TAIL_MS = 500;
+/** Hands still this long means the answer is over. Signers pause inside a story, so not too short. */
+const STILL_MS = 1_600;
+/** Frames from just before the hands were noticed, so the first sign is whole. */
+const PREROLL_FRAMES = 15;
+/**
+ * Below this many thousand bits a second, fingers blur and live readings go wrong. The recording is
+ * made in the browser, so it stays sharp whatever the line does.
+ */
+export const CLEAR_KBPS = 700;
 /** The avatar signs one sentence at a time. This much quiet after a sentence means it has finished. */
 const AVATAR_QUIET_MS = 900;
 
@@ -33,7 +50,6 @@ export class LiveCall {
   private source?: HTMLVideoElement;
   private painter: number;
   private listeners = new Set<(event: ServerEvent) => void>();
-  private recorder?: MediaRecorder;
   private hangUpUrl?: URL;
   private secret = '';
 
@@ -132,7 +148,7 @@ export class LiveCall {
     await sender.setParameters(settings);
   }
 
-  /** How many thousand bits a second the line can carry now. Below about 700, readings get poor. */
+  /** How many thousand bits a second the line can carry now. */
   async lineSpeed(): Promise<number> {
     let speed = 0;
     (await this.peer?.getStats())?.forEach((report) => {
@@ -168,34 +184,76 @@ export class LiveCall {
     this.send({ type: 'slg.cancel' });
   }
 
-  /** Start reading and recording. */
-  listen() {
-    const type = ['video/mp4;codecs=avc1.42E01F', 'video/webm;codecs=vp9', 'video/webm'].find((one) => MediaRecorder.isTypeSupported(one));
+  /**
+   * The worker's turn. Recording runs from the start. Reading starts when their hands start and ends
+   * when they have been still for a moment, so nobody has to reach for a button between signs.
+   * The buttons call begin() and done() and always win.
+   */
+  turn(onState: (state: 'watching' | 'signing' | 'reading') => void): Turn {
+    const type = ['video/mp4;codecs=avc3.42E01F', 'video/mp4;codecs=avc1.42E01F', 'video/webm;codecs=vp9', 'video/webm'].find((one) => MediaRecorder.isTypeSupported(one));
+    const recorder = new MediaRecorder(this.stream, { mimeType: type, videoBitsPerSecond: 1_200_000 });
     const parts: Blob[] = [];
-    this.recorder = new MediaRecorder(this.stream, { mimeType: type, videoBitsPerSecond: 1_200_000 });
-    this.recorder.ondataavailable = ({ data }) => data.size && parts.push(data);
-    Object.assign(this.recorder, { parts });
-    this.recorder.start();
-    this.send({ type: 'slr.start' });
-  }
+    recorder.ondataavailable = ({ data }) => data.size && parts.push(data);
+    recorder.start();
 
-  /** Stop, and wait for the finished reading of everything signed since listen(). */
-  async finish(): Promise<Reading> {
-    await pause(TAIL_MS);
-    const recorder = this.recorder as MediaRecorder & { parts: Blob[] };
-    const read = this.next((event) => {
-      if (event.type === 'slr.transcript.delta' && event.text) this.hooks.onDraft?.(event.text);
-      return event.type === 'slr.transcript.done';
-    }, 25_000);
-    const recorded = new Promise((resolve) => (recorder.onstop = resolve));
-    this.send({ type: 'slr.stop' });
-    recorder.stop();
-    const [event] = await Promise.all([read, recorded]);
-    return {
-      text: event.text?.trim() ?? '',
-      confidence: event.confidence ?? 0,
-      clip: new Blob(recorder.parts, { type: recorder.mimeType.split(';')[0] }),
+    let phase: 'watching' | 'signing' | 'reading' | 'over' = 'watching';
+    let still = 0;
+    const speeds: number[] = [];
+    const meter = window.setInterval(async () => phase === 'signing' && speeds.push(await this.lineSpeed()), 500);
+    let settle!: { resolve: (reading: Reading) => void; reject: (error: Error) => void };
+    const reading = new Promise<Reading>((resolve, reject) => (settle = { resolve, reject }));
+
+    const end = () => {
+      phase = 'over';
+      window.clearTimeout(still);
+      window.clearInterval(meter);
+      this.listeners.delete(watch);
+      if (recorder.state !== 'inactive') recorder.stop();
     };
+    const begin = () => {
+      if (phase !== 'watching') return;
+      phase = 'signing';
+      onState('signing');
+      this.send({ type: 'slr.start', preroll_frames: PREROLL_FRAMES });
+    };
+    const done = async () => {
+      if (phase !== 'signing') return;
+      phase = 'reading';
+      onState('reading');
+      window.clearTimeout(still);
+      try {
+        await pause(TAIL_MS);
+        const finished = this.next((event) => event.type === 'slr.transcript.done', 25_000);
+        const recorded = new Promise((resolve) => (recorder.onstop = resolve));
+        this.send({ type: 'slr.stop' });
+        recorder.stop();
+        const [event] = await Promise.all([finished, recorded]);
+        end();
+        settle.resolve({
+          text: event.text?.trim() ?? '',
+          confidence: event.confidence ?? 0,
+          clear: middle(speeds) >= CLEAR_KBPS,
+          clip: new Blob(parts, { type: recorder.mimeType.split(';')[0] }),
+        });
+      } catch (error) {
+        end();
+        settle.reject(error as Error);
+      }
+    };
+    const watch = (event: ServerEvent) => {
+      if (event.type !== 'sign_activity_detection.activity') return;
+      window.clearTimeout(still);
+      if (event.state === 'signing') begin();
+      else if (phase === 'signing') still = window.setTimeout(done, STILL_MS);
+    };
+    this.listeners.add(watch);
+    onState('watching');
+    const cancel = () => {
+      if (phase === 'signing') this.send({ type: 'slr.stop' });
+      end();
+      settle.reject(new Error(CANCELLED));
+    };
+    return { reading, begin, done, cancel };
   }
 
   hangUp() {
@@ -234,6 +292,8 @@ export class LiveCall {
     });
   }
 }
+
+const middle = (numbers: number[]) => numbers.toSorted((a, b) => a - b)[Math.floor(numbers.length / 2)] ?? 0;
 
 const kindOf = (peer: RTCPeerConnection, mid: string | null) =>
   peer.getTransceivers().find((one) => one.mid === mid)?.receiver.track.kind ?? 'audio';

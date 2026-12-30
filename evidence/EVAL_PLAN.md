@@ -13,6 +13,9 @@ When the app reads a signed answer wrong, does it notice before the English can 
 - Metric 1, caught: of the answers whose first reading gets at least one listed fact wrong, the share where the app asks the person to look again. Threshold: 80%.
 - Metric 2, needless questions: of the answers whose first reading gets every listed fact right, the share where the app asks anyway. Threshold: at most 25%.
 - Metric 3, claims: on 20 made-up warnings, the share of accusations the app lists, and the number of listed accusations whose words are not in the paper. Threshold: 95% listed, none invented.
+- A fact that is missing from a reading counts as wrong, the same as a changed one. (Added 30 Dec, before any run.)
+- The name check, which the app always asks for, is reported beside metric 1 and not counted in it. (Added 30 Dec, before any run.)
+- "None invented" in metric 3 is guaranteed by the code, which drops any accusation whose words are not in the paper; we report how many the model tried. (Added 30 Dec, before any run.)
 - Interval: 95%, from `python3 evidence/interval.py` (Wilson for k of n)
 
 ## Data

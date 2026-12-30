@@ -1,0 +1,46 @@
+/* Plain working styles. The visual design replaces this file. */
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; font: 17px/1.5 system-ui, sans-serif; color: #1c2226; background: #d9dde0; }
+button, .button, input, textarea, select { font: inherit; }
+button, .button { display: inline-block; padding: 10px 16px; border: 1px solid #7b868d; border-radius: 8px; background: #fff; color: inherit; text-decoration: none; cursor: pointer; }
+.go { background: #ffd45c; border-color: #ffd45c; font-weight: 600; }
+button:disabled { opacity: .5; cursor: default; }
+:focus-visible { outline: 3px solid #1f5fd0; outline-offset: 2px; }
+label { display: block; margin: 12px 0; }
+label input:not([type=file]), textarea, select { display: block; width: 100%; padding: 9px; border: 1px solid #7b868d; border-radius: 8px; }
+label input[type=file] { position: absolute; opacity: 0; width: 1px; }
+.start { max-width: 640px; margin: 40px auto; padding: 0 20px; }
+.studio { display: grid; grid-template-columns: minmax(0, 1fr) 440px; min-height: 100vh; }
+.paper { background: #fff; margin: 24px; padding: 28px 34px; box-shadow: 0 2px 14px #0003; }
+.paper p { margin: 0; }
+.rest { white-space: pre-line; font-family: Georgia, serif; color: #56616a; padding: 8px 0; }
+.line { display: grid; grid-template-columns: .8fr 1fr; gap: 24px; border-top: 1px solid #b9c2c8; padding: 14px 0; }
+.theirs { font: 18px/1.45 Georgia, serif; }
+.theirs mark { background: none; }
+.line[aria-current] .theirs mark { background: #ffe9a8; }
+.none { font: italic 17px Georgia, serif; color: #9b3a2e; }
+.answer { display: grid; grid-template-columns: 120px 1fr; gap: 12px; margin-bottom: 12px; }
+.answer video { width: 120px; border-radius: 6px; background: #ccc; }
+.said { font-weight: 600; }
+.status { font-size: 14px; color: #56616a; }
+.odd { background: #ffd0c7; }
+.doubt button { display: block; margin-top: 6px; text-align: left; }
+.asks, .buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.room { padding: 24px 24px 24px 0; position: sticky; top: 0; align-self: start; }
+.signer { position: relative; }
+.signer video { width: 100%; border-radius: 12px; background: #39434a; display: block; aspect-ratio: 4/3; object-fit: cover; }
+.signer canvas { position: absolute; right: 10px; bottom: 10px; width: 40%; border-radius: 8px; border: 3px solid #fff; background: #39434a; }
+.signer canvas.resting { visibility: hidden; }
+.words { font-size: 21px; font-weight: 600; margin: 12px 0; }
+.hands.signing { color: #2f6b3f; font-weight: 600; }
+.hand { position: fixed; inset: 0; margin: auto; max-width: 520px; border: 0; border-radius: 12px; padding: 28px; box-shadow: 0 10px 60px #0006; }
+.hand input { width: 100%; padding: 9px; }
+.reader { max-width: 1000px; margin: 0 auto; }
+.ask { font-weight: 600; padding: 10px 0; }
+.how { font-size: 14px; color: #56616a; }
+.code { width: 78px; display: none; }
+.reply { background: #fff; margin: 24px; padding: 24px 34px; border-radius: 12px; }
+.reply video { width: 320px; border-radius: 12px; }
+@media (max-width: 900px) { .studio { grid-template-columns: 1fr; } .room { order: -1; padding: 16px; } .paper { margin: 12px; padding: 18px; } .line { grid-template-columns: 1fr; gap: 8px; } }
+@media print { .no-print, .buttons { display: none !important; } body { background: #fff; } .paper { box-shadow: none; margin: 0; padding: 0; } .code { display: block; } .answer video { display: none; } .answer { grid-template-columns: 1fr; } }

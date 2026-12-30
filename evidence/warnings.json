@@ -1,0 +1,188 @@
+[
+  {
+    "id": "W01",
+    "layout": "letter",
+    "text": "Tallowmere Storage\n14 October 2026\n\nDear Marcus,\n\nThis letter is a written warning. On Friday 9 October, you left the loading area without telling your team lead. When the truck arrived, you were not at your post for twenty-five minutes.\n\nAll staff must tell a team lead before they leave the loading area. This rule is on page 6 of the staff handbook.\n\nIf this happens again within six months, we may take further action, up to and including dismissal. You may add a written comment to this letter. Please return a signed copy by 21 October.\n\nYours sincerely,\nH. Pruett\nShift Manager",
+    "accusations": [
+      "you left the loading area without telling your team lead",
+      "you were not at your post for twenty-five minutes"
+    ]
+  },
+  {
+    "id": "W02",
+    "layout": "form with fields",
+    "text": "EMPLOYEE WARNING NOTICE\n\nEmployee: Tanya Oduya\nJob title: Line cook\nDepartment: Kitchen\nDate of notice: 3 March 2026\nType of warning: [ ] Verbal  [x] Written  [ ] Final\n\nWhat happened: Employee arrived 40 minutes late on 1 March. Employee did not call or text the kitchen manager.\n\nEarlier warnings: None\n\nExpected improvement: Arrive on time for every shift. Text the kitchen manager at least one hour before the shift if you will be late.\n\nWhat happens next: A second notice within 90 days may lead to a suspension.\n\nEmployee comments: ______________________\n\nEmployee signature: ____________  Date: ________\nManager signature: ____________  Date: ________",
+    "accusations": [
+      "Employee arrived 40 minutes late on 1 March",
+      "Employee did not call or text the kitchen manager"
+    ]
+  },
+  {
+    "id": "W03",
+    "layout": "email",
+    "text": "From: Colin Marsh\nTo: Priya Lund\nSubject: Written warning\nSent: Tuesday 12 May 2026, 16:42\n\nHi Priya,\n\nFollowing our chat today, I am putting this in writing. You missed the client report deadline on 8 May, and you did not tell anyone that the report would be late. The client had to wait until Monday.\n\nI do want to say that your work on the spring catalogue was excellent, and the team noticed.\n\nFrom now on, please send me a short update every Thursday. This email will stay on your file for twelve months. HR is copied in.\n\nRegards,\nColin",
+    "accusations": [
+      "You missed the client report deadline on 8 May",
+      "you did not tell anyone that the report would be late"
+    ]
+  },
+  {
+    "id": "W04",
+    "layout": "bullet list",
+    "text": "WRITTEN WARNING: Joel Baptiste, Night Cleaner\nIssued by: Fernhollow Building Care\nDate: 22 June 2026\n\nReasons for this warning:\n- You did not clean the third floor on 17 June\n- You left your cart in front of the elevator overnight\n- You did not sign the cleaning sheet on 17, 18 or 19 June\n\nReminders for all cleaners:\n- Carts go back to the store room at the end of each shift\n- The cleaning sheet is signed after every floor\n- Phones stay in lockers during the shift\n\nNext steps:\n- Your work will be checked each week until 31 July\n- Another warning may lead to the end of your contract",
+    "accusations": [
+      "You did not clean the third floor on 17 June",
+      "You left your cart in front of the elevator overnight",
+      "You did not sign the cleaning sheet on 17, 18 or 19 June"
+    ]
+  },
+  {
+    "id": "W05",
+    "layout": "rambling paragraph",
+    "text": "Ok so this is about last Saturday and I am writing it down because the owner says everything has to be written down now. We were very busy, there was a line out the door, and it was the first warm weekend so everybody knew it would be like that. You went on your break at the busiest time without asking me and I had to run the register and the fitting rooms by myself. Then around four you argued with a customer about a return, and she wrote to the owner about it, which is why we are here. I know you are a good worker and the window display you made looks great. But the rule is that breaks go through me, for everybody, not only you. So this counts as your first written warning. Two more and the owner will want to talk about whether you stay. Dee",
+    "accusations": [
+      "You went on your break at the busiest time without asking me",
+      "you argued with a customer about a return"
+    ]
+  },
+  {
+    "id": "W06",
+    "layout": "letter",
+    "text": "Quillbank Hotel\nHousekeeping Office\n\n5 August 2026\n\nDear Ms. Ferreira,\n\nWritten warning: conduct on 2 August\n\nWe are writing to you after a guest contacted the front desk. You entered room 418 without knocking. The guest was in the room at the time. We have said sorry to the guest and given them a free breakfast.\n\nOur policy is that staff knock three times and wait before they open any door.\n\nYou have worked here for four years and this is your first warning. It will be removed from your file after six months if there are no other problems.\n\nYou have the right to appeal. Write to the General Manager within seven days.\n\nSincerely,\nOdette Farrow\nHead Housekeeper",
+    "accusations": [
+      "You entered room 418 without knocking"
+    ]
+  },
+  {
+    "id": "W07",
+    "layout": "form with fields",
+    "text": "CORRECTIVE ACTION FORM                     No. 0117\n\nName: Sam Whitlock          Badge: 5520\nSite: Packing hall B        Shift: Evening\nDate of event: 11/19/2026   Date of form: 11/20/2026\n\nCategory (tick one):  [x] Conduct   [ ] Attendance   [ ] Quality\n\nDescription of event:\nEmployee ignored a direct instruction from the shift lead.\nEmployee walked away while the shift lead was speaking.\nEmployee returned from break fifteen minutes late.\n\nPolicy: Section 4.2, Following instructions.\n\nAction taken: Written warning. Valid for 12 months.\n\nFollow-up meeting: 12/04/2026 at 2:00 PM\n\nSigning this form does not mean that you agree with it. It means that you have received it.\n\nSignature: ______________",
+    "accusations": [
+      "Employee ignored a direct instruction from the shift lead",
+      "Employee walked away while the shift lead was speaking",
+      "Employee returned from break fifteen minutes late"
+    ]
+  },
+  {
+    "id": "W08",
+    "layout": "email",
+    "text": "Subject: Formal warning regarding deliveries on 14 and 15 September\n\nHello Andre,\n\nI am writing about two days last week.\n\nOn 14 September you left a parcel in the rain at 60 Mill Lane. On 15 September you marked six parcels as delivered when they were still in the van. The customers called us, and the parcels went out again the next morning.\n\nPlease remember that every parcel needs a photo, and that parcels must go in a dry place.\n\nThis is a formal warning. If there is another problem like this before the end of the year, we may move you off the city route.\n\nYour numbers in August were the best on the team, so I know you can do this well.\n\nThanks,\nGreta Holm\nRoute Manager, Pennyroyal Parcels",
+    "accusations": [
+      "you left a parcel in the rain at 60 Mill Lane",
+      "you marked six parcels as delivered when they were still in the van"
+    ]
+  },
+  {
+    "id": "W09",
+    "layout": "short memo",
+    "text": "MEMO\n\nTO: Lucille Tran, Classroom Aide\nFROM: Principal's Office\nDATE: February 6, 2026\nRE: Written reprimand\n\nOn February 4, you left the art room unlocked at the end of the day. You also failed to attend the staff meeting on February 5.\n\nRooms must be locked by 4:30 PM. Staff meetings are held on the first Thursday of each month, and all aides are expected to be there.\n\nA copy of this memo will go in your personnel file. You may attach a reply within ten working days.",
+    "accusations": [
+      "you left the art room unlocked at the end of the day",
+      "You also failed to attend the staff meeting on February 5"
+    ]
+  },
+  {
+    "id": "W10",
+    "layout": "numbered list",
+    "text": "Notice of Written Warning\n\nEmployee: Bogdan Ilves\nPosition: Stock clerk\nManager: R. Achterberg\n\nAfter a review of your work in April, we have these concerns:\n\n1. You put the wrong price labels on the garden shelves on 8 April.\n2. You did not finish the stock count on 15 April.\n3. You used your personal phone on the shop floor on three occasions.\n4. You refused to help a coworker unload a delivery on 23 April.\n\nWhat we expect:\n\n1. Price labels are checked against the list before they go up.\n2. Stock counts are finished on the same day.\n3. Phones are used only in the break room.\n\nWe will offer you one hour of training on the label printer. We will meet again on 29 May. If things have not improved, the next step is a final warning.",
+    "accusations": [
+      "You put the wrong price labels on the garden shelves on 8 April",
+      "You did not finish the stock count on 15 April",
+      "You used your personal phone on the shop floor on three occasions",
+      "You refused to help a coworker unload a delivery on 23 April"
+    ]
+  },
+  {
+    "id": "W11",
+    "layout": "letter",
+    "text": "Private and confidential\n\nDear Mr. Okafor,\n\nI refer to our meeting on 7 July 2026, at which you were joined by a coworker of your choice. Thank you for being open with us.\n\nAfter looking at the facts, I have decided to give you a first written warning. The reason is that you shared a customer list with a person outside the company on 30 June.\n\nThe company accepts that no harm was meant. The company also accepts that the list was old. Even so, customer lists are private, and our data policy says that they may not leave the office.\n\nThis warning will stay on your record for one year. After that it will be ignored if your conduct is good. If you want to appeal, please write to the Office Director by 21 July 2026.\n\nYours sincerely,\nImogen Vance\nBramblecote Print Services",
+    "accusations": [
+      "you shared a customer list with a person outside the company on 30 June"
+    ]
+  },
+  {
+    "id": "W12",
+    "layout": "chat message",
+    "text": "Hey Nadia, this is your written warning so please keep it. You didn't show up for your shift on Sunday. You also switched shifts with Leo twice this month without telling me. The schedule goes up every Wednesday and changes have to come through me first. I like having you on the team and the regulars always ask for you. But if you miss one more shift without telling me I will have to take you off the weekend schedule. Please reply OK so that I know you have read this. Come and see me on Tuesday before we open if you want to talk about it. Theo, Saltmarsh Cafe",
+    "accusations": [
+      "You didn't show up for your shift on Sunday",
+      "You also switched shifts with Leo twice this month without telling me"
+    ]
+  },
+  {
+    "id": "W13",
+    "layout": "form with fields",
+    "text": "PERFORMANCE WARNING\n\nSection 1. Employee details\nName: Hector Yilmaz\nRole: Machine-side packer, Line 2\nStart date: 18 January 2024\n\nSection 2. Reason for warning\nYour packing rate was below the target of 160 boxes for three weeks in a row. You packed 48 jars with the wrong lids on 10 November.\n\nSection 3. Support offered\nA line lead will work beside you for two shifts. You may ask for more training at any time.\n\nSection 4. Timeline\nReview date: 11 December 2026\nLength of warning: 6 months\n\nSection 5. Consequences\nIf the target is not met by the review date, you may be moved to a different line.\n\nSection 6. Employee statement (optional)\n______________________________________________",
+    "accusations": [
+      "Your packing rate was below the target of 160 boxes for three weeks in a row",
+      "You packed 48 jars with the wrong lids on 10 November"
+    ]
+  },
+  {
+    "id": "W14",
+    "layout": "letter",
+    "text": "Cobblewick School Meals\n\nDate: 28 September 2026\nTo: Marisol Pike\n\nSECOND WRITTEN WARNING\n\nYou received a first written warning on 2 June 2026 about attendance. We hoped that things would get better, and in July and August they did.\n\nHowever, in September you were late for work on five days. On 24 September you left before the end of your shift without permission. On 25 September you told the cook that you had permission to leave when you did not.\n\nOur start time is 7:15. Lunch service cannot begin until every table is set.\n\nIf you are late again before the winter break, we will hold a final meeting with you, and you could lose your job. You can bring someone with you to that meeting. If you need an interpreter, tell us three days before.\n\nW. Eddings, Kitchen Supervisor",
+    "accusations": [
+      "you were late for work on five days",
+      "you left before the end of your shift without permission",
+      "you told the cook that you had permission to leave when you did not"
+    ]
+  },
+  {
+    "id": "W15",
+    "layout": "bullet list",
+    "text": "Warning record\nStaff member: Yusuf Renn, front desk\nWritten by: Night manager\nDate: 4 January 2026\n\nGood points this quarter:\n* Guests gave you four thank-you cards\n* You trained two new staff members\n\nProblems this quarter:\n* You gave a guest the key to the wrong room on 29 December\n* You left the front desk empty for thirty minutes on 31 December\n* You ignored a guest who asked you for help\n* You did not write down two late arrivals\n* You wore a jacket that is not part of the uniform\n\nHouse rules:\n* Someone must be at the desk at all times\n* Late arrivals go in the blue book\n\nThis record will be looked at again on 4 April.",
+    "accusations": [
+      "You gave a guest the key to the wrong room on 29 December",
+      "You left the front desk empty for thirty minutes on 31 December",
+      "You ignored a guest who asked you for help",
+      "You did not write down two late arrivals",
+      "You wore a jacket that is not part of the uniform"
+    ]
+  },
+  {
+    "id": "W16",
+    "layout": "email",
+    "text": "From: Office Manager\nTo: Wen Castellano\nSubject: Your conduct in Thursday's meeting\n\nDear Wen,\n\nThis is a written warning under section 9 of the staff handbook.\n\nIn the team meeting on Thursday 16 April, you looked at your laptop and did not pay attention to the speaker. When the director asked you a question, you did not answer. Several people in the room noticed.\n\nMeetings are where we make decisions together. Everyone is expected to take part.\n\nNo other action will be taken at this time. If it happens again, I will ask HR to join us. You are welcome to write back with your side, and I will add your reply to the file.\n\nBest,\nLorna Tibbs\nMarrowgate Insurance Office",
+    "accusations": [
+      "you looked at your laptop and did not pay attention to the speaker",
+      "When the director asked you a question, you did not answer"
+    ]
+  },
+  {
+    "id": "W17",
+    "layout": "rambling paragraph",
+    "text": "To Pavel. I have tried to be patient. As you know we changed the way we do returns in the spring, and everybody got the sheet that explains it, and I went over it at the Monday meeting too. Last week I looked in the back room and you had thrown away returned items that should have gone back to the supplier. That cost the shop about two hundred dollars, and the supplier is not happy with us. And then I find out that you told the other staff that the new rules do not matter. Rules are rules, and I have to follow them as well. I am not angry any more, but I need this on paper. Consider this your written warning, dated 19 May 2026. We will talk again in a month, and I would like to see the back room in order by then. Signed, Mr. Abernathy",
+    "accusations": [
+      "you had thrown away returned items that should have gone back to the supplier",
+      "you told the other staff that the new rules do not matter"
+    ]
+  },
+  {
+    "id": "W18",
+    "layout": "letter with heading and table",
+    "text": "HOLLOWFORD LAUNDRY CO.\nWritten Warning\n\nEmployee | Ines Kowalczyk\nWork area | Folding room\nShift | 6:00 to 14:00\nDate | 13 August 2026\n\nDate of event | What was seen\n10 August | You talked with a coworker for twenty minutes instead of folding\n11 August | You sent out an order with twelve towels missing\n\nThis is your first warning. The folding room must send out every order complete, with a count sheet on top.\n\nYour supervisor will check your count sheets until the end of August. If there are no more problems, this warning ends on 13 November.\n\nSigned: P. Dunmore, Laundry Manager",
+    "accusations": [
+      "You talked with a coworker for twenty minutes instead of folding",
+      "You sent out an order with twelve towels missing"
+    ]
+  },
+  {
+    "id": "W19",
+    "layout": "short notice",
+    "text": "FINAL WRITTEN WARNING\n\nEmployee: Ricardo Sable\nDate: December 1, 2026\n\nYou took a company van home on November 27 without permission. The van was brought back the next morning with a full tank, and there was no damage.\n\nVans must be parked at the depot every night. Keys go in the lock box by 8:00 PM. Drivers were reminded of this in a text message on October 5.\n\nThis is a final warning because you were given a first warning in May. If you break this rule again, your job may end right away.\n\nFallowdale Couriers, Office of the Fleet Manager",
+    "accusations": [
+      "You took a company van home on November 27 without permission"
+    ]
+  },
+  {
+    "id": "W20",
+    "layout": "letter",
+    "text": "Dear Beatrix,\n\nI am giving you this letter because of what happened on the evening of 20 March 2026.\n\nAt 6:10 PM you walked out of the stockroom while I was talking to you. I called your name and you refused to come back. The next day you did not come to the meeting that I had set for 10 AM.\n\nI value the work you do here. You know the stockroom better than anyone, and customers speak well of you.\n\nAll staff are expected to be polite to managers and to come to meetings on time. A copy of our respect at work policy is attached.\n\nThis letter counts as a first written warning and will be kept for nine months. If something like this happens again, the next step is a final written warning.\n\nPlease sign below to show that you have received this letter.\n\nCalloway Finch\nStore Manager, Thistlewick Home Goods",
+    "accusations": [
+      "you walked out of the stockroom while I was talking to you",
+      "you refused to come back",
+      "you did not come to the meeting that I had set for 10 AM"
+    ]
+  }
+]

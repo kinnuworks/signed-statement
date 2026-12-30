@@ -1,10 +1,10 @@
 // Calls to the Sign-Speak API that need our secret key. The key never leaves the server.
 const API = 'https://api.sign-speak.com/v1';
 
-async function call(method: 'GET' | 'POST', path: string, body?: unknown) {
+async function call(method: 'GET' | 'POST', path: string, body?: unknown, preview?: string) {
   const response = await fetch(API + path, {
     method,
-    headers: { Authorization: `Bearer ${process.env.SIGN_SPEAK_API_KEY}`, 'Content-Type': 'application/json' },
+    headers: { Authorization: `Bearer ${process.env.SIGN_SPEAK_API_KEY}`, 'Content-Type': 'application/json', ...(preview && { 'Sign-Speak-Beta': preview }) },
     body: body ? JSON.stringify(body) : undefined,
     signal: AbortSignal.timeout(25_000),
   });
@@ -15,27 +15,36 @@ async function call(method: 'GET' | 'POST', path: string, body?: unknown) {
 
 /** One live call that both reads the worker's signing (IRIS 5 Glance) and carries the avatar that signs back. */
 export function openSession() {
-  return call('POST', '/realtime/client_secrets', {
+  const session = {
     session: {
       modalities: ['slr', 'slg'],
-      slr: { model: 'iris.5.glance', fps: 30, interim: { model: 'iris.5.glimpse' } },
+      slr: {
+        model: 'iris.5.glance',
+        fps: 30,
+        interim: { model: 'iris.5.glimpse' },
+        // Tells us when hands start and stop. We decide when to read, so a pause does not cut an answer in two.
+        sign_activity_detection: { enabled: true },
+      },
       // The avatar must sign the whole line. Shortening it would hide what the English says.
       slg: { model: 'slg.3.md', avatar: 'v2-subject-1', discourse_management: false },
     },
-  });
+  };
+  return call('POST', '/realtime/client_secrets', session, 'sign-activity-detection');
 }
 
-/** Read a recorded answer with IRIS 5 Gaze, the slower and stronger model. */
-export async function readRecording(clip: Buffer, mimeType: string): Promise<string> {
+export type Reader = 'iris.5.gaze' | 'iris.5.glance';
+
+/** Read a recorded answer. Gaze is the slower and stronger model. */
+export async function readRecording(clip: Buffer, mimeType: string, model: Reader = 'iris.5.gaze'): Promise<string> {
   const deadline = Date.now() + 55_000;
   let job = await call('POST', '/sign/translations', {
-    model: 'iris.5.gaze',
+    model,
     input: { data: clip.toString('base64'), mime_type: mimeType },
   });
   while (!['completed', 'failed'].includes(job.status) && Date.now() < deadline) {
-    await new Promise((resolve) => setTimeout(resolve, 500));
+    await new Promise((resolve) => setTimeout(resolve, 1000));
     job = await call('GET', `/sign/translations/${job.id}`);
   }
-  if (job.status !== 'completed') throw new Error(`The second reading did not finish (${job.status})`);
+  if (job.status !== 'completed') throw new Error(`The recording was not read (${job.status})`);
   return String(job.text ?? job.output?.text ?? '').trim();
 }

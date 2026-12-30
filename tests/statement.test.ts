@@ -1,0 +1,44 @@
+import { describe, expect, it } from 'vitest';
+import { change, readyToHand, type Change, type Statement } from '../lib/statement.ts';
+
+const blank: Statement = {
+  worker: 'Renee',
+  paper: 'She was gone for twenty minutes.',
+  claims: [{ id: 'c1', text: 'She was gone for twenty minutes.', start: 0, toYou: 'you were gone for twenty minutes' }],
+  answers: [],
+  example: true,
+  date: '2026-12-30',
+};
+const line = 'I was gone for five minutes. Mary saw me.';
+const answered: Change = { type: 'answered', answer: { id: 'a', claimId: 'c1', question: 'What happened?', line } };
+const agrees: Change = { type: 'second reading', id: 'a', of: line, line: 'I was gone five minutes. Mary saw me.', differ: false, firstPart: '', secondPart: '', names: ['Mary'] };
+const differs: Change = { ...agrees, line: 'I was gone for fifty minutes.', differ: true, firstPart: 'five', secondPart: 'fifty' };
+const run = (...changes: Change[]) => changes.reduce(change, blank);
+
+describe('nothing leaves without a yes', () => {
+  it('is not ready with no answers', () => expect(readyToHand(blank).ready).toBe(false));
+  it('is not ready while a line waits', () => expect(readyToHand(run(answered, agrees)).ready).toBe(false));
+  it('is not ready before the second reading', () => expect(readyToHand(run(answered, { type: 'said yes', id: 'a' })).ready).toBe(false));
+  it('is not ready while a name is unchecked', () => expect(readyToHand(run(answered, agrees, { type: 'said yes', id: 'a' })).ready).toBe(false));
+  it('is ready after a yes, an agreeing second reading and checked names', () =>
+    expect(readyToHand(run(answered, agrees, { type: 'said yes', id: 'a' }, { type: 'checked names', id: 'a', spelling: {} })).ready).toBe(true));
+});
+
+describe('a second reading that tells other facts', () => {
+  it('takes back an earlier yes', () => expect(run(answered, { type: 'said yes', id: 'a' }, differs).answers[0].step).toBe('doubt'));
+  it('never changes the line by itself', () => expect(run(answered, differs).answers[0].line).toBe(line));
+  it('asks for a new yes when the worker picks the other reading', () => {
+    const answer = run(answered, differs, { type: 'chose the other reading', id: 'a' }).answers[0];
+    expect([answer.line, answer.step]).toEqual(['I was gone for fifty minutes.', 'waiting']);
+  });
+  it('is ignored when it is about an older recording', () => {
+    const answer = run(answered, { type: 'signed again', id: 'a', line: 'Five minutes.' }, differs).answers[0];
+    expect([answer.step, answer.second]).toEqual(['waiting', 'reading']);
+  });
+});
+
+it('keeps both spellings of a name the worker corrected', () => {
+  const answer = run(answered, agrees, { type: 'checked names', id: 'a', spelling: { Mary: 'Maria' } }).answers[0];
+  expect(answer.line).toBe('I was gone for five minutes. Maria saw me.');
+  expect(answer.respelled).toEqual([{ from: 'Mary', to: 'Maria' }]);
+});

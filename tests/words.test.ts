@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { keepReal, locate } from '../lib/claims.ts';
+import { keepReal, locate, speaksAsBoss } from '../lib/claims.ts';
 import { readVerdict } from '../lib/yes-no.ts';
 
 const paper = 'WRITTEN WARNING\nOn Monday 28 December, Renee left her\nmachine without permission. She didn’t answer me.';
@@ -38,4 +38,10 @@ describe('a signed yes is never guessed', () => {
     ['That is right next to the office where I was working on Monday night.', 'unclear'],
     ['', 'unclear'],
   ])('%s -> %s', (signed, verdict) => expect(readVerdict(signed)).toBe(verdict));
+});
+
+it('the interviewer never speaks as the boss', () => {
+  expect(speaksAsBoss('you ignored me when I called you')).toBe(true);
+  expect(speaksAsBoss('you ignored your boss when he called you')).toBe(false);
+  expect(speaksAsBoss('you left your machine')).toBe(false);
 });

@@ -16,7 +16,8 @@ export type Claim = {
 const INSTRUCTIONS = `You read a written warning that an employer gave to a worker.
 List every separate thing it says the worker did, failed to do, or how long or how often. A worker should be able to answer each one on its own.
 - quote: copied character for character from the paper. Take the whole sentence, with its day and time. Only when one sentence makes two different accusations, take one clause for each. Never join, shorten or correct words.
-- to_you: the same thing told to the worker in short plain English, starting with "you", past tense, keeping every day, time, number, name and "not". Say "your boss" for the writer or the supervisor. No opinion, nothing added.
+- to_you: the quote told to the worker by a neutral interviewer, in short plain English, starting with "you", past tense. "You" is the worker. The writer and the supervisor are "your boss", then "he", "she" or "they" as the paper has it, or "your boss" again. Never write "I", "me" or "my". Keep every day, time, number, name and "not" that is in the quote. Add nothing that is not in the quote.
+  Example: "I told Sam twice to stay and Sam left." becomes "you left after your boss told you twice to stay".
 Leave out: the title, names and dates in the heading, company rules, what will happen next, praise, requests to sign.
 If the paper says nothing against the worker, return an empty list.`;
 
@@ -49,11 +50,16 @@ export function keepReal(paper: string, found: Found['claims']): Claim[] {
   return kept;
 }
 
+/** The interviewer must never sound like the accuser. */
+export const speaksAsBoss = (line: string) => /\b(I|me|my|mine|we|us|our)\b/.test(line);
+
 export async function findClaims(paper: string): Promise<{ claims: Claim[] }> {
-  const found = await askModel<Found>(
-    INSTRUCTIONS,
-    paper,
-    shape({ claims: list(shape({ quote: text, to_you: text })) }),
-  );
-  return { claims: keepReal(paper, found.claims) };
+  const schema = shape({ claims: list(shape({ quote: text, to_you: text })) });
+  let found = await askModel<Found>(INSTRUCTIONS, paper, schema);
+  if (found.claims.some((claim) => speaksAsBoss(claim.to_you))) {
+    found = await askModel<Found>(INSTRUCTIONS, `${paper}\n\n(Reminder: to_you never uses "I", "me" or "my" for the boss.)`, schema);
+  }
+  // Better to say less than to sign a line as if the avatar were the boss.
+  const safe = found.claims.map((claim) => (speaksAsBoss(claim.to_you) ? { ...claim, to_you: 'you did what this line says' } : claim));
+  return { claims: keepReal(paper, safe) };
 }

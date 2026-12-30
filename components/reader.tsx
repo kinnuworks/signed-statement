@@ -1,0 +1,148 @@
+'use client';
+// What the link opens. The employer reads and replies; the worker, on their own device, sees the
+// reply signed to them.
+import { useEffect, useState } from 'react';
+import QRCode from 'qrcode';
+import { openClip, openHanded, openReply, sendReply, type Handed } from '@/lib/hand-over';
+import { answersTo, type Reply } from '@/lib/statement';
+import { AnswerCard } from './answer-card';
+import { Paper } from './paper';
+import { ReplySigned } from './reply-signed';
+
+const day = (iso: string) => new Date(`${iso.slice(0, 10)}T12:00:00`).toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' });
+
+const BOOKED: Record<Reply['interpreter'], string> = {
+  booked: 'A qualified ASL interpreter is booked.',
+  booking: 'A qualified ASL interpreter is being booked.',
+  no: 'No interpreter is booked.',
+};
+
+export function Reader({ id }: { id: string }) {
+  const [handed, setHanded] = useState<Handed | null>(null);
+  const [videos, setVideos] = useState<Record<string, string>>({});
+  const [codes, setCodes] = useState<Record<string, string>>({});
+  const [reply, setReply] = useState<Reply | null>(null);
+  const [problem, setProblem] = useState('');
+  const [mine, setMine] = useState(false);
+  const [key, setKey] = useState('');
+
+  useEffect(() => {
+    const parts = new URLSearchParams(`k=${location.hash.slice(1)}`);
+    const word = parts.get('k') ?? '';
+    const wanted = parts.get('a');
+    setKey(word);
+    setMine(Boolean(localStorage.getItem(`mine:${id}`)));
+    (async () => {
+      const found = word && (await openHanded(id, word));
+      if (!found) throw new Error('Nothing opens here. The link may be cut short, or the statement was taken back.');
+      setHanded(found);
+      setReply(await openReply(id, word));
+      for (const answer of found.statement.answers) {
+        const url = `${location.origin}/s/${id}#${word}&a=${answer.id}`;
+        const code = await QRCode.toString(url, { type: 'svg', margin: 0 });
+        setCodes((all) => ({ ...all, [answer.id]: `data:image/svg+xml,${encodeURIComponent(code)}` }));
+        void openClip(id, word, answer.id).then((clip) => {
+          if (clip) setVideos((all) => ({ ...all, [answer.id]: URL.createObjectURL(clip) }));
+        });
+      }
+      if (wanted) requestAnimationFrame(() => document.getElementById(wanted)?.scrollIntoView({ block: 'center' }));
+    })().catch((error) => setProblem((error as Error).name === 'OperationError' ? 'This link’s key does not fit the statement. Copy the whole link again.' : (error as Error).message));
+  }, [id]);
+
+  if (problem) return <main className="start"><p role="alert">{problem}</p></main>;
+  if (!handed) return <main className="start"><p role="status">Opening the statement…</p></main>;
+
+  const { statement } = handed;
+  const name = statement.worker || 'The worker';
+  return (
+    <main className="reader">
+      {reply && (mine ? <ReplySigned reply={reply} /> : <section className="reply"><h2>Your reply was sent</h2><p>{reply.words}</p></section>)}
+      <Paper
+        paper={statement.paper}
+        claims={statement.claims}
+        top={
+          <header className="request">
+            <h1>{name}’s signed statement</h1>
+            <p className="ask">
+              I ask to meet with you and a qualified ASL interpreter about this warning. This page does not replace that meeting. Please attach it to my personnel file with the warning.
+            </p>
+            <p className="how">
+              {day(statement.date)}. {name} answered in ASL. The English is a machine translation. {name} saw each line signed back and said yes to it. The signed video is what {name} said.
+              {statement.example && ' Example case written by us; an avatar signs.'}
+            </p>
+          </header>
+        }
+        side={(claim) => {
+          const answers = answersTo(statement, claim.id);
+          if (!answers.length) return <p className="none">Not answered here.</p>;
+          return answers.map((answer) => (
+            <div id={answer.id} key={answer.id}>
+              <AnswerCard
+                answer={answer}
+                video={videos[answer.id]}
+                status={answer.second === 'agrees' ? 'Read by two models that agree. Confirmed by the signer.' : answer.second === 'differs' ? 'Two models read this differently. The signer chose this line.' : 'Read by one model. Confirmed by the signer.'}
+              >
+                {codes[answer.id] && <img className="code" src={codes[answer.id]} alt="Scan to watch this answer signed" />}
+              </AnswerCard>
+            </div>
+          ));
+        }}
+      />
+      <div className="buttons no-print">
+        <button onClick={() => print()}>Print it</button>
+      </div>
+      {!reply && !mine && <ReplyForm name={name} send={(words) => sendReply(id, key, handed.replyWord, words).then(() => setReply(words))} />}
+      {!reply && mine && <p className="no-print">No reply yet. When your employer writes back, open this page again on this device and the reply will be signed to you.</p>}
+    </main>
+  );
+}
+
+function ReplyForm({ name, send }: { name: string; send: (reply: Reply) => Promise<void> }) {
+  const [note, setNote] = useState('');
+  return (
+    <form
+      className="reply no-print"
+      onSubmit={(event) => {
+        event.preventDefault();
+        const form = new FormData(event.currentTarget);
+        const value = (key: string) => String(form.get(key) ?? '').trim();
+        setNote('Sending…');
+        send({ words: value('words'), meeting: value('meeting'), interpreter: value('interpreter') as Reply['interpreter'], from: value('from'), date: new Date().toISOString().slice(0, 10) }).catch((error) => setNote(error.message));
+      }}
+    >
+      <h2>Reply to {name}</h2>
+      <p>Your reply will be signed to {name} in ASL. Short, plain sentences are signed best.</p>
+      <label>
+        Your reply
+        <textarea name="words" rows={4} maxLength={600} required />
+      </label>
+      <label>
+        Meeting
+        <input name="meeting" type="datetime-local" />
+      </label>
+      <label>
+        Interpreter
+        <select name="interpreter" defaultValue="booking">
+          <option value="booked">A qualified ASL interpreter is booked</option>
+          <option value="booking">We are booking one now</option>
+          <option value="no">Not booked</option>
+        </select>
+      </label>
+      <label>
+        Your name and role
+        <input name="from" required maxLength={80} />
+      </label>
+      <button className="go">Send the reply</button>
+      {note && <p role="status">{note}</p>}
+    </form>
+  );
+}
+
+export const replyInWords = (reply: Reply) =>
+  [
+    reply.words,
+    reply.meeting && `The meeting is ${new Date(reply.meeting).toLocaleString('en-US', { weekday: 'long', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' })}.`,
+    BOOKED[reply.interpreter],
+  ]
+    .filter(Boolean)
+    .join(' ');

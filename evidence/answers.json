@@ -1,0 +1,682 @@
+[
+  {
+    "id": "A01",
+    "job": "warehouse",
+    "accusation": "You left the loading area without telling anyone.",
+    "text": "On Tuesday, I told my boss I needed ten minutes. He said okay.",
+    "facts": [
+      {"kind": "when", "fact": "The worker told the boss on Tuesday."},
+      {"kind": "number", "fact": "The worker needed ten minutes."},
+      {"kind": "who", "fact": "The person the worker told was the boss."},
+      {"kind": "what", "fact": "The boss said it was okay."}
+    ]
+  },
+  {
+    "id": "A02",
+    "job": "warehouse",
+    "accusation": "You shipped the wrong boxes to a customer.",
+    "text": "Last Friday, David gave me the wrong list. I packed what the list said.",
+    "facts": [
+      {"kind": "when", "fact": "It happened last Friday."},
+      {"kind": "who", "fact": "David gave the worker the list."},
+      {"kind": "what", "fact": "The list was wrong."},
+      {"kind": "what", "fact": "The worker packed what the list said."}
+    ]
+  },
+  {
+    "id": "A03",
+    "job": "warehouse",
+    "accusation": "You were absent on Saturday.",
+    "text": "I was not on the schedule for Saturday. My boss changed it and didn't tell me.",
+    "facts": [
+      {"kind": "when", "fact": "The schedule in question is the one for Saturday."},
+      {"kind": "not", "fact": "The worker was not on the schedule."},
+      {"kind": "who", "fact": "The boss changed the schedule."},
+      {"kind": "not", "fact": "The boss did not tell the worker."}
+    ]
+  },
+  {
+    "id": "A04",
+    "job": "warehouse",
+    "accusation": "You did not finish your orders on the night shift.",
+    "text": "Last night, I finished forty orders. Six orders were left because we had no labels.",
+    "facts": [
+      {"kind": "when", "fact": "It happened last night."},
+      {"kind": "number", "fact": "The worker finished forty orders."},
+      {"kind": "number", "fact": "Six orders were left."},
+      {"kind": "what", "fact": "The orders were left because there were no labels."}
+    ]
+  },
+  {
+    "id": "A05",
+    "job": "warehouse",
+    "accusation": "You refused to work overtime.",
+    "text": "On Wednesday, I stayed two extra hours. I did not refuse overtime.",
+    "facts": [
+      {"kind": "when", "fact": "The worker stayed late on Wednesday."},
+      {"kind": "number", "fact": "The worker stayed two extra hours."},
+      {"kind": "not", "fact": "The worker did not refuse overtime."}
+    ]
+  },
+  {
+    "id": "A06",
+    "job": "warehouse",
+    "accusation": "You ignored an announcement on the speaker.",
+    "text": "I can't hear the speaker. Nobody wrote the announcement down for me.",
+    "facts": [
+      {"kind": "what", "fact": "The worker cannot hear the speaker."},
+      {"kind": "not", "fact": "Nobody wrote the announcement down for the worker."}
+    ]
+  },
+  {
+    "id": "A07",
+    "job": "warehouse",
+    "accusation": "You put stock on the wrong shelf.",
+    "text": "Yesterday, a new worker put the boxes on shelf nine. I moved them to shelf four.",
+    "facts": [
+      {"kind": "when", "fact": "It happened yesterday."},
+      {"kind": "who", "fact": "A new worker put the boxes there first."},
+      {"kind": "place", "fact": "The boxes were first put on shelf nine."},
+      {"kind": "place", "fact": "The worker moved the boxes to shelf four."}
+    ]
+  },
+  {
+    "id": "A08",
+    "job": "kitchen",
+    "accusation": "You left the kitchen dirty after closing.",
+    "text": "Last night, I washed the floor at eleven. Kevin used the kitchen after me.",
+    "facts": [
+      {"kind": "when", "fact": "It happened last night."},
+      {"kind": "when", "fact": "The worker washed the floor at eleven."},
+      {"kind": "who", "fact": "Kevin used the kitchen after the worker."}
+    ]
+  },
+  {
+    "id": "A09",
+    "job": "kitchen",
+    "accusation": "You threw away good food.",
+    "text": "On Sunday, the chef told me to throw out the old rice. I did not touch the chicken.",
+    "facts": [
+      {"kind": "when", "fact": "It happened on Sunday."},
+      {"kind": "who", "fact": "The chef told the worker to throw food out."},
+      {"kind": "what", "fact": "The food to throw out was the old rice."},
+      {"kind": "not", "fact": "The worker did not touch the chicken."}
+    ]
+  },
+  {
+    "id": "A10",
+    "job": "kitchen",
+    "accusation": "You came to work twenty minutes late.",
+    "text": "This morning, my bus was late. I texted my boss at seven.",
+    "facts": [
+      {"kind": "when", "fact": "The bus was late this morning."},
+      {"kind": "who", "fact": "The worker texted the boss."},
+      {"kind": "when", "fact": "The worker sent the text at seven."}
+    ]
+  },
+  {
+    "id": "A11",
+    "job": "kitchen",
+    "accusation": "You served the wrong meals to three tables.",
+    "text": "The waiter wrote the wrong table number. I cooked the right food.",
+    "facts": [
+      {"kind": "who", "fact": "The waiter wrote the table number."},
+      {"kind": "what", "fact": "The table number was wrong."},
+      {"kind": "what", "fact": "The worker cooked the right food."}
+    ]
+  },
+  {
+    "id": "A12",
+    "job": "kitchen",
+    "accusation": "You took a long lunch break.",
+    "text": "My break was thirty minutes, not one hour. Linda took her break with me.",
+    "facts": [
+      {"kind": "number", "fact": "The break was thirty minutes."},
+      {"kind": "not", "fact": "The break was not one hour."},
+      {"kind": "who", "fact": "Linda took her break with the worker."}
+    ]
+  },
+  {
+    "id": "A13",
+    "job": "kitchen",
+    "accusation": "You refused to wash the dishes.",
+    "text": "On Thursday, I washed dishes for five hours. I never said no.",
+    "facts": [
+      {"kind": "when", "fact": "The worker washed dishes on Thursday."},
+      {"kind": "number", "fact": "The worker washed dishes for five hours."},
+      {"kind": "not", "fact": "The worker never said no."}
+    ]
+  },
+  {
+    "id": "A14",
+    "job": "kitchen",
+    "accusation": "You did not label the food containers.",
+    "text": "On Monday, we had no labels. I asked the chef for more two times.",
+    "facts": [
+      {"kind": "when", "fact": "It happened on Monday."},
+      {"kind": "what", "fact": "There were no labels."},
+      {"kind": "who", "fact": "The worker asked the chef for more."},
+      {"kind": "number", "fact": "The worker asked two times."}
+    ]
+  },
+  {
+    "id": "A15",
+    "job": "hospital cleaning",
+    "accusation": "You did not clean room twelve.",
+    "text": "On Friday, room twelve was locked. The nurse did not have the key.",
+    "facts": [
+      {"kind": "when", "fact": "It happened on Friday."},
+      {"kind": "place", "fact": "The room was room twelve."},
+      {"kind": "what", "fact": "The room was locked."},
+      {"kind": "not", "fact": "The nurse did not have the key."}
+    ]
+  },
+  {
+    "id": "A16",
+    "job": "hospital cleaning",
+    "accusation": "You left your cart in the hallway.",
+    "text": "Yesterday, I left my cart by the elevator for three minutes.",
+    "facts": [
+      {"kind": "when", "fact": "It happened yesterday."},
+      {"kind": "place", "fact": "The cart was by the elevator."},
+      {"kind": "number", "fact": "The cart was there for three minutes."}
+    ]
+  },
+  {
+    "id": "A17",
+    "job": "hospital cleaning",
+    "accusation": "You used the wrong soap on the floor.",
+    "text": "My boss gave me the blue bottle. Nobody showed me a different one.",
+    "facts": [
+      {"kind": "who", "fact": "The boss gave the worker the bottle."},
+      {"kind": "what", "fact": "The bottle was blue."},
+      {"kind": "not", "fact": "Nobody showed the worker a different bottle."}
+    ]
+  },
+  {
+    "id": "A18",
+    "job": "hospital cleaning",
+    "accusation": "You skipped the second floor.",
+    "text": "Last week, my boss moved me to the fourth floor. Carlos cleans the second floor now.",
+    "facts": [
+      {"kind": "when", "fact": "The worker was moved last week."},
+      {"kind": "who", "fact": "The boss moved the worker."},
+      {"kind": "place", "fact": "The worker was moved to the fourth floor."},
+      {"kind": "who", "fact": "Carlos cleans the second floor now."}
+    ]
+  },
+  {
+    "id": "A19",
+    "job": "hospital cleaning",
+    "accusation": "You were sitting down when you should have been working.",
+    "text": "At three o'clock, I was on my break. I sat for fifteen minutes.",
+    "facts": [
+      {"kind": "when", "fact": "The break was at three o'clock."},
+      {"kind": "what", "fact": "The worker was on a break."},
+      {"kind": "number", "fact": "The worker sat for fifteen minutes."}
+    ]
+  },
+  {
+    "id": "A20",
+    "job": "hospital cleaning",
+    "accusation": "You did not sign the cleaning sheet.",
+    "text": "This morning, I cleaned eight rooms. I did not sign the sheet for one room.",
+    "facts": [
+      {"kind": "when", "fact": "It happened this morning."},
+      {"kind": "number", "fact": "The worker cleaned eight rooms."},
+      {"kind": "not", "fact": "The worker did not sign the sheet for one room."}
+    ]
+  },
+  {
+    "id": "A21",
+    "job": "hospital cleaning",
+    "accusation": "You went into an office without permission.",
+    "text": "On Wednesday, the doctor asked me to clean her office. The door was open.",
+    "facts": [
+      {"kind": "when", "fact": "It happened on Wednesday."},
+      {"kind": "who", "fact": "The doctor asked the worker to clean."},
+      {"kind": "place", "fact": "The place to clean was the doctor's office."},
+      {"kind": "what", "fact": "The door was open."}
+    ]
+  },
+  {
+    "id": "A22",
+    "job": "shop",
+    "accusation": "Your cash drawer was forty dollars short.",
+    "text": "On Saturday, two other people used my register. The money was right before lunch.",
+    "facts": [
+      {"kind": "when", "fact": "It happened on Saturday."},
+      {"kind": "number", "fact": "Two other people used the worker's register."},
+      {"kind": "when", "fact": "The money was right before lunch."}
+    ]
+  },
+  {
+    "id": "A23",
+    "job": "shop",
+    "accusation": "You were rude to a customer.",
+    "text": "The customer talked fast, and I did not understand her. I gave her a pen and paper.",
+    "facts": [
+      {"kind": "who", "fact": "The person who talked fast was a customer."},
+      {"kind": "not", "fact": "The worker did not understand the customer."},
+      {"kind": "what", "fact": "The worker gave the customer a pen and paper."}
+    ]
+  },
+  {
+    "id": "A24",
+    "job": "shop",
+    "accusation": "You closed the shop early.",
+    "text": "On Sunday, I closed the shop at six. The sign on the door says six.",
+    "facts": [
+      {"kind": "when", "fact": "The worker closed the shop on Sunday."},
+      {"kind": "when", "fact": "The worker closed the shop at six."},
+      {"kind": "what", "fact": "The sign on the door says six."}
+    ]
+  },
+  {
+    "id": "A25",
+    "job": "shop",
+    "accusation": "You gave a discount to a friend.",
+    "text": "I don't know that man. Susan gave him the discount.",
+    "facts": [
+      {"kind": "not", "fact": "The worker does not know the man."},
+      {"kind": "who", "fact": "Susan gave the man the discount."}
+    ]
+  },
+  {
+    "id": "A26",
+    "job": "shop",
+    "accusation": "You used your phone while you were working.",
+    "text": "I used my phone to type to a customer. I did not text my friends.",
+    "facts": [
+      {"kind": "what", "fact": "The worker used the phone to type."},
+      {"kind": "who", "fact": "The worker was typing to a customer."},
+      {"kind": "not", "fact": "The worker did not text friends."}
+    ]
+  },
+  {
+    "id": "A27",
+    "job": "shop",
+    "accusation": "You did not open the shop on time.",
+    "text": "On Thursday, my boss had the only key. He came at nine thirty.",
+    "facts": [
+      {"kind": "when", "fact": "It happened on Thursday."},
+      {"kind": "who", "fact": "The boss had the only key."},
+      {"kind": "when", "fact": "The boss came at nine thirty."}
+    ]
+  },
+  {
+    "id": "A28",
+    "job": "shop",
+    "accusation": "You left customers waiting too long.",
+    "text": "Yesterday, I worked alone for four hours. Two workers did not come.",
+    "facts": [
+      {"kind": "when", "fact": "It happened yesterday."},
+      {"kind": "number", "fact": "The worker was alone for four hours."},
+      {"kind": "number", "fact": "The number of other workers who were missing was two."},
+      {"kind": "not", "fact": "The other workers did not come."}
+    ]
+  },
+  {
+    "id": "A29",
+    "job": "office",
+    "accusation": "You missed the team meeting.",
+    "text": "On Tuesday, the meeting had no interpreter. I asked for one two weeks before.",
+    "facts": [
+      {"kind": "when", "fact": "The meeting was on Tuesday."},
+      {"kind": "not", "fact": "There was no interpreter at the meeting."},
+      {"kind": "number", "fact": "The worker asked for an interpreter two weeks before."}
+    ]
+  },
+  {
+    "id": "A30",
+    "job": "office",
+    "accusation": "You did not answer an important email.",
+    "text": "On Monday, I answered the email at four. I sent it to Karen.",
+    "facts": [
+      {"kind": "when", "fact": "The worker answered on Monday."},
+      {"kind": "when", "fact": "The worker answered at four."},
+      {"kind": "who", "fact": "The worker sent the answer to Karen."}
+    ]
+  },
+  {
+    "id": "A31",
+    "job": "office",
+    "accusation": "You sent a report with mistakes in it.",
+    "text": "Brian changed the numbers after I finished. My report had no mistakes.",
+    "facts": [
+      {"kind": "who", "fact": "Brian changed the numbers."},
+      {"kind": "when", "fact": "The numbers were changed after the worker finished."},
+      {"kind": "not", "fact": "The worker's report had no mistakes."}
+    ]
+  },
+  {
+    "id": "A32",
+    "job": "office",
+    "accusation": "You left the office early.",
+    "text": "On Friday, I left one hour early because my boss said I could.",
+    "facts": [
+      {"kind": "when", "fact": "It happened on Friday."},
+      {"kind": "number", "fact": "The worker left one hour early."},
+      {"kind": "who", "fact": "The boss said the worker could leave."}
+    ]
+  },
+  {
+    "id": "A33",
+    "job": "office",
+    "accusation": "You missed the deadline.",
+    "text": "My boss told me the deadline was June tenth. I finished on June ninth.",
+    "facts": [
+      {"kind": "who", "fact": "The boss told the worker the deadline."},
+      {"kind": "when", "fact": "The deadline was June tenth."},
+      {"kind": "when", "fact": "The worker finished on June ninth."}
+    ]
+  },
+  {
+    "id": "A34",
+    "job": "office",
+    "accusation": "You shared a private file.",
+    "text": "I sent the file to one person, my boss. I did not send it to the team.",
+    "facts": [
+      {"kind": "number", "fact": "The worker sent the file to one person."},
+      {"kind": "who", "fact": "The worker sent the file to the boss."},
+      {"kind": "not", "fact": "The worker did not send the file to the team."}
+    ]
+  },
+  {
+    "id": "A35",
+    "job": "office",
+    "accusation": "You do not take part in meetings.",
+    "text": "Last month, I went to five meetings. Only one meeting had an interpreter.",
+    "facts": [
+      {"kind": "when", "fact": "The meetings were last month."},
+      {"kind": "number", "fact": "The worker went to five meetings."},
+      {"kind": "number", "fact": "Only one meeting had an interpreter."}
+    ]
+  },
+  {
+    "id": "A36",
+    "job": "delivery",
+    "accusation": "You delivered a package to the wrong house.",
+    "text": "The address on the box was wrong. I texted the customer, and she came outside.",
+    "facts": [
+      {"kind": "what", "fact": "The address on the box was wrong."},
+      {"kind": "who", "fact": "The worker texted the customer."},
+      {"kind": "what", "fact": "The customer came outside."}
+    ]
+  },
+  {
+    "id": "A37",
+    "job": "delivery",
+    "accusation": "You brought the van back late.",
+    "text": "On Wednesday, traffic was bad. I brought the van back at seven, not nine.",
+    "facts": [
+      {"kind": "when", "fact": "It happened on Wednesday."},
+      {"kind": "what", "fact": "Traffic was bad."},
+      {"kind": "when", "fact": "The worker brought the van back at seven."},
+      {"kind": "not", "fact": "The worker did not bring the van back at nine."}
+    ]
+  },
+  {
+    "id": "A38",
+    "job": "delivery",
+    "accusation": "You lost a package.",
+    "text": "On Tuesday, I gave the package to an old man at the front door.",
+    "facts": [
+      {"kind": "when", "fact": "It happened on Tuesday."},
+      {"kind": "who", "fact": "The worker gave the package to an old man."},
+      {"kind": "place", "fact": "It happened at the front door."}
+    ]
+  },
+  {
+    "id": "A39",
+    "job": "delivery",
+    "accusation": "You did not finish your route.",
+    "text": "Yesterday, I had thirty packages. I delivered all of them before five.",
+    "facts": [
+      {"kind": "when", "fact": "It happened yesterday."},
+      {"kind": "number", "fact": "The worker had thirty packages."},
+      {"kind": "what", "fact": "The worker delivered all of the packages."},
+      {"kind": "when", "fact": "The worker finished before five."}
+    ]
+  },
+  {
+    "id": "A40",
+    "job": "delivery",
+    "accusation": "You did not knock on the door.",
+    "text": "I knocked and waited three minutes. Nobody opened the door.",
+    "facts": [
+      {"kind": "what", "fact": "The worker knocked."},
+      {"kind": "number", "fact": "The worker waited three minutes."},
+      {"kind": "not", "fact": "Nobody opened the door."}
+    ]
+  },
+  {
+    "id": "A41",
+    "job": "delivery",
+    "accusation": "You took the van home without asking.",
+    "text": "I did not take the van home. I parked it behind the store.",
+    "facts": [
+      {"kind": "not", "fact": "The worker did not take the van home."},
+      {"kind": "place", "fact": "The worker parked the van behind the store."}
+    ]
+  },
+  {
+    "id": "A42",
+    "job": "delivery",
+    "accusation": "You did not get a signature.",
+    "text": "On Friday, the woman signed the paper. My boss lost it after that.",
+    "facts": [
+      {"kind": "when", "fact": "The paper was signed on Friday."},
+      {"kind": "who", "fact": "A woman signed the paper."},
+      {"kind": "who", "fact": "The boss lost the paper."}
+    ]
+  },
+  {
+    "id": "A43",
+    "job": "school",
+    "accusation": "You left the classroom during lunch.",
+    "text": "On Monday, Mrs. Green watched the class for me. I was gone two minutes.",
+    "facts": [
+      {"kind": "when", "fact": "It happened on Monday."},
+      {"kind": "who", "fact": "Mrs. Green watched the class."},
+      {"kind": "number", "fact": "The worker was gone two minutes."}
+    ]
+  },
+  {
+    "id": "A44",
+    "job": "school",
+    "accusation": "You missed the staff training.",
+    "text": "Nobody told me about the training. The email went to my old address.",
+    "facts": [
+      {"kind": "not", "fact": "Nobody told the worker about the training."},
+      {"kind": "place", "fact": "The email went to the worker's old address."}
+    ]
+  },
+  {
+    "id": "A45",
+    "job": "school",
+    "accusation": "You did not lock the gym.",
+    "text": "Last night, I locked the gym at eight. The coach opened it again.",
+    "facts": [
+      {"kind": "when", "fact": "It happened last night."},
+      {"kind": "when", "fact": "The worker locked the gym at eight."},
+      {"kind": "place", "fact": "The place was the gym."},
+      {"kind": "who", "fact": "The coach opened the gym again."}
+    ]
+  },
+  {
+    "id": "A46",
+    "job": "school",
+    "accusation": "You did not set up the chairs for the parents.",
+    "text": "Yesterday, I put sixty chairs in the library. The parents went to the gym.",
+    "facts": [
+      {"kind": "when", "fact": "It happened yesterday."},
+      {"kind": "number", "fact": "The worker put out sixty chairs."},
+      {"kind": "place", "fact": "The worker put the chairs in the library."},
+      {"kind": "place", "fact": "The parents went to the gym."}
+    ]
+  },
+  {
+    "id": "A47",
+    "job": "school",
+    "accusation": "You let a parent in without a badge.",
+    "text": "This morning, the father showed me his badge at the front desk.",
+    "facts": [
+      {"kind": "when", "fact": "It happened this morning."},
+      {"kind": "who", "fact": "The person with the badge was the father."},
+      {"kind": "what", "fact": "The father showed his badge."},
+      {"kind": "place", "fact": "It happened at the front desk."}
+    ]
+  },
+  {
+    "id": "A48",
+    "job": "school",
+    "accusation": "You do not answer your radio.",
+    "text": "In September, I asked for text messages. I can't hear a radio.",
+    "facts": [
+      {"kind": "when", "fact": "The worker asked in September."},
+      {"kind": "what", "fact": "The worker asked for text messages."},
+      {"kind": "what", "fact": "The worker cannot hear a radio."}
+    ]
+  },
+  {
+    "id": "A49",
+    "job": "hotel",
+    "accusation": "You did not clean enough rooms.",
+    "text": "On Sunday, I cleaned fourteen rooms alone. My partner did not come to work.",
+    "facts": [
+      {"kind": "when", "fact": "It happened on Sunday."},
+      {"kind": "number", "fact": "The worker cleaned fourteen rooms."},
+      {"kind": "who", "fact": "The person missing was the worker's partner."},
+      {"kind": "not", "fact": "The partner did not come to work."}
+    ]
+  },
+  {
+    "id": "A50",
+    "job": "hotel",
+    "accusation": "You took money from a guest's room.",
+    "text": "I did not take money. The guest left ten dollars on the table for me.",
+    "facts": [
+      {"kind": "not", "fact": "The worker did not take money."},
+      {"kind": "who", "fact": "The guest left the money for the worker."},
+      {"kind": "number", "fact": "The guest left ten dollars."},
+      {"kind": "place", "fact": "The money was on the table."}
+    ]
+  },
+  {
+    "id": "A51",
+    "job": "hotel",
+    "accusation": "You did not change the sheets in room twenty.",
+    "text": "The guest told me not to come in. I left clean sheets outside the door.",
+    "facts": [
+      {"kind": "who", "fact": "The guest spoke to the worker."},
+      {"kind": "not", "fact": "The guest told the worker not to come in."},
+      {"kind": "what", "fact": "The worker left clean sheets."},
+      {"kind": "place", "fact": "The sheets were left outside the door."}
+    ]
+  },
+  {
+    "id": "A52",
+    "job": "hotel",
+    "accusation": "You did not wear your uniform.",
+    "text": "On Thursday, my uniform was in the wash. My boss gave me a black shirt.",
+    "facts": [
+      {"kind": "when", "fact": "It happened on Thursday."},
+      {"kind": "place", "fact": "The uniform was in the wash."},
+      {"kind": "who", "fact": "The boss gave the worker a shirt."},
+      {"kind": "what", "fact": "The shirt was black."}
+    ]
+  },
+  {
+    "id": "A53",
+    "job": "hotel",
+    "accusation": "You ignored a guest at the front desk.",
+    "text": "I was helping a different guest. Amy helped him after one minute.",
+    "facts": [
+      {"kind": "what", "fact": "The worker was helping a different guest."},
+      {"kind": "who", "fact": "Amy helped the guest who was waiting."},
+      {"kind": "number", "fact": "The guest got help after one minute."}
+    ]
+  },
+  {
+    "id": "A54",
+    "job": "hotel",
+    "accusation": "You lost a room key.",
+    "text": "Last Saturday, I put the key in the top drawer. Three people use that drawer.",
+    "facts": [
+      {"kind": "when", "fact": "It happened last Saturday."},
+      {"kind": "what", "fact": "The worker put the key away."},
+      {"kind": "place", "fact": "The key went in the top drawer."},
+      {"kind": "number", "fact": "Three people use the drawer."}
+    ]
+  },
+  {
+    "id": "A55",
+    "job": "factory",
+    "accusation": "You packed the wrong lids with the jars.",
+    "text": "At noon, the lids changed. Nobody told me about the change.",
+    "facts": [
+      {"kind": "when", "fact": "The lids changed at noon."},
+      {"kind": "what", "fact": "The lids changed."},
+      {"kind": "not", "fact": "Nobody told the worker about the change."}
+    ]
+  },
+  {
+    "id": "A56",
+    "job": "factory",
+    "accusation": "You were not at your table during the shift.",
+    "text": "On Tuesday, James covered my table. I went to get more tape.",
+    "facts": [
+      {"kind": "when", "fact": "It happened on Tuesday."},
+      {"kind": "who", "fact": "James covered the worker's table."},
+      {"kind": "what", "fact": "The worker went to get more tape."}
+    ]
+  },
+  {
+    "id": "A57",
+    "job": "factory",
+    "accusation": "You were talking and not working.",
+    "text": "This morning, Daniel asked me where the boxes were. We signed for one minute.",
+    "facts": [
+      {"kind": "when", "fact": "It happened this morning."},
+      {"kind": "who", "fact": "Daniel asked the worker a question."},
+      {"kind": "what", "fact": "Daniel asked where the boxes were."},
+      {"kind": "number", "fact": "They signed for one minute."}
+    ]
+  },
+  {
+    "id": "A58",
+    "job": "factory",
+    "accusation": "You worked too slowly.",
+    "text": "Last week, I packed two hundred boxes a day. The goal was one hundred fifty.",
+    "facts": [
+      {"kind": "when", "fact": "It happened last week."},
+      {"kind": "number", "fact": "The worker packed two hundred boxes a day."},
+      {"kind": "number", "fact": "The goal was one hundred fifty boxes."}
+    ]
+  },
+  {
+    "id": "A59",
+    "job": "factory",
+    "accusation": "You took two breaks in one morning.",
+    "text": "Yesterday, I took one break at ten. I did not take a second break.",
+    "facts": [
+      {"kind": "when", "fact": "It happened yesterday."},
+      {"kind": "when", "fact": "The break was at ten."},
+      {"kind": "number", "fact": "The worker took one break."},
+      {"kind": "not", "fact": "The worker did not take a second break."}
+    ]
+  },
+  {
+    "id": "A60",
+    "job": "factory",
+    "accusation": "You did not clock out.",
+    "text": "On Friday, the clock was not working. I wrote my time on paper, and Rosa signed it.",
+    "facts": [
+      {"kind": "when", "fact": "It happened on Friday."},
+      {"kind": "not", "fact": "The clock was not working."},
+      {"kind": "what", "fact": "The worker wrote the time on paper."},
+      {"kind": "who", "fact": "Rosa signed the paper."}
+    ]
+  }
+]
