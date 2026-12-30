@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Clip } from './clip';
 import { SignIt } from './reply-signed';
+import { framedCamera } from '@/lib/signer-picture';
 import { openAsk, sendSaid, type Asked, type Said } from '@/lib/witness';
 
 /** Long enough for what one person saw, and small enough to send. */
@@ -62,7 +63,7 @@ export function WitnessPage({ id }: { id: string }) {
   async function sign() {
     setProblem('');
     try {
-      const stream = await navigator.mediaDevices.getUserMedia({ video: { width: 640, height: 480, frameRate: 30 } });
+      const { stream, stop } = await framedCamera();
       setState('signing');
       camera.current!.srcObject = stream;
       const type = ['video/mp4;codecs=avc3.42E01F', 'video/mp4;codecs=avc1.42E01F', 'video/webm;codecs=vp9', 'video/webm'].find((name) => MediaRecorder.isTypeSupported(name));
@@ -72,7 +73,7 @@ export function WitnessPage({ id }: { id: string }) {
       one.ondataavailable = ({ data }) => parts.push(data);
       one.onstop = async () => {
         window.clearTimeout(limit);
-        stream.getTracks().forEach((track) => track.stop());
+        stop();
         setState('writing');
         try {
           const blob = new Blob(parts, { type: one.mimeType.split(';')[0] });

@@ -10,7 +10,7 @@ export async function POST(request: Request) {
     const clip = (await request.formData()).get('clip');
     if (!(clip instanceof File)) return Response.json({ error: 'No recording.' }, { status: 400 });
     const words = await readRecording(Buffer.from(await clip.arrayBuffer()), clip.type.split(';')[0]);
-    if (!words.trim()) return Response.json({ error: 'No signing was read. Check the light and that both hands are in the picture, then try again.' }, { status: 422 });
+    if (!words.trim()) return Response.json({ error: 'No signing was read. Come a little closer, check the light and that both hands are in the picture, then try again.' }, { status: 422 });
     return Response.json({ words });
   } catch (error) {
     return failed('signing', error);

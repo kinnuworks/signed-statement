@@ -1,4 +1,6 @@
 // Calls to the Sign-Speak API that need our secret key. The key never leaves the server.
+import { withoutCredits } from '../credits.ts';
+
 const API = 'https://api.sign-speak.com/v1';
 
 async function call(method: 'GET' | 'POST', path: string, body?: unknown, preview?: string) {
@@ -62,5 +64,5 @@ async function readFile(path: string, model: string, file: Buffer, mimeType: str
     job = await call('GET', `${path}/${job.id}`);
   }
   if (job.status !== 'completed') throw new Error(`The recording was not read (${job.status})`);
-  return String(job.text ?? job.output?.text ?? '').trim();
+  return withoutCredits(String(job.text ?? job.output?.text ?? ''));
 }
