@@ -4,52 +4,32 @@ This plan is written and committed before any evaluation run. The commit hash an
 
 There are no real users in this evaluation. Nobody was recruited, messaged or contacted for it, and our own traffic counts as testing, never as usage.
 
+Before this plan we tried the comparison on ten pairs of sentences while building the prototype. Those sentences are not in the test set.
+
 ## Question
-<The one question the evaluation answers, in a sentence. If the project makes no measurable claim, write "n/a: <reason>" here and leave the rest of the plan as it is.>
+When the app reads a signed answer wrong, does it notice before the English can go on the page?
 
 ## Metric and threshold
-- Metric: <what is measured, and how it is computed>
-- Threshold: <the value that counts as success>
-- Interval: 95%, from `python3 evidence/interval.py` (Wilson for k of n, bootstrap for a mean or a difference)
+- Metric 1, caught: of the answers whose first reading gets at least one listed fact wrong, the share where the app asks the person to look again. Threshold: 80%.
+- Metric 2, needless questions: of the answers whose first reading gets every listed fact right, the share where the app asks anyway. Threshold: at most 25%.
+- Metric 3, claims: on 20 made-up warnings, the share of accusations the app lists, and the number of listed accusations whose words are not in the paper. Threshold: 95% listed, none invented.
+- Interval: 95%, from `python3 evidence/interval.py` (Wilson for k of n)
 
 ## Data
-- Dataset: <name, link and licence>
-- Version or hash: <release, date, or the SHA-256 of the file the rerun downloads>
-- Split: <by time where possible: the building slice and the test slice, with their dates. The test slice is never opened while building.>
+- Dataset: 60 short answers to a warning at work and 20 warnings, all written by us, in `evidence/answers.json` and `evidence/warnings.json`. Each answer lists its facts: who, when, how many or how long, where, and anything that did not happen.
+- Signing: Sign-Speak's avatars sign the answers. No person signs in this test, so it says nothing about how a real signer would be read.
+- Version or hash: SHA-256 of both files, committed before the first run.
+- Split: none of these answers is used while building. Building uses the prototype's own sentences.
 
 ## Baseline
-- Whose: <a baseline someone else published, with a link, and its score on this split if they report one>
+- Whose: Sign-Speak's IRIS 5 Glance alone, taken as it comes, which is what an app gets with one reading. It never asks, so it catches none; the number that matters beside it is how many of its 60 readings have a wrong fact.
 
 ## Success rule
-<The exact rule, decided now. For example: "the metric beats the baseline on the test slice, and the low end of its 95% interval is above the baseline's score.">
+Both thresholds in metrics 1 and 2 are met on the 60 answers, in one run, with no answer dropped. If a call to the API fails it is retried; an answer that still has no reading counts as not caught.
 
 ## Models and seeds
-- Models: <"none", or "an AI model". The exact model name and version appear only where a submission form asks which AI tools were used.>
-- Seeds: <every random seed the rerun uses>
+- Models: IRIS 5 Glance for the first reading, IRIS 5 Gaze for the second, and an AI model that compares them. A different AI model marks each listed fact right or wrong without knowing which reading it sees or what the app decided. We read every verdict of "wrong" by hand, and every correction we make to a verdict is listed.
+- Seeds: none; temperature 0 where the model has one.
 
 ## How results are reported
-Every result names its kind at first mention, gives n, the source, the period and a 95% interval, and links its rerun command and commit. Measured numbers and estimates are kept apart, and failures are shown next to successes.
-
-| Kind | Label at first mention | Travels with the number | Never used for this kind |
-|---|---|---|---|
-| Replay on public data | Back-test on public data (<dataset>, <years>) | n records, source and licence, period, whose baseline, 95% interval, rerun command and commit | `users`, `patients helped`, `customers`, `pilot`, `deployed with`, `proven`, `clinically validated` |
-| Estimate from a replay | Estimate, not an observed result | the assumptions, and the data fields used to price it | `impact achieved`, `saved X hours for users`, `lives saved` |
-| Real public system | Test transactions from wallets we control (addresses listed), or replayed in our own forks | counts, links, addresses | `users`, `volume`, `traction` |
-| Break test | Our own break test (we tried to make it fail) | what we tried, how many attempts, what broke and what we fixed | `users`, `testers`, `validated` |
-
-The README and the submission text open their evidence section with one line before any number:
-
-> Evidence, stated plainly: no real users yet; it was built for this hackathon. Instead: <a back-test on <dataset> against <published baseline>>, <test transactions from wallets we control>, <our own break test of <the main claim>>. Each one reruns from the repo with one command.
-
-Then one card per claim:
-
-> Claim: <product> <does k of n <cases>> at <budget>.
-> Evidence type: <label from the table above>, not real users.
-> Data: <dataset, link, licence>, <period>, <n rows>. Baseline: <source> scores <x> on the same split.
-> Result: <y> (95% interval <a> to <b>).
-> Rerun: `<command>` at commit <hash>. Limits: <historical data, no live behaviour; any specific skew>.
-
-Then a short limits paragraph, in numbers: zero real users, the interval, the data's years, and the next real test, with the metric and threshold that would change the conclusion.
-
-## Changes after the first run
-<None yet. Each change: the date, what changed, and why.>
+Every result names its kind at first mention ("our own break test"), gives n, the period and a 95% interval, and links its rerun command and commit. Measured numbers and estimates are kept apart, and failures are shown next to successes.
