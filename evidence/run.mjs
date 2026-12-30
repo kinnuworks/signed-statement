@@ -5,6 +5,7 @@
 // Needs Node 26 and ffmpeg, and the keys in .env.local.
 //
 //   node evidence/run.mjs          the 60 answers and 20 warnings
+//   node evidence/run.mjs --people the 60 clips of people signing, from people/PLAN.md
 //   node evidence/run.mjs --dry    two building sentences and one building warning, to prove the plumbing
 import { execFile, execFileSync } from 'node:child_process';
 import { createHash, randomUUID } from 'node:crypto';
@@ -15,7 +16,10 @@ import { promisify } from 'node:util';
 const HERE = fileURLToPath(new URL('.', import.meta.url));
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const DRY = process.argv.includes('--dry');
-const DATA = HERE + (DRY ? 'data/dry/' : 'data/');
+const PEOPLE = process.argv.includes('--people'); // people sign instead of an avatar, see people/PLAN.md
+const SET = HERE + (PEOPLE ? 'people/' : '');
+const DATA = SET + (DRY ? 'data/dry/' : 'data/');
+const PUBLIC_CLIPS = 'https://huggingface.co/datasets/facebook/2M-Flores-ASL/resolve/b450c1a427738e78f06362fc4619674f5d74f774/';
 const API = 'https://api.sign-speak.com/v1';
 const AT_ONCE = 6;
 const POLL_MS = 2000; // 6 answers with 2 readings each stay well under 600 requests a minute
@@ -144,6 +148,14 @@ async function makeClip(text, avatar, file) {
   return { ...job, output };
 }
 
+/** A public recording of a person, made the size of a webcam picture. */
+async function fetchClip(source, file) {
+  const small = ['-vf', 'scale=640:-2,fps=30', '-pix_fmt', 'yuv420p', '-c:v', 'libx264', '-crf', '20'];
+  await threeTimes(() => run('ffmpeg', ['-v', 'error', '-y', '-i', PUBLIC_CLIPS + source, '-an', ...small, '-f', 'mp4', file + '.part']));
+  renameSync(file + '.part', file);
+  return { source };
+}
+
 async function readClip(file, model) {
   const data = readFileSync(file).toString('base64');
   const job = await runJob('/sign/translations', { model, input: { data, mime_type: 'video/mp4' } });
@@ -171,7 +183,7 @@ async function doAnswer(answer, avatar, compareReadings) {
   const unread = Object.keys(READERS).filter((name) => !record[name]);
   if (unread.length && !existsSync(clip)) {
     delete record.clip;
-    await step('clip', () => makeClip(answer.text, avatar, clip));
+    await step('clip', () => (answer.file ? fetchClip(answer.file, clip) : makeClip(answer.text, avatar, clip)));
   }
   if (existsSync(clip)) {
     // Both readings finish, or fail, before a Stop is passed on.
@@ -223,15 +235,15 @@ async function inPool(tasks) {
 
 /** The real run only starts from committed files, and only continues on the same test set. */
 function checkStart() {
-  const tested = ['evidence/EVAL_PLAN.md', 'evidence/answers.json', 'evidence/warnings.json', 'evidence/run.mjs', 'lib'];
+  const tested = PEOPLE ? ['evidence/people', 'evidence/run.mjs', 'lib'] : ['evidence/EVAL_PLAN.md', 'evidence/answers.json', 'evidence/warnings.json', 'evidence/run.mjs', 'lib'];
   const changed = git('status', '--porcelain', '--', ...tested);
   if (changed) throw new Error(`Commit these before the run, so the record shows what was tested:\n${changed}`);
 
   const now = {
     time: new Date().toISOString(),
     commit: git('rev-parse', 'HEAD'),
-    answers_sha256: sha256(HERE + 'answers.json'),
-    warnings_sha256: sha256(HERE + 'warnings.json'),
+    answers_sha256: sha256(SET + 'answers.json'),
+    warnings_sha256: PEOPLE ? undefined : sha256(HERE + 'warnings.json'),
   };
   const file = DATA + 'run.json';
   const record = existsSync(file) ? readJson(file) : { starts: [] };
@@ -258,8 +270,8 @@ async function main() {
   } else {
     checkStart();
   }
-  const answers = DRY ? DRY_ANSWERS : readJson(HERE + 'answers.json');
-  const warnings = DRY ? DRY_WARNINGS : readJson(HERE + 'warnings.json');
+  const answers = DRY ? DRY_ANSWERS : readJson(SET + 'answers.json');
+  const warnings = DRY ? DRY_WARNINGS : PEOPLE ? [] : readJson(HERE + 'warnings.json');
 
   const began = Date.now();
   const { failures, stop } = await inPool([
@@ -274,7 +286,7 @@ async function main() {
     console.log(`Not finished:\n  ${failures.join('\n  ')}\nRun the same command again to do only what is missing.`);
     process.exitCode = 1;
   } else {
-    console.log(`Everything has a result. Next: node evidence/score.mjs${DRY ? ' --dry' : ''}`);
+    console.log(`Everything has a result. Next: node evidence/score.mjs${DRY ? ' --dry' : PEOPLE ? ' --people' : ''}`);
   }
 }
 

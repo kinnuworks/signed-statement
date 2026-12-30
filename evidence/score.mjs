@@ -3,6 +3,7 @@
 // at a time and is not told which model read it or what the app decided.
 //
 //   node evidence/score.mjs          score the run
+//   node evidence/score.mjs --people  score the clips of people signing
 //   node evidence/score.mjs --dry    score the building sentences from run.mjs --dry
 //
 // To correct a mark by hand, open data/verdicts.json, set "hand" to "right" or "wrong", say why in
@@ -14,8 +15,9 @@ import { fileURLToPath } from 'node:url';
 const HERE = fileURLToPath(new URL('.', import.meta.url));
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const DRY = process.argv.includes('--dry');
-const DATA = HERE + (DRY ? 'data/dry/' : 'data/');
-const SET = DRY ? DATA : HERE;
+const PEOPLE = process.argv.includes('--people');
+const DATA = HERE + (PEOPLE ? 'people/' : '') + (DRY ? 'data/dry/' : 'data/');
+const SET = DRY ? DATA : HERE + (PEOPLE ? 'people/' : '');
 const VERDICTS = DATA + 'verdicts.json';
 const MARKER = { url: 'https://api.studio.nebius.com/v1/chat/completions', model: 'deepseek-ai/DeepSeek-V4-Pro-0813' };
 const AT_ONCE = 6;
@@ -293,7 +295,7 @@ function reportGaps(answers, records, warnings) {
 async function main() {
   process.loadEnvFile(ROOT + '.env.local');
   const answers = readJson(SET + 'answers.json');
-  const warnings = readJson(SET + 'warnings.json');
+  const warnings = PEOPLE ? [] : readJson(SET + 'warnings.json');
   const records = Object.fromEntries(answers.map(({ id }) => [id, readIfThere(`${DATA}readings/${id}.json`)]));
   if (!Object.values(records).some(Boolean)) throw new Error('There is no run to score yet. Start with node evidence/run.mjs');
 
@@ -302,7 +304,7 @@ async function main() {
   console.log(`${DRY ? 'Dry run, not a result. ' : ''}${answers.length} answers, ${warnings.length} warnings. Marked by ${verdicts.marker}.`);
   reportGaps(answers, records, warnings);
   const success = reportAnswers(answers, records, verdicts);
-  reportWarnings(warnings);
+  if (warnings.length) reportWarnings(warnings);
   heading(`Success rule (metrics 1 and 2): ${verdict(success)}`);
 }
 

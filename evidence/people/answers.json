@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "P641",
+    "file": "data/devtest/devtest_641_0.mp4",
+    "text": "You can also have alloys that include small amounts of non-metallic elements like carbon.",
+    "gloss": "SOME #ALLOY CL:5claw add on OTHER #ELEMENT, NOT METAL. EXAMPLE, #CARBON.",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "Alloys can include other elements that are not metal."
+      },
+      {
+        "kind": "what",
+        "fact": "Carbon is given as an example."
+      }
+    ]
+  },
+  {
+    "id": "P298",
+    "file": "data/devtest/devtest_298_0.mov",
+    "text": "Martelly swore in a new Provisional Electoral Council (CEP) of nine members yesterday.",
+    "gloss": "YESTERDAY U-N CHIEF M-A-R-T-E-L-L-Y SWORE 9 NEW MEMBERS TEMPORARY ELECTION COUNCIL C-E-P FOR HAITI",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "Martelly swore in the new members."
+      },
+      {
+        "kind": "number",
+        "fact": "There are nine members."
+      },
+      {
+        "kind": "when",
+        "fact": "It happened yesterday."
+      },
+      {
+        "kind": "what",
+        "fact": "It is an electoral council."
+      }
+    ]
+  },
+  {
+    "id": "P494",
+    "file": "data/devtest/devtest_494_0.MOV",
+    "text": "At the beginning dress was heavily influenced by the Byzantine culture in the east.",
+    "gloss": "LONG AGO, CLOTHING TEND-TO COPY THEIR EAST AREA #BYZANTINE CULTURE",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "The dress or clothing was influenced by, or copied, Byzantine culture."
+      },
+      {
+        "kind": "when",
+        "fact": "It was at the beginning, or long ago."
+      }
+    ]
+  },
+  {
+    "id": "P287",
+    "file": "data/devtest/devtest_287_0.MOV",
+    "text": "Adekoya has since been in Edinburgh Sheriff Court charged with murdering her son.",
+    "gloss": "A-D-E-K-O-Y-A NOW SINCE IN E-D-I-N-B-U-R-G-H SHERIFF COURT ACCUSE MURDER HER SON",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "The person is Adekoya."
+      },
+      {
+        "kind": "place",
+        "fact": "It was in Edinburgh Sheriff Court."
+      },
+      {
+        "kind": "what",
+        "fact": "The person is charged with, or accused of, murdering their son."
+      }
+    ]
+  },
+  {
+    "id": "P281",
+    "file": "data/devtest/devtest_281_0.mov",
+    "text": "Police superintendent Chandra Shekhar Solanki said the accused appeared in court with covered faces.",
+    "gloss": "POLICE SUPERINTENDENT #CHANDRA #SHEKHAR #SOLANKI SAY ACCUSE FINISH COURT IX-THEY SHOW-UP FACE COVERED.",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "Police superintendent Chandra Shekhar Solanki said it."
+      },
+      {
+        "kind": "what",
+        "fact": "The accused appeared in court with their faces covered."
+      }
+    ]
+  },
+  {
+    "id": "P137",
+    "file": "data/devtest/devtest_137_0.MOV",
+    "text": "Fire rescue crews eventually doused the fire by 11:35 pm.",
+    "gloss": "B-Y TIME 1135PFIRE FINALLY STOP B-Y FIRE RESCUE CREWS",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "Fire rescue crews put out the fire."
+      },
+      {
+        "kind": "when",
+        "fact": "It was out by 11:35 pm."
+      }
+    ]
+  },
+  {
+    "id": "P783",
+    "file": "data/devtest/devtest_783_0.MOV",
+    "text": "The hot chocolate is up to Belgian standards. Fruit juices are pricey but excellent.",
+    "gloss": "HOT CHOCOLATE CHAMP EQUAL THEIR BELIGUM.  FRUIT #JUICE EXPENSIVE #BUT !GOOD!",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "The hot chocolate is as good as Belgian hot chocolate."
+      },
+      {
+        "kind": "what",
+        "fact": "The fruit juices are expensive."
+      },
+      {
+        "kind": "what",
+        "fact": "The fruit juices are good."
+      }
+    ]
+  },
+  {
+    "id": "P30",
+    "file": "data/devtest/devtest_30_0.mov",
+    "text": "The find also grants insight into the evolution of feathers in birds.",
+    "gloss": "THAT DISCOVERY ALSO HELP-US UNDERSTAND BIRDS  THEIR FEATHERS, HOW EVOLVE?",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "The find helps people understand how feathers evolved."
+      },
+      {
+        "kind": "what",
+        "fact": "It is about birds."
+      }
+    ]
+  },
+  {
+    "id": "P396",
+    "file": "data/devtest/devtest_396_0.MOV",
+    "text": "Most of the life of the Hebrew family happened in the open air.",
+    "gloss": "LONG-AGO HEBREW FAMILY TEND-TO LIVE EVERY-DAY OUTSIDE MINGLE",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about the Hebrew family."
+      },
+      {
+        "kind": "place",
+        "fact": "Most of their life happened outside."
+      }
+    ]
+  },
+  {
+    "id": "P518",
+    "file": "data/devtest/devtest_518_0.MOV",
+    "text": "The Internet combines elements of both mass and interpersonal communication.",
+    "gloss": "INTERNET //WHAT\\\\ COMMUNICATION INFORMATION SPREAD PLUS DEAL-WITH , COMMUNICATE ONE-ON-ONE",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "It is about the internet."
+      },
+      {
+        "kind": "what",
+        "fact": "It combines mass communication and communication between individuals."
+      }
+    ]
+  },
+  {
+    "id": "P740",
+    "file": "data/devtest/devtest_740_0.MOV",
+    "text": "Most districts are served by small Japanese Coaster Buses, which are comfortable and sturdy.",
+    "gloss": "MOST DISTRICT HAVE SMALL JAPAN #COASTER #BUS  THEY STRONG PLUS COMFORTABLE.",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "Most districts have small Japanese Coaster buses."
+      },
+      {
+        "kind": "what",
+        "fact": "The buses are comfortable."
+      },
+      {
+        "kind": "what",
+        "fact": "The buses are strong."
+      }
+    ]
+  },
+  {
+    "id": "P590",
+    "file": "data/devtest/devtest_590_0.MOV",
+    "text": "These couples may choose to make an adoption plan for their baby.",
+    "gloss": "IF COUPLE DISCUSS WELL CAN'T BABY GROW-UP IX CAN PLAN #ADOPTION PLAN",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about couples."
+      },
+      {
+        "kind": "what",
+        "fact": "They may plan adoption for their baby."
+      }
+    ]
+  },
+  {
+    "id": "P939",
+    "file": "data/devtest/devtest_939_0.MOV",
+    "text": "Moldova is a multi-ethnic republic that has suffered from ethnic conflict.",
+    "gloss": "#MOLDOVA SELF GOVERNMENT IX THEIR THEY HAVE LOT DIFFERENT++ #ETHNIC GROUP++IX !SUFFER! LOT CONFLICT+++",
+    "facts": [
+      {
+        "kind": "place",
+        "fact": "It is about Moldova."
+      },
+      {
+        "kind": "what",
+        "fact": "It has many ethnic groups."
+      },
+      {
+        "kind": "what",
+        "fact": "It has suffered from conflict."
+      }
+    ]
+  },
+  {
+    "id": "P51",
+    "file": "data/devtest/devtest_51_0.MOV",
+    "text": "The Iraq Study Group presented its report at 12.00 GMT today.",
+    "gloss": "TODAY TIME 12 #GMT #IRAQ STUDY GROUP FINISH RELEASE REPORT.",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "The Iraq Study Group presented the report."
+      },
+      {
+        "kind": "when",
+        "fact": "It was at 12.00 GMT."
+      },
+      {
+        "kind": "when",
+        "fact": "It was today."
+      }
+    ]
+  },
+  {
+    "id": "P380",
+    "file": "data/devtest/devtest_380_0.mov",
+    "text": "Plants make their food from the sun by photosynthesis. They also provide shade.",
+    "gloss": "PLANT MAKE THEIR FOOD FROM SUN HOW #PHOTOSYNTHESIS PLUS PROVIDE SHADE.",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "Plants make their food from the sun."
+      },
+      {
+        "kind": "what",
+        "fact": "They do it by photosynthesis."
+      },
+      {
+        "kind": "what",
+        "fact": "They provide shade."
+      }
+    ]
+  },
+  {
+    "id": "P173",
+    "file": "data/devtest/devtest_173_0.MOV",
+    "text": "The show originally featured amateur voice actors, local to East Texas.",
+    "gloss": "SHOW BEFORE START BING USE VOICE ACTORS NOT PROFESSIONAL MORE RECREATIONAL !THEIR! LOCAL EAST TEXAS THATS-ALL.",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "The show first used voice actors who were amateurs."
+      },
+      {
+        "kind": "place",
+        "fact": "The actors were local to East Texas."
+      }
+    ]
+  },
+  {
+    "id": "P433",
+    "file": "data/devtest/devtest_433_0.MOV",
+    "text": "The 35mm format is actually, somewhat confusingly, 36mm in width by 24mm in height.",
+    "gloss": "35 MM, IRONIC, TRUE-BUSINESS 36MM CL-1-2h width, 24 MM CL-1-2h height.",
+    "facts": [
+      {
+        "kind": "number",
+        "fact": "The format is called 35mm."
+      },
+      {
+        "kind": "number",
+        "fact": "The width is 36mm."
+      },
+      {
+        "kind": "number",
+        "fact": "The height is 24mm."
+      }
+    ]
+  },
+  {
+    "id": "P625",
+    "file": "data/devtest/devtest_625_0.MOV",
+    "text": "This seems sensible, because the Earth doesn't feel as if it's moving, does it?",
+    "gloss": "SEEM MAKE SENSE  RIGHT? FEEL LIKEEARTH NOT MOVE RIGHT QUESTION+",
+    "facts": [
+      {
+        "kind": "not",
+        "fact": "The Earth does not feel as if it is moving."
+      },
+      {
+        "kind": "what",
+        "fact": "This seems sensible, or seems to make sense."
+      }
+    ]
+  },
+  {
+    "id": "P285",
+    "file": "data/devtest/devtest_285_0.mov",
+    "text": "He was initially hospitalised in the James Paget Hospital in Great Yarmouth.",
+    "gloss": "IX STAY HOSPITAL //WHERE\\\\ #JAMES #PAGET HOSPITAL IN #GREAT #YARMOUTH.",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about a man."
+      },
+      {
+        "kind": "place",
+        "fact": "He was in the James Paget Hospital."
+      },
+      {
+        "kind": "place",
+        "fact": "The hospital is in Great Yarmouth."
+      }
+    ]
+  },
+  {
+    "id": "P231",
+    "file": "data/devtest/devtest_231_0.MOV",
+    "text": "The program started at 8:30 p.m. local time (15.00 UTC).",
+    "gloss": "PROGRAM START 8:30 NIGHT LOCAL TIME (SAME 15.00 UTC).",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "The program started."
+      },
+      {
+        "kind": "when",
+        "fact": "It was 8:30 p.m. local time."
+      },
+      {
+        "kind": "when",
+        "fact": "That is 15.00 UTC."
+      }
+    ]
+  },
+  {
+    "id": "P161",
+    "file": "data/devtest/devtest_161_0.MOV",
+    "text": "They are cooler than the surrounding surface in the day and warmer at night.",
+    "gloss": "THEY COOLER THAN AROUND SURFACE DAY, WARMER AT NIGHT.",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "They are cooler than the surrounding surface in the day."
+      },
+      {
+        "kind": "what",
+        "fact": "They are warmer at night."
+      }
+    ]
+  },
+  {
+    "id": "P859",
+    "file": "data/devtest/devtest_859_0.MOV",
+    "text": "The Schengen zone, however, works somewhat like one country in this respect.",
+    "gloss": "WHEN IN #SCHENGEN #ZONE, MEANS WHAT, ONCE YOU ENTER THERE, YOU CAN HOP++ ANYWHERE",
+    "facts": [
+      {
+        "kind": "place",
+        "fact": "It is about the Schengen zone."
+      },
+      {
+        "kind": "what",
+        "fact": "Inside it you can move around as if it were one country."
+      }
+    ]
+  },
+  {
+    "id": "P658",
+    "file": "data/devtest/devtest_658_0.MOV",
+    "text": "Two popular content theories are Maslow's Hierarchy of Needs Theory and Hertzberg's Two Factor Theory.",
+    "gloss": "2 POPULAR CONTENT THEORY LIST-1 #MASLOW'S #HIERARCHY #OF #NEEDS LIST-2 #HERTZBERG'S 2 #FACTOR THEORY.",
+    "facts": [
+      {
+        "kind": "number",
+        "fact": "There are two popular content theories."
+      },
+      {
+        "kind": "who",
+        "fact": "One is Maslow's Hierarchy of Needs."
+      },
+      {
+        "kind": "who",
+        "fact": "One is Hertzberg's Two Factor Theory."
+      }
+    ]
+  },
+  {
+    "id": "P313",
+    "file": "data/devtest/devtest_313_0.MOV",
+    "text": "Six hostages, including the children and elderly, were released early, as were the Filipino photographers.",
+    "gloss": "6 hostages-they include have women, children…released early…same they-Filipino photographers.",
+    "facts": [
+      {
+        "kind": "number",
+        "fact": "Six hostages were released early."
+      },
+      {
+        "kind": "who",
+        "fact": "Children were among them."
+      },
+      {
+        "kind": "who",
+        "fact": "The Filipino photographers were released too."
+      }
+    ]
+  },
+  {
+    "id": "P79",
+    "file": "data/devtest/devtest_79_0.MOV",
+    "text": "U.S. President George W. Bush welcomed the announcement.",
+    "gloss": "#US PRESIDENT #GEORGE #W #BUSH FINISH ACCEPT ANNOUNCEMENT.",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "President George W. Bush did it."
+      },
+      {
+        "kind": "what",
+        "fact": "He welcomed or accepted the announcement."
+      }
+    ]
+  },
+  {
+    "id": "P947",
+    "file": "data/devtest/devtest_947_0.MOV",
+    "text": "In the churchyard, there are interesting marble sculptures of doves over some tombs.",
+    "gloss": "CHURCH OUTSIDE AREA HAVE GRAVE #TOMBS, INTERESTING. CL:B-2H gravestone IX HAVE LITTLE-BIT #MARBLE, SCULPT BIRD CL:BENT V showing a bird pirched on grave HAVE  #MARBLE SCULPTURE",
+    "facts": [
+      {
+        "kind": "place",
+        "fact": "It is in a churchyard, or outside a church."
+      },
+      {
+        "kind": "what",
+        "fact": "There are marble sculptures."
+      },
+      {
+        "kind": "what",
+        "fact": "The sculptures are of birds or doves on tombs."
+      }
+    ]
+  },
+  {
+    "id": "P85",
+    "file": "data/devtest/devtest_85_0.MOV",
+    "text": "Water is spilling over the levee in a section 100 feet wide.",
+    "gloss": "WATER WALL ONE PART 100 #FEET WIDE WATER NOW cl:water-continually-flow-over.",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "Water is spilling over the levee or water wall."
+      },
+      {
+        "kind": "number",
+        "fact": "The section is 100 feet wide."
+      }
+    ]
+  },
+  {
+    "id": "P1011",
+    "file": "data/devtest/devtest_1011_0.MOV",
+    "text": "Workplace harmony is crucial, emphasizing group effort rather than praising individual accomplishments.",
+    "gloss": "THAT WORK+PLACE IMPORTANT //WHAT\\\\ MAINTAIN POSITIVE COOPERATIVE, THEY PRAISE INDIVIDUAL NOT, THEY MORE EMPHASIZE //WHAT\\\\ IX TEAM+WORK",
+    "facts": [
+      {
+        "kind": "place",
+        "fact": "It is about the workplace."
+      },
+      {
+        "kind": "what",
+        "fact": "Group effort or teamwork is what matters."
+      },
+      {
+        "kind": "not",
+        "fact": "Praising individuals is not what matters."
+      }
+    ]
+  },
+  {
+    "id": "P618",
+    "file": "data/devtest/devtest_618_0.MOV",
+    "text": "These relationships help in planning, design, and operations of roadway facilities.",
+    "gloss": "THAT RELATIONSHIP \"those three\" HELP PLAN++ DESIGN AND OPERATE/RUN #OF IX \"those\" ROAD IX--left right LIGHT-FLASH   CL-C 2h BUILDING ROAD   ETCETERA",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "The relationships help in planning."
+      },
+      {
+        "kind": "what",
+        "fact": "They help in design."
+      },
+      {
+        "kind": "what",
+        "fact": "They help in operating roads."
+      }
+    ]
+  },
+  {
+    "id": "P334",
+    "file": "data/devtest/devtest_334_0.MOV",
+    "text": "He referred to the rumors as \"political chatter and silliness\".",
+    "gloss": "C-U-O-M-O-S IX DISCUSS ABOUT RUMOR IX RUN PRESIDENT INVOLVE NO CHATTER SILLY",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "It is about rumors."
+      },
+      {
+        "kind": "what",
+        "fact": "He called them chatter and silly."
+      }
+    ]
+  },
+  {
+    "id": "P114",
+    "file": "data/devtest/devtest_114_0.mov",
+    "text": "The disease is carried by pigs, which then migrates to humans through mosquitos.",
+    "gloss": "PIGS IX CARRY DISEASE PASS-OVER HUMAN B-Y MOSQUITOS",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "The disease is carried by pigs."
+      },
+      {
+        "kind": "what",
+        "fact": "It passes to humans."
+      },
+      {
+        "kind": "what",
+        "fact": "It passes through mosquitos."
+      }
+    ]
+  },
+  {
+    "id": "P902",
+    "file": "data/devtest/devtest_902_0.MOV",
+    "text": "The Sphinx is set as the backdrop and the narrator of a long story.",
+    "gloss": "//UNDERSTAND\\\\ THAT #SPHINX ITSELF MAIN BACKGROUND PLUS TELL STORY",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "The Sphinx is the backdrop."
+      },
+      {
+        "kind": "what",
+        "fact": "The Sphinx tells a long story, or a story."
+      }
+    ]
+  },
+  {
+    "id": "P675",
+    "file": "data/devtest/devtest_675_0.MOV",
+    "text": "The correlation between brain pathology and behaviour supports scientists in their research.",
+    "gloss": "RELATE IX-left BRAIN #PATHOLOGY IX-right BEHAVIOR, RELATE, SUPPORT SCIENCE HIS INVESTIGATE.",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "Brain pathology and behaviour are related."
+      },
+      {
+        "kind": "what",
+        "fact": "This supports scientists in their research."
+      }
+    ]
+  },
+  {
+    "id": "P530",
+    "file": "data/devtest/devtest_530_0.MOV",
+    "text": "Moreover, failure to do so has serious consequences: growth depression, malnutrition, and ultimately death.",
+    "gloss": "SUPPOSE NOT-ENOUGH, WHAT'S-UP? IMPACT HEALTH SERIOUS. EXAMPLE, GROW SLOW, NUTRITION NOT-ENOUGH, POSSIBLE DIE.",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "Not doing enough has serious consequences."
+      },
+      {
+        "kind": "what",
+        "fact": "Slow or poor growth is one of them."
+      },
+      {
+        "kind": "what",
+        "fact": "Malnutrition is one of them."
+      },
+      {
+        "kind": "what",
+        "fact": "Death is one of them."
+      }
+    ]
+  },
+  {
+    "id": "P113",
+    "file": "data/devtest/devtest_113_0.mov",
+    "text": "The first cases of the disease this season were reported in late July.",
+    "gloss": "THIS SEASON FIRST CASE DISEASE REPORT IN JULY cl-4: lower part",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "They were the first cases of the disease."
+      },
+      {
+        "kind": "when",
+        "fact": "It was this season."
+      },
+      {
+        "kind": "when",
+        "fact": "They were reported in July."
+      }
+    ]
+  },
+  {
+    "id": "P346",
+    "file": "data/devtest/devtest_346_0.MOV",
+    "text": "The cabbage juice changes color depending on how acidic or basic (alkaline) the chemical is.",
+    "gloss": "KNOW THAT TEST IX CHEMICAL POINT HOW? C-A-B-B-A-G-E J-U-I-C-E WILL CHANGE COLOR DEPEND WHAT? FIRST A-C-I-D-I-C LEVEL O-R SECOND A-L-K-A-L-I-N-E",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "The cabbage juice changes color."
+      },
+      {
+        "kind": "what",
+        "fact": "It depends on how acidic or alkaline the chemical is."
+      }
+    ]
+  },
+  {
+    "id": "P375",
+    "file": "data/devtest/devtest_375_0.mp4",
+    "text": "The original population hasn't changed at all, they still need the same adaptations as before.",
+    "gloss": "BEFORE HAVE LARGE-GROUP, IX STAY, NO CHANGE++, LEARN CHANGE++ NOTHING.",
+    "facts": [
+      {
+        "kind": "not",
+        "fact": "The original population has not changed."
+      }
+    ]
+  },
+  {
+    "id": "P306",
+    "file": "data/devtest/devtest_306_0.mov",
+    "text": "The ministry responded by calling Apple's postponement of the report \"truly regrettable.",
+    "gloss": "M-E-T-I DISAPPOINTED APPLE POSTPONE INFORM",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "Apple postponed the report."
+      },
+      {
+        "kind": "what",
+        "fact": "The ministry was disappointed or found it regrettable."
+      }
+    ]
+  },
+  {
+    "id": "P914",
+    "file": "data/devtest/devtest_914_0.MOV",
+    "text": "An increasingly more popular option for those planning a gap-year is to travel and learn.",
+    "gloss": "INCREASE MORE POPULAR OPTION FOR IX-those PLAN SKIP ONE YEAR GO-AHEAD TRAVEL LEARN+++",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "It is an increasingly popular option."
+      },
+      {
+        "kind": "what",
+        "fact": "It is for people who plan a gap year."
+      },
+      {
+        "kind": "what",
+        "fact": "They travel and learn."
+      }
+    ]
+  },
+  {
+    "id": "P595",
+    "file": "data/devtest/devtest_595_0.MOV",
+    "text": "Accepted were Aristotle's views on all matters of science, including psychology.",
+    "gloss": "MAN NAME #ARISTOTLE HAVE OPINION VARIOUS CONNECT SCIENCE, PSYCHOLOGY. ALL-OVER LOOK-AT, ACCEPT.",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about Aristotle's views."
+      },
+      {
+        "kind": "what",
+        "fact": "The views were accepted."
+      },
+      {
+        "kind": "what",
+        "fact": "They covered science, including psychology."
+      }
+    ]
+  },
+  {
+    "id": "P1",
+    "file": "data/devtest/devtest_1_0.mov",
+    "text": "We now have 4-month-old mice that are non-diabetic that used to be diabetic,\" he added.",
+    "gloss": "4 MONTHS+OLD MICE IX NOW HAVE DIABETES NONE HEY HOWEVER FOR+YOUR+INFORMATION IX DIABETIC USED+TO HAVE",
+    "facts": [
+      {
+        "kind": "number",
+        "fact": "The mice are 4 months old."
+      },
+      {
+        "kind": "not",
+        "fact": "The mice are not diabetic now."
+      },
+      {
+        "kind": "what",
+        "fact": "The mice used to be diabetic."
+      }
+    ]
+  },
+  {
+    "id": "P903",
+    "file": "data/devtest/devtest_903_0.MOV",
+    "text": "The scenes are displayed on the pyramids and the different pyramids are lit up.",
+    "gloss": "#SCENE PROJECT-TO PYRAMID, PLUS LIT SET UP DIFFEREN++",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "Scenes are shown on the pyramids."
+      },
+      {
+        "kind": "what",
+        "fact": "Different pyramids are lit up."
+      }
+    ]
+  },
+  {
+    "id": "P119",
+    "file": "data/devtest/devtest_119_0.mov",
+    "text": "He produced over 1,000 stamps for Sweden and 28 other countries.",
+    "gloss": "IX MAKE OVER 1,000 STAMPS FOR SWEDEN PLUS 28 OTHER COUNTRIES",
+    "facts": [
+      {
+        "kind": "number",
+        "fact": "He made over 1,000 stamps."
+      },
+      {
+        "kind": "place",
+        "fact": "They were for Sweden."
+      },
+      {
+        "kind": "number",
+        "fact": "They were also for 28 other countries."
+      }
+    ]
+  },
+  {
+    "id": "P607",
+    "file": "data/devtest/devtest_607_0.MOV",
+    "text": "An example is visiting, photographing, and learning about organgatuangs in Borneo.",
+    "gloss": "FOR EXAMPLE, CAN GO COUNTRY #BORNEO, VISIT, PHOTO, LEARN HIS #ORGANGATUANG",
+    "facts": [
+      {
+        "kind": "place",
+        "fact": "The example is in Borneo."
+      },
+      {
+        "kind": "what",
+        "fact": "People visit, take photographs and learn."
+      },
+      {
+        "kind": "what",
+        "fact": "It is about orangutans."
+      }
+    ]
+  },
+  {
+    "id": "P96",
+    "file": "data/devtest/devtest_96_0.MOV",
+    "text": "According to Japan's nuclear agency, radioactive caesium and iodine has been identified at the plant.",
+    "gloss": "JAPAN #NUCLEAR AGENCY SAY #RADIOACTIVE #CAESIUM AND #IODINE FOUND IX FACTORY",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "Japan's nuclear agency said it."
+      },
+      {
+        "kind": "what",
+        "fact": "Radioactive caesium was found."
+      },
+      {
+        "kind": "what",
+        "fact": "Iodine was found."
+      },
+      {
+        "kind": "place",
+        "fact": "It was at the plant."
+      }
+    ]
+  },
+  {
+    "id": "P886",
+    "file": "data/devtest/devtest_886_0.MOV",
+    "text": "Willingness of foreign governments to honour these documents is just as widely variable.",
+    "gloss": "DIFFERENT++ FOREIGN GOVERNMENT HAVE VARY LEVEL OF OPENNESS, REGCOGNIZE, ACCEPT THOSE DOCUMENT",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about foreign governments."
+      },
+      {
+        "kind": "what",
+        "fact": "How far they accept or honour the documents varies."
+      }
+    ]
+  },
+  {
+    "id": "P40",
+    "file": "data/devtest/devtest_40_0.MOV",
+    "text": "During his trip, Iwasaki ran into trouble on many occasions.",
+    "gloss": "#IWASAKI DURING HIS TRIP HIT MANY PROBLEM POP-UP+++",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about Iwasaki."
+      },
+      {
+        "kind": "when",
+        "fact": "It was during his trip."
+      },
+      {
+        "kind": "what",
+        "fact": "He ran into trouble many times."
+      }
+    ]
+  },
+  {
+    "id": "P995",
+    "file": "data/devtest/devtest_995_0.MOV",
+    "text": "Inland waterways can be a good theme to base a holiday around.",
+    "gloss": "#INLAND WATER #WAYS, ALL-AROUND CAN #BE GOOD #THEME FOR YOUR HOLIDAY PLAN.",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "It is about inland waterways."
+      },
+      {
+        "kind": "what",
+        "fact": "They can be a good theme for a holiday."
+      }
+    ]
+  },
+  {
+    "id": "P443",
+    "file": "data/devtest/devtest_443_0.mov",
+    "text": "Soon after the outbreak of hostilities, Britain initiated a naval blockade of Germany.",
+    "gloss": "CLASH HAPPEN, IMMEDIATE ENGLAND BOAT CL:3 ++++ in a line, GERMANY BLOCK.",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "Britain or England did it."
+      },
+      {
+        "kind": "what",
+        "fact": "It was a blockade with ships."
+      },
+      {
+        "kind": "who",
+        "fact": "Germany was blockaded."
+      },
+      {
+        "kind": "when",
+        "fact": "It was soon after the fighting began."
+      }
+    ]
+  },
+  {
+    "id": "P111",
+    "file": "data/devtest/devtest_111_0.mov",
+    "text": "There, they found the body of Saroja Balasubramanian, 53, covered with blood-stained blankets.",
+    "gloss": "THAT THEY FOUND # SAROJA #BALASUBRAMANIAN BODY IX 53 YEARS+OLD BLOOD STAIN BLANKET COVER",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "The body was Saroja Balasubramanian's."
+      },
+      {
+        "kind": "number",
+        "fact": "She was 53."
+      },
+      {
+        "kind": "what",
+        "fact": "The body was covered with blood-stained blankets."
+      }
+    ]
+  },
+  {
+    "id": "P965",
+    "file": "data/devtest/devtest_965_0.MOV",
+    "text": "The area is also home to an extremely wide variety of animal and bird species.",
+    "gloss": "THAT AREA, WOW (CL: bent 5 toward face) HAVE DIFFERENT (puffed cheeks) ANIMALS ALL-OVER PLUS DIVERSE KIND BIRDS. THAT AREA HOME, THEIR CL:2H5 closed as theirs",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "The area is home to many kinds of animals."
+      },
+      {
+        "kind": "what",
+        "fact": "It is home to many kinds of birds."
+      }
+    ]
+  },
+  {
+    "id": "P974",
+    "file": "data/devtest/devtest_974_0.MOV",
+    "text": "This is an important way to distinguish between some verbs and objects.",
+    "gloss": "IX #VERBS, IX #OBJECTS IDENTIFY(notice) DIFFERENT, HAVE THEIR SPECIFIC WAY IMPORTANT",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "It is a way to tell verbs and objects apart."
+      },
+      {
+        "kind": "what",
+        "fact": "The way is important."
+      }
+    ]
+  },
+  {
+    "id": "P139",
+    "file": "data/devtest/devtest_139_0.mov",
+    "text": "This sediment was necessary for creating sandbars and beaches, which served as wildlife habitats.",
+    "gloss": "WATER #LIQUID BOTTOM CREATE(BUILD) SANDBAR BEACHES LEAD ANIMALPLACE LIVE",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "The sediment created sandbars."
+      },
+      {
+        "kind": "what",
+        "fact": "It created beaches."
+      },
+      {
+        "kind": "what",
+        "fact": "They were places for wildlife to live."
+      }
+    ]
+  },
+  {
+    "id": "P60",
+    "file": "data/devtest/devtest_60_0.mov",
+    "text": "Over four million people went to Rome to attend the funeral.",
+    "gloss": "OVER FOUR MILLION PEOPLE FINISH FLOCK-TO IX R-O-M-E GO-TO FUNERAL.",
+    "facts": [
+      {
+        "kind": "number",
+        "fact": "Over four million people went."
+      },
+      {
+        "kind": "place",
+        "fact": "They went to Rome."
+      },
+      {
+        "kind": "what",
+        "fact": "They went to a funeral."
+      }
+    ]
+  },
+  {
+    "id": "P101",
+    "file": "data/devtest/devtest_101_0.mov",
+    "text": "In one year's time, an infected person may infect 10 to 15 close contacts.",
+    "gloss": "DURING 1-YEAR TIME PERIOD, PERSON THEMSELVES BODY-STICK INFECTED POSSIBLE INFLUENCE INFECT OTHER 10-15 CLOSE CONTACTS++",
+    "facts": [
+      {
+        "kind": "when",
+        "fact": "It is within one year."
+      },
+      {
+        "kind": "who",
+        "fact": "It is about an infected person."
+      },
+      {
+        "kind": "number",
+        "fact": "They may infect 10 to 15 close contacts."
+      }
+    ]
+  },
+  {
+    "id": "P797",
+    "file": "data/devtest/devtest_797_0.MOV",
+    "text": "Some festivals have special camping areas for families with young children.",
+    "gloss": "SOME IX+++ FESTIVAL RESERVE SPECIAL CAMP FOR FAMILY WITH YOUNG CHILDREN.",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "Some festivals have special camping areas."
+      },
+      {
+        "kind": "who",
+        "fact": "They are for families with young children."
+      }
+    ]
+  },
+  {
+    "id": "P263",
+    "file": "data/devtest/devtest_263_0.mov",
+    "text": "That didn't seem to make sense to me; it certainly wasn't fair.",
+    "gloss": "TO ME THAT NOT UNDERSTAND. NOT FAIR!",
+    "facts": [
+      {
+        "kind": "what",
+        "fact": "It did not make sense to the speaker."
+      },
+      {
+        "kind": "not",
+        "fact": "It was not fair."
+      }
+    ]
+  },
+  {
+    "id": "P761",
+    "file": "data/devtest/devtest_761_0.MOV",
+    "text": "Montevideo is in the subtropics; in the summer months, temperatures above +30°C are common.",
+    "gloss": "IX #MONTEVIDEO IN #SUBTROPICS.  DURING SUMMER TEMPERATURE OFTEN UP-FROM 30 DEGREE #C",
+    "facts": [
+      {
+        "kind": "place",
+        "fact": "Montevideo is in the subtropics."
+      },
+      {
+        "kind": "when",
+        "fact": "It is about summer."
+      },
+      {
+        "kind": "number",
+        "fact": "Temperatures above 30 degrees are common."
+      }
+    ]
+  },
+  {
+    "id": "P564",
+    "file": "data/devtest/devtest_564_0.MOV",
+    "text": "Their predecessors, the Australopithecus did not walk upright as habitually.",
+    "gloss": "GROUP BEFORE GROUP IX NAME #AUSTRALOPITHECUS. IX TEND-TO NOT STAND WALK.",
+    "facts": [
+      {
+        "kind": "who",
+        "fact": "It is about the Australopithecus."
+      },
+      {
+        "kind": "not",
+        "fact": "They did not usually walk upright."
+      }
+    ]
+  },
+  {
+    "id": "P910",
+    "file": "data/devtest/devtest_910_0.MOV",
+    "text": "In remote locations, without cell phone coverage, a satellite phone may be your only option.",
+    "gloss": "PLACE FAR DON'T HAVE PHONE SIGINAL, MAYBE BEST OPTION ONE THATS-ALL THAT IX #SATELLITE PHONE.",
+    "facts": [
+      {
+        "kind": "place",
+        "fact": "It is about remote places."
+      },
+      {
+        "kind": "not",
+        "fact": "There is no phone coverage."
+      },
+      {
+        "kind": "what",
+        "fact": "A satellite phone may be the only or best option."
+      }
+    ]
+  }
+]
