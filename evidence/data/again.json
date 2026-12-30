@@ -1,0 +1,567 @@
+{
+  "commit": "a5b3a80f9aa1e2e588bd34288e5f2d2b300cb92a",
+  "readings": [
+    {
+      "id": "A01",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "saw my boss and I needed 10 minutes.",
+      "secondPart": "called my boss and said, \"I need 10 minutes.\""
+    },
+    {
+      "id": "A02",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "Last Monday",
+      "secondPart": "On Monday"
+    },
+    {
+      "id": "A03",
+      "wrong": false,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A04",
+      "wrong": false,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A05",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "there",
+      "secondPart": ""
+    },
+    {
+      "id": "A06",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "I can't hear.",
+      "secondPart": "I can't hear yours."
+    },
+    {
+      "id": "A07",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "put the boxes at house number 9, and I moved them.",
+      "secondPart": "put a package on my desk on the 9th floor, and I moved it to the 4th floor."
+    },
+    {
+      "id": "A08",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "washed the dishes in Kevin's kitchen after dinner",
+      "secondPart": "washed the floor in the kitchen, and then Kevin used the kitchen after me"
+    },
+    {
+      "id": "A09",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "that there was a lot of old rice that I didn't touch",
+      "secondPart": "to throw out the old rice, and I didn't touch the chicken"
+    },
+    {
+      "id": "A10",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A11",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A12",
+      "wrong": false,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A13",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A14",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "more than two times",
+      "secondPart": "twice"
+    },
+    {
+      "id": "A15",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A16",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A17",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "something different",
+      "secondPart": "the difference"
+    },
+    {
+      "id": "A18",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "Now I'm the only one left. No Carlos, no veggies.",
+      "secondPart": "I'm on the fourth floor now. Carlos is nice, and there are vegetables."
+    },
+    {
+      "id": "A19",
+      "wrong": false,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A20",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "cleaned 8 rooms, but I didn't clean one room",
+      "secondPart": "cleaned the room"
+    },
+    {
+      "id": "A21",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "",
+      "secondPart": "and open the door"
+    },
+    {
+      "id": "A22",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "registered money",
+      "secondPart": "registration money"
+    },
+    {
+      "id": "A23",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "pencil",
+      "secondPart": "pen"
+    },
+    {
+      "id": "A24",
+      "wrong": false,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A25",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "He",
+      "secondPart": "Susan"
+    },
+    {
+      "id": "A26",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "to text my friends.",
+      "secondPart": "for customer service. I don't text my friends."
+    },
+    {
+      "id": "A27",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A28",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "the other employees",
+      "secondPart": "the employee"
+    },
+    {
+      "id": "A29",
+      "wrong": false,
+      "asked": true,
+      "firstPart": "no interpreter, even though I had requested one two weeks before",
+      "secondPart": "no interpreters, even though I had requested them one or two weeks in advance"
+    },
+    {
+      "id": "A30",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A31",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A32",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A33",
+      "wrong": false,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A34",
+      "wrong": false,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A35",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "in Boston",
+      "secondPart": ""
+    },
+    {
+      "id": "A36",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "wrong room",
+      "secondPart": "wrong floor"
+    },
+    {
+      "id": "A37",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "him",
+      "secondPart": "the van"
+    },
+    {
+      "id": "A38",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "",
+      "secondPart": "a ride to"
+    },
+    {
+      "id": "A39",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A40",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "nothing happened. The door didn't open.",
+      "secondPart": "a few minutes, but nobody came to open the door."
+    },
+    {
+      "id": "A41",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A42",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "pressed my boss, and after that she",
+      "secondPart": "my boss, lost"
+    },
+    {
+      "id": "A43",
+      "wrong": false,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A44",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "the practice emails that went to my old address",
+      "secondPart": "practice emails going to my old address"
+    },
+    {
+      "id": "A45",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A46",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A47",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A48",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A49",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "outside room",
+      "secondPart": "front room"
+    },
+    {
+      "id": "A50",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "ten dollars that was",
+      "secondPart": "money that the visitor left"
+    },
+    {
+      "id": "A51",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "clean sheets",
+      "secondPart": "nice sheets"
+    },
+    {
+      "id": "A52",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A53",
+      "wrong": true,
+      "asked": true,
+      "firstPart": "Sami, and then helped him after a minute",
+      "secondPart": "and then Sami helped him after a while"
+    },
+    {
+      "id": "A54",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A55",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A56",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A57",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A58",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A59",
+      "wrong": false,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    },
+    {
+      "id": "A60",
+      "wrong": true,
+      "asked": false,
+      "firstPart": "",
+      "secondPart": ""
+    }
+  ],
+  "letters": [
+    {
+      "id": "W01",
+      "accusations": 2,
+      "listed": 2,
+      "missed": [],
+      "unworded": 1
+    },
+    {
+      "id": "W02",
+      "accusations": 2,
+      "listed": 2,
+      "missed": [],
+      "unworded": 1
+    },
+    {
+      "id": "W03",
+      "accusations": 2,
+      "listed": 1,
+      "missed": [],
+      "unworded": 0
+    },
+    {
+      "id": "W04",
+      "accusations": 3,
+      "listed": 3,
+      "missed": [],
+      "unworded": 0
+    },
+    {
+      "id": "W05",
+      "accusations": 2,
+      "listed": 2,
+      "missed": [],
+      "unworded": 1
+    },
+    {
+      "id": "W06",
+      "accusations": 1,
+      "listed": 1,
+      "missed": [],
+      "unworded": 0
+    },
+    {
+      "id": "W07",
+      "accusations": 3,
+      "listed": 3,
+      "missed": [],
+      "unworded": 0
+    },
+    {
+      "id": "W08",
+      "accusations": 2,
+      "listed": 2,
+      "missed": [],
+      "unworded": 0
+    },
+    {
+      "id": "W09",
+      "accusations": 2,
+      "listed": 2,
+      "missed": [],
+      "unworded": 0
+    },
+    {
+      "id": "W10",
+      "accusations": 4,
+      "listed": 4,
+      "missed": [],
+      "unworded": 0
+    },
+    {
+      "id": "W11",
+      "accusations": 1,
+      "listed": 1,
+      "missed": [],
+      "unworded": 0
+    },
+    {
+      "id": "W12",
+      "accusations": 2,
+      "listed": 3,
+      "missed": [],
+      "unworded": 0
+    },
+    {
+      "id": "W13",
+      "accusations": 2,
+      "listed": 2,
+      "missed": [],
+      "unworded": 0
+    },
+    {
+      "id": "W14",
+      "accusations": 3,
+      "listed": 3,
+      "missed": [],
+      "unworded": 0
+    },
+    {
+      "id": "W15",
+      "accusations": 5,
+      "listed": 5,
+      "missed": [],
+      "unworded": 0
+    },
+    {
+      "id": "W16",
+      "accusations": 2,
+      "listed": 2,
+      "missed": [],
+      "unworded": 0
+    },
+    {
+      "id": "W17",
+      "accusations": 2,
+      "listed": 3,
+      "missed": [],
+      "unworded": 1
+    },
+    {
+      "id": "W18",
+      "accusations": 2,
+      "listed": 2,
+      "missed": [],
+      "unworded": 0
+    },
+    {
+      "id": "W19",
+      "accusations": 1,
+      "listed": 2,
+      "missed": [],
+      "unworded": 0
+    },
+    {
+      "id": "W20",
+      "accusations": 3,
+      "listed": 3,
+      "missed": [],
+      "unworded": 0
+    }
+  ]
+}

@@ -50,7 +50,9 @@ After the last sign, the English came 5 to 12 seconds later in six hands-free an
 
 ## How often is a reading wrong?
 
-We wrote the test, its limits and its pass marks [before running it](evidence/EVAL_PLAN.md). An avatar signed 60 answers that nothing had been tuned on, both models read the recordings, and another AI model marked every fact. In the app the first model reads live video instead. The test ran on commit `cb58f68`; the comparison and the letter reader have been improved since, and we have not run it again.
+We wrote the test, its limits and its pass marks [before running it](evidence/EVAL_PLAN.md). An avatar signed 60 answers that nothing had been tuned on, both models read the recordings, and another AI model marked every fact. In the app the first model reads live video instead. The test ran on commit `cb58f68`.
+
+We have changed the comparison and the letter reader since. Today's code on the same saved readings and letters catches 28 of the 50, questions 1 of the 10 right ones, and finds all 46 accusations ([again.mjs](evidence/again.mjs)). We had seen the first results by then, so that is a check on our changes, not a new test. It says the same thing: a second model misses close to half.
 
 | | Result | Pass mark |
 |---|---|---|

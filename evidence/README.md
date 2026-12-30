@@ -10,6 +10,7 @@ Signed Statement reads each signed answer with two IRIS 5 models and asks the wo
 - `warnings.json`: 20 warning letters with 46 accusations, copied word for word from each letter.
 - `run.mjs`: an avatar signs each answer, IRIS 5 View and IRIS 5 Gaze read the clip, and the app's own code in `lib/` compares the two readings and lists the accusations.
 - `score.mjs`: an AI model, different from the one in the app, marks each fact as kept, changed or missing. Changed and missing both count as wrong. The script then prints the three metrics and every miss.
+- `again.mjs`: a later check, run on 31 December 2026 after we had seen the results. It puts the saved readings and letters through the code as it is now and writes `data/again.json`. It is not the test in the plan.
 - `interval.py`: works out the 95% intervals.
 - `data/`: the readings, claims and marks. Clips are left out of git because they are large; `run.mjs` makes them again.
 
