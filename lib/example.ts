@@ -35,6 +35,8 @@ export const EXAMPLE = {
     { about: 'twenty minutes', first: { video: '/sample/twenty.mp4', signs: 'I left for five minutes, not twenty. My coworker Maria saw me.' },
       again: { video: '/sample/twenty-again.mp4', signs: 'I came back after five minutes, not twenty. My coworker Maria saw me.' } },
   ],
+  /** For a visitor whose network blocks live calls, or a day when the credits have run out. */
+  recording: 'https://youtu.be/loOfVdnJwsc',
   yes: '/sample/yes.mp4',
   no: '/sample/no.mp4',
 };

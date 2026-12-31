@@ -45,8 +45,10 @@ export function useCall() {
         stillHere();
         return next;
       } catch (error) {
-        close({ at: 'lost', why: (error as Error).message });
-        throw error;
+        // The browser's own words for this are "Failed to fetch".
+        const why = error instanceof TypeError ? 'We could not reach Sign-Speak. Your network may block live calls.' : (error as Error).message;
+        close({ at: 'lost', why });
+        throw new Error(why);
       }
     },
     [close, stillHere],

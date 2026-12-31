@@ -120,6 +120,7 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
 
   async function begin() {
     setProblem('');
+    let calling = false;
     try {
       const video = source.current!;
       if (statement.example) {
@@ -130,6 +131,7 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
         video.srcObject = await navigator.mediaDevices.getUserMedia({ video: { width: 640, height: 480, frameRate: 30 } });
         await video.play();
       }
+      calling = true;
       const call = await live.open(video);
       // The example goes straight to the first line. A worker is greeted first.
       if (statement.example && !statement.answers.length) return void ask(statement.claims[0], 'happened');
@@ -139,6 +141,7 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
       await call.sign(HELLO).catch(() => undefined);
       setMoment((now) => (now.at === 'hello' ? { at: 'choose' } : now));
     } catch (error) {
+      if (calling) return; // The lost call says why itself.
       const refused = (error as Error).name === 'NotAllowedError';
       setProblem(refused ? 'The camera is off for this page. Allow it in your browser, or open the example.' : (error as Error).message);
     }
@@ -438,7 +441,8 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
           {line.at === 'opening' && moment.at !== 'before' && <p>{line.place ? `Waiting for a free line. You are number ${line.place}.` : 'Opening the live call…'}</p>}
           {line.at === 'lost' && (
             <p role="alert">
-              {line.why} <button onClick={begin}>Connect again</button>
+              {line.why} {statement.example && !statement.answers.length && <a href={EXAMPLE.recording}>Watch a recording.</a>}
+              <button onClick={begin}>Connect again</button>
             </p>
           )}
           {problem && <p role="alert">{problem}</p>}
