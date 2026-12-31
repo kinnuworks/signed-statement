@@ -76,7 +76,7 @@ export function HandOver({ statement, clips, kept, onKept, onClose }: Props) {
               <button className="go" onClick={() => copy(link)}>
                 Copy the link
               </button>
-              <a className="button" href={link} target="_blank" rel="noreferrer">
+              <a className="button" href={`${link}&v=employer`} target="_blank" rel="noreferrer">
                 Open it and see what they will see
               </a>
             </div>

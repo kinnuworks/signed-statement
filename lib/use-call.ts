@@ -29,13 +29,16 @@ export function useCall() {
 
   const open = useCallback(
     async (source: HTMLVideoElement) => {
+      // One call at a time: an older one would go on costing with nobody watching.
+      call.current?.hangUp();
       setState({ at: 'opening', place: null });
-      const next = new LiveCall(picture.current!, {
+      const mine = () => call.current === next;
+      const next: LiveCall = new LiveCall(picture.current!, {
         onAvatar: (stream) => {
           if (avatar.current) avatar.current.srcObject = stream;
         },
-        onWaiting: (place) => setState({ at: 'opening', place }),
-        onLost: () => close({ at: 'lost', why: 'The connection dropped. Your answers are still here.' }),
+        onWaiting: (place) => mine() && setState({ at: 'opening', place }),
+        onLost: () => mine() && close({ at: 'lost', why: 'The connection dropped. Your answers are still here.' }),
       });
       call.current = next;
       next.use(source);
@@ -45,6 +48,7 @@ export function useCall() {
         stillHere();
         return next;
       } catch (error) {
+        if (!mine()) throw error; // closed or replaced while it was opening
         // The browser's own words for this are "Failed to fetch".
         const why = error instanceof TypeError ? 'We could not reach Sign-Speak. Your network may block live calls.' : (error as Error).message;
         close({ at: 'lost', why });

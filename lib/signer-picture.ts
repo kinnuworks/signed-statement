@@ -44,6 +44,8 @@ export class SignerPicture {
     window.clearInterval(this.painter);
     window.clearInterval(this.framer);
     this.stream.getTracks().forEach((track) => track.stop());
+    // The camera light goes off with the call. Opening another call asks for the camera again.
+    if (this.source?.srcObject instanceof MediaStream) this.source.srcObject.getTracks().forEach((track) => track.stop());
   }
 
   private async aim() {

@@ -1,6 +1,7 @@
 // The statement: what the paper says, and the worker's answers beside it.
 // Plain data and plain functions, so the rules that protect the worker can be tested.
 import type { Claim } from './claims.ts';
+import type { Box } from './witness.ts';
 
 export type Step =
   /** The avatar is signing the line back; the worker has not decided. */
@@ -36,12 +37,16 @@ export type Answer = {
 /** What somebody else saw, in their own words. The worker decides whether it goes on the page. */
 export type Witness = { id: string; claimId: string; name: string; words: string; how: 'typed' | 'spoken' | 'signed'; date: string };
 
+/** A question to a witness that is still open. Kept with the statement, so an answer that comes late is not lost. */
+export type Ask = { claimId: string; name: string; box: Box };
+
 export type Statement = {
   worker: string;
   paper: string;
   claims: Claim[];
   answers: Answer[];
   witnesses: Witness[];
+  asks?: Ask[];
   /** True for the example, whose signer is an avatar and whose case we wrote. */
   example: boolean;
   date: string;
@@ -64,7 +69,9 @@ export type Change =
   | { type: 'left out'; id: string }
   | { type: 'added line'; claim: Claim }
   | { type: 'kept witness'; witness: Witness }
-  | { type: 'removed witness'; id: string };
+  | { type: 'removed witness'; id: string }
+  | { type: 'asked witness'; ask: Ask }
+  | { type: 'closed question'; id: string };
 
 /** "Boss" is not a name to spell, even when a model lists it as one. */
 const JOBS = /^(the |my )?(boss|manager|supervisor|co-?worker|colleague|steward|lawyer|owner|security|hr|human resources)$/i;
@@ -80,13 +87,15 @@ export function change(statement: Statement, action: Change): Statement {
   if (action.type === 'left out') return { ...statement, answers: statement.answers.filter((answer) => answer.id !== action.id) };
   if (action.type === 'kept witness') return { ...statement, witnesses: [...statement.witnesses.filter((one) => one.id !== action.witness.id), action.witness] };
   if (action.type === 'removed witness') return { ...statement, witnesses: statement.witnesses.filter((one) => one.id !== action.id) };
+  if (action.type === 'asked witness') return { ...statement, asks: [...(statement.asks ?? []), action.ask] };
+  if (action.type === 'closed question') return { ...statement, asks: statement.asks?.filter((one) => one.box.id !== action.id) };
   return {
     ...statement,
     answers: statement.answers.map((answer) => (answer.id === action.id ? changeAnswer(answer, action) : answer)),
   };
 }
 
-function changeAnswer(answer: Answer, action: Exclude<Change, { type: 'answered' | 'left out' | 'added line' | 'kept witness' | 'removed witness' }>): Answer {
+function changeAnswer(answer: Answer, action: Exclude<Change, { type: 'answered' | 'left out' | 'added line' | 'kept witness' | 'removed witness' | 'asked witness' | 'closed question' }>): Answer {
   switch (action.type) {
     case 'signed again':
       return { ...answer, ...newAnswer, line: action.line };
@@ -165,4 +174,5 @@ export function pageOf(statement: Statement): Statement {
 }
 
 export const witnessesTo = (statement: Statement, claimId: string) => statement.witnesses.filter((witness) => witness.claimId === claimId);
+export const asksAbout = (statement: Statement, claimId: string) => (statement.asks ?? []).filter((ask) => ask.claimId === claimId);
 export const answersTo = (statement: Statement, claimId: string) => statement.answers.filter((answer) => answer.claimId === claimId);

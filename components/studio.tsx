@@ -1,13 +1,13 @@
 'use client';
 // The conversation: the avatar signs a line of the warning, the worker answers in ASL, the answer
 // is signed back, and only a yes puts it on the page.
-import { useEffect, useMemo, useReducer, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useReducer, useRef, useState } from 'react';
 import { sayToWorker, type Claim } from '@/lib/claims';
 import type { Comparison } from '@/lib/compare';
 import { dropDraft, saveDraft, type Draft } from '@/lib/draft';
 import { EXAMPLE } from '@/lib/example';
 import { CANCELLED, SHORT_REST_MS, type LiveCall, type Turn } from '@/lib/live-call';
-import { answersTo, change, readyToHand, witnessesTo, type Answer, type Statement } from '@/lib/statement';
+import { answersTo, asksAbout, change, readyToHand, witnessesTo, type Answer, type Statement } from '@/lib/statement';
 import { useCall, type CallState } from '@/lib/use-call';
 import { readVerdict } from '@/lib/yes-no';
 import { findFacts } from '@/lib/facts';
@@ -15,6 +15,7 @@ import { AnswerCard, Marked } from './answer-card';
 import { AskWitness, WitnessCard } from './ask-witness';
 import { Clash, Facts } from './facts';
 import type { Kept } from '@/lib/hand-over';
+import type { Box } from '@/lib/witness';
 import { HandOver } from './hand-over';
 import { InAsl } from './in-asl';
 import { signingLive } from './one-signer';
@@ -71,6 +72,14 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
   const [videos, setVideos] = useState<Record<string, string>>(shown?.videos ?? {});
   /** Each new action makes older ones stale, so a slow answer never jumps in over a newer one. */
   const run = useRef(0);
+  /** From the press until the call is open, so a second press cannot open a second call. */
+  const [starting, setStarting] = useState(false);
+  const started = useRef(false);
+  const here = useRef(true);
+  useEffect(() => {
+    here.current = true;
+    return () => void (here.current = false);
+  }, []);
 
   useEffect(() => () => Object.values(videos).forEach((url) => URL.revokeObjectURL(url)), []); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -94,6 +103,16 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
     else if (hadAnswers.current) void dropDraft().catch(() => undefined);
     hadAnswers.current = kept;
   }, [statement, shown]);
+
+  // A call that closes ends whatever was going on in it. A line on show stays, and so does a question to a witness.
+  const lost = live.state.at === 'lost';
+  useEffect(() => {
+    if (!lost) return;
+    run.current += 1;
+    turn.current?.cancel();
+    turn.current = null;
+    setMoment((now) => (now.at === 'before' || now.at === 'witness' ? now : now.at === 'deciding' ? { ...now, hands: 'off' } : { at: 'choose' }));
+  }, [lost]);
 
   const claimOf = (id: string) => statement.claims.find((claim) => claim.id === id)!;
   const sample = useMemo(
@@ -120,6 +139,18 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
   }
 
   async function begin() {
+    if (started.current) return;
+    started.current = true;
+    setStarting(true);
+    try {
+      await openCall();
+    } finally {
+      started.current = false;
+      setStarting(false);
+    }
+  }
+
+  async function openCall() {
     setProblem('');
     let calling = false;
     try {
@@ -129,18 +160,21 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
         await video.play();
         video.pause();
       } else {
-        video.srcObject = await navigator.mediaDevices.getUserMedia({ video: { width: 640, height: 480, frameRate: 30 } });
+        const camera = await navigator.mediaDevices.getUserMedia({ video: { width: 640, height: 480, frameRate: 30 } });
+        // They left the page while the browser was asking.
+        if (!here.current) return camera.getTracks().forEach((track) => track.stop());
+        video.srcObject = camera;
         await video.play();
       }
+      if (!here.current) return;
       calling = true;
       const call = await live.open(video);
       // The example goes straight to the first line. A worker is greeted first.
       if (statement.example && !statement.answers.length) return void ask(statement.claims[0], 'happened');
       // After a dropped call, go back to the paper.
-      if (statement.answers.length) return setMoment({ at: 'choose' });
+      if (statement.answers.length) return setMoment((now) => (now.at === 'witness' ? now : { at: 'choose' }));
       setMoment({ at: 'hello' });
-      await call.sign(HELLO).catch(() => undefined);
-      setMoment((now) => (now.at === 'hello' ? { at: 'choose' } : now));
+      void call.sign(HELLO).catch(() => undefined).then(() => setMoment((now) => (now.at === 'hello' ? { at: 'choose' } : now)));
     } catch (error) {
       if (calling) return; // The lost call says why itself.
       const refused = (error as Error).name === 'NotAllowedError';
@@ -231,7 +265,9 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
     go(async (call, fresh) => {
       call.hush();
       dispatch({ type: 'corrected', id: answer.id, line, from, to });
-      const second = seconds.current.get(answer.id);
+      // After a reload only the video is left of the second reading, so it is read once more.
+      const clip = clips.current.get(answer.id);
+      const second = seconds.current.get(answer.id) ?? (clip && readAgain(answer.line, { clip }).then((found) => found.second));
       const settled = [...answer.corrected.map((one) => one.to), to];
       if (second && !answer.tookOther && !answer.keptFirst) void noteLook(answer.id, line, second.then((words) => readAgain(line, { second: words, settled })));
       await signBack(call, fresh, answer.id, line);
@@ -266,6 +302,9 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
     const toYou = await fetch('/api/paper', { method: 'POST', body: form }).then((response) => response.json()).then((found) => found.toYou ?? '', () => '');
     dispatch({ type: 'added line', claim: { id: `own${start}`, text, start, toYou } });
   }
+
+  const askedAbout = moment.at === 'witness' ? moment.claim : '';
+  const onAsked = useCallback((name: string, box: Box) => dispatch({ type: 'asked witness', ask: { claimId: askedAbout, name, box } }), [askedAbout]);
 
   const stop = () => {
     run.current += 1;
@@ -330,6 +369,7 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
 
   const side = (claim: Claim) => {
     const answers = answersTo(statement, claim.id);
+    const canAskSomebody = !people(answers).length && !witnessesTo(statement, claim.id).length && !asksAbout(statement, claim.id).length;
     return (
       <>
         {!answers.length && <p className="none">No statement taken.</p>}
@@ -377,21 +417,27 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
               </button>
             ) : (
               <>
-                {people(answers).filter((name) => !witnessesTo(statement, claim.id).some((one) => one.name === name)).map((name) => (
+                {asksAbout(statement, claim.id).map(({ name, box }) => (
+                  <button key={box.id} onClick={() => setMoment({ at: 'witness', claim: claim.id, name })}>
+                    See if {name} has answered
+                  </button>
+                ))}
+                {people(answers).filter((name) => ![...witnessesTo(statement, claim.id), ...asksAbout(statement, claim.id)].some((one) => one.name === name)).map((name) => (
                   <button key={name} onClick={() => setMoment({ at: 'witness', claim: claim.id, name })}>
                     Ask {name}
                   </button>
                 ))}
-                <details className="more">
-                  <summary>Add to this answer</summary>
-                  <div className="buttons">
-                    <button onClick={() => ask(claim, 'more')}>Say more</button>
-                    <button onClick={() => ask(claim, 'seen')}>{QUESTIONS.seen}</button>
-                    {!people(answers).length && !witnessesTo(statement, claim.id).length && (
-                      <button onClick={() => setMoment({ at: 'witness', claim: claim.id, name: '' })}>Ask somebody who was there</button>
-                    )}
-                  </div>
-                </details>
+                {(!statement.example || canAskSomebody) && (
+                  <details className="more">
+                    <summary>Add to this answer</summary>
+                    <div className="buttons">
+                      {/* The example’s signer has one answer to each line, so these two are for a worker with a camera. */}
+                      {!statement.example && <button onClick={() => ask(claim, 'more')}>Say more</button>}
+                      {!statement.example && <button onClick={() => ask(claim, 'seen')}>{QUESTIONS.seen}</button>}
+                      {canAskSomebody && <button onClick={() => setMoment({ at: 'witness', claim: claim.id, name: '' })}>Ask somebody who was there</button>}
+                    </div>
+                  </details>
+                )}
               </>
             )}
           </div>
@@ -464,7 +510,7 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
               .
             </p>
             <div className="buttons">
-              <button className="go" disabled={line.at === 'opening'} onClick={begin}>
+              <button className="go" disabled={starting || line.at === 'opening'} onClick={begin}>
                 {statement.example ? 'Start the example' : 'Turn on my camera'}
               </button>
               {!statement.example && <button onClick={() => onLeave(statement.paper)}>Fix the words</button>}
@@ -481,7 +527,7 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
           {line.at === 'lost' && (
             <p role="alert">
               {line.why} {statement.example && !statement.answers.length && <a href={EXAMPLE.recording}>Watch a recording.</a>}
-              <button className={next ? 'go' : ''} onClick={begin}>Connect again</button>
+              <button className={next ? 'go' : ''} disabled={starting} onClick={begin}>Connect again</button>
             </p>
           )}
           {problem && <p role="alert">{problem}</p>}
@@ -506,12 +552,15 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
           )}
         </div>
 
-        {moment.at === 'witness' && (live.call.current || shown) && (
+        {moment.at === 'witness' && (
           <AskWitness
             worker={statement.worker || 'Your coworker'}
             claim={claimOf(moment.claim)}
             name={moment.name}
-            call={live.call.current}
+            call={live.state.at === 'open' ? live.call.current : null}
+            box={asksAbout(statement, moment.claim).find((one) => one.name === moment.name)?.box}
+            onAsked={onAsked}
+            onClosed={(box) => dispatch({ type: 'closed question', id: box.id })}
             stillHere={live.stillHere}
             shown={shown?.witness}
             onKeep={(witness, clip) => {
@@ -579,7 +628,7 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
                   Show my links
                 </button>
               )}
-              {!kept && <button onClick={begin}>Go on answering</button>}
+              {!kept && <button disabled={starting} onClick={begin}>Go on answering</button>}
             </div>
           </section>
         )}
@@ -614,9 +663,10 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
           kept={kept}
           onKept={(made) => {
             setKept(made);
+            // Taken back: what they add from here on is kept in this browser again.
+            sent.current = Boolean(made);
             if (!made) return;
             live.close();
-            sent.current = true;
             if (!statement.example) void dropDraft().catch(() => undefined);
           }}
           onClose={() => setHanding(false)}

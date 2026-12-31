@@ -4,7 +4,7 @@ import { z } from 'zod';
 import { pageOf, type Reply, type Statement } from './statement.ts';
 
 /** What the employer's link opens. `replyWord` lets that page write one reply and nothing else. */
-export type Handed = { statement: Statement; replyWord: string };
+export type Handed = { statement: Statement; replyWord: string; /** How many pieces each long video was sent in. Not listed: one. */ pieces?: Record<string, number> };
 export type Kept = { id: string; key: string; owner: string };
 
 const at = (id: string, part = '') => `/api/statements/${id}${part && `/${part}`}`;
@@ -21,6 +21,20 @@ async function get(id: string, part: string): Promise<Uint8Array<ArrayBuffer> | 
   if (response.status === 404) return null;
   if (!response.ok) throw new Error('The statement could not be loaded. Try again.');
   return new Uint8Array(await response.arrayBuffer());
+}
+
+/** One upload may hold 4.4 MB (the host's limit). A long answer is locked whole and sent in pieces. */
+const PIECE = 4_000_000;
+const pieceName = (id: string, number: number) => (number ? `clip-${id}p${number}` : `clip-${id}`);
+export const cut = (bytes: Uint8Array<ArrayBuffer>, size = PIECE) => Array.from({ length: Math.max(1, Math.ceil(bytes.length / size)) }, (_, at) => bytes.slice(at * size, (at + 1) * size));
+export function join(pieces: Uint8Array<ArrayBuffer>[]) {
+  const whole = new Uint8Array(pieces.reduce((sum, one) => sum + one.length, 0));
+  let at = 0;
+  for (const one of pieces) {
+    whole.set(one, at);
+    at += one.length;
+  }
+  return whole;
 }
 
 /** Whoever has the link can write the reply, so it is checked before it is shown or signed. */
@@ -50,18 +64,21 @@ export async function handOver(whole: Statement, clips: Map<string, Blob>): Prom
 }
 
 async function send({ id: page, key, owner }: Kept, replyWord: string, statement: Statement, clips: Map<string, Blob>) {
+  const pieces: Record<string, number> = {};
   const sent = await Promise.allSettled(
     [...statement.answers, ...statement.witnesses.filter((one) => one.how === 'signed')].map(async ({ id }) => {
       const clip = clips.get(id);
       if (!clip) throw new Error('One of the videos is missing.');
-      await put(page, `clip-${id}`, owner, await seal(key, new Uint8Array(await clip.arrayBuffer())));
+      const parts = cut(await seal(key, new Uint8Array(await clip.arrayBuffer())));
+      if (parts.length > 1) pieces[id] = parts.length;
+      for (const [number, part] of parts.entries()) await put(page, pieceName(id, number), owner, part);
     }),
   );
   // Wait for every upload before giving up, so the clean-up finds them all.
   const failed = sent.find((one) => one.status === 'rejected');
   if (failed) throw failed.reason;
   // The page goes last, so a link never opens on a half-sent statement.
-  await put(page, 'page', owner, await sealJson(key, { statement, replyWord } satisfies Handed));
+  await put(page, 'page', owner, await sealJson(key, { statement, replyWord, pieces } satisfies Handed));
 }
 
 export async function openHanded(id: string, key: string): Promise<Handed | null> {
@@ -69,10 +86,10 @@ export async function openHanded(id: string, key: string): Promise<Handed | null
   return sealed && openJson<Handed>(key, sealed);
 }
 
-export async function openClip(id: string, key: string, answerId: string): Promise<Blob | null> {
-  const sealed = await get(id, `clip-${answerId}`);
-  if (!sealed) return null;
-  const bytes = await open(key, sealed);
+export async function openClip(id: string, key: string, answerId: string, pieces = 1): Promise<Blob | null> {
+  const parts = await Promise.all(Array.from({ length: pieces }, (_, number) => get(id, pieceName(answerId, number))));
+  if (parts.some((part) => !part)) return null;
+  const bytes = await open(key, join(parts as Uint8Array<ArrayBuffer>[]));
   // MP4 files say "ftyp" at byte 4; the other format we record is WebM.
   const type = new TextDecoder().decode(bytes.slice(4, 8)) === 'ftyp' ? 'video/mp4' : 'video/webm';
   return new Blob([bytes], { type });

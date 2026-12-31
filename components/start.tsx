@@ -55,8 +55,11 @@ export function Start({ onPaper, before }: { onPaper: (paper: Brought) => void; 
           onChange={async (event) => {
             const file = event.target.files?.[0];
             if (!file) return;
+            event.target.value = ''; // so the same photo can be picked again
+            const photo = await smaller(file).catch(() => null);
+            if (!photo) return setProblem('This browser cannot open that photo. Take a screenshot of it and pick that, or paste the words.');
             const form = new FormData();
-            form.set('photo', await smaller(file), 'paper.jpg');
+            form.set('photo', photo, 'paper.jpg');
             void bring(form);
           }}
         />

@@ -25,6 +25,7 @@ export function Reader({ id }: { id: string }) {
   const [reply, setReply] = useState<Reply | null>(null);
   const [problem, setProblem] = useState('');
   const [mine, setMine] = useState(false);
+  const [looking, setLooking] = useState(false);
   const [key, setKey] = useState('');
 
   useEffect(() => {
@@ -38,14 +39,18 @@ export function Reader({ id }: { id: string }) {
       localStorage.setItem(`mine:${id}`, own);
       history.replaceState(null, '', `#${word}`);
     }
-    setMine(Boolean(localStorage.getItem(`mine:${id}`)));
+    // The worker looking at what the employer will see. The mark leaves the address bar too, so a copied link is the plain one.
+    const look = parts.get('v') === 'employer';
+    if (look) history.replaceState(null, '', `#${word}`);
+    setLooking(look);
+    setMine(!look && Boolean(localStorage.getItem(`mine:${id}`)));
     (async () => {
       const found = word && (await openHanded(id, word));
       if (!found) throw new Error('Nothing opens here. The link may be cut short, or the statement was taken back.');
       setHanded(found);
       setReply(await openReply(id, word));
       const show = (part: string) =>
-        openClip(id, word, part).then((clip) => {
+        openClip(id, word, part, found.pieces?.[part]).then((clip) => {
           if (clip) setVideos((all) => ({ ...all, [part]: URL.createObjectURL(clip) }));
         });
       for (const witness of found.statement.witnesses) if (witness.how === 'signed') void show(witness.id);
@@ -65,17 +70,18 @@ export function Reader({ id }: { id: string }) {
   const send = (words: Reply) => sendReply(id, key, handed.replyWord, words).then(() => setReply(words));
   const undo = () =>
     takeBack({ id, key, owner: localStorage.getItem(`mine:${id}`) ?? '' }).then(() => setProblem('Deleted. The link no longer opens.'));
-  return <ReaderView statement={handed.statement} videos={videos} codes={codes} reply={reply} mine={mine} send={send} undo={undo} />;
+  return <ReaderView statement={handed.statement} videos={videos} codes={codes} reply={reply} mine={mine} looking={looking} send={send} undo={undo} />;
 }
 
-type View = { statement: Statement; videos: Record<string, string>; codes: Record<string, string>; reply: Reply | null; mine: boolean; send?: (reply: Reply) => Promise<void>; undo?: () => Promise<void> };
+type View = { statement: Statement; videos: Record<string, string>; codes: Record<string, string>; reply: Reply | null; mine: boolean; looking?: boolean; send?: (reply: Reply) => Promise<void>; undo?: () => Promise<void> };
 
-export function ReaderView({ statement, videos, codes, reply, mine, send, undo }: View) {
+export function ReaderView({ statement, videos, codes, reply, mine, looking, send, undo }: View) {
   const [undoing, setUndoing] = useState('');
   const name = statement.worker || 'The worker';
   const first = name === statement.worker ? name.split(' ')[0] : name;
   return (
     <main className="reader">
+      {looking && <p className="no-print" role="status">This is what your employer sees. Only they can send the reply.</p>}
       {reply && (mine ? <ReplySigned reply={reply} /> : <section className="reply"><h2>Your reply was sent</h2><p>{reply.words}</p></section>)}
       <Paper
         paper={statement.paper}
@@ -125,13 +131,13 @@ export function ReaderView({ statement, videos, codes, reply, mine, send, undo }
         )}
         {undoing && <p role="alert">{undoing}</p>}
       </div>
-      {!reply && !mine && <ReplyForm name={name} send={send ?? (async () => undefined)} />}
+      {!reply && !mine && <ReplyForm name={name} off={looking} send={send ?? (async () => undefined)} />}
       {!reply && mine && <p className="no-print">No reply yet. When your employer writes back, open your own link again and the reply will be signed to you.</p>}
     </main>
   );
 }
 
-function ReplyForm({ name, send }: { name: string; send: (reply: Reply) => Promise<void> }) {
+function ReplyForm({ name, off, send }: { name: string; off?: boolean; send: (reply: Reply) => Promise<void> }) {
   const [note, setNote] = useState('');
   return (
     <form
@@ -169,7 +175,7 @@ function ReplyForm({ name, send }: { name: string; send: (reply: Reply) => Promi
         Your name and role
         <input name="from" required maxLength={80} />
       </label>
-      <button className="go">Send the reply</button>
+      <button className="go" disabled={off}>Send the reply</button>
       {note && <p role="status">{note}</p>}
     </form>
   );

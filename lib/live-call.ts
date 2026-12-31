@@ -71,6 +71,9 @@ export class LiveCall {
   private listeners = new Set<(event: ServerEvent) => void>();
   private hangUpUrl?: URL;
   private secret = '';
+  /** Set by hangUp(), which may come while the call is still opening. */
+  private over = false;
+  private giveUp?: (why: Error) => void;
   /** What the detector last said. It can stay on "signing" long after the hands have stopped. */
   private detector = 'idle';
   private small = Object.assign(document.createElement('canvas'), SMALL);
@@ -86,10 +89,21 @@ export class LiveCall {
   /** Show a camera or a sample clip. Both go through the same picture, so both are read the same way. */
   use = (source: HTMLVideoElement) => void this.signer.use(source);
 
+  /** Opens the call. Hanging up while it opens ends this at once and leaves no call behind. */
   async connect() {
+    const left = new Promise<never>((_, reject) => (this.giveUp = reject));
+    await Promise.race([this.reach(), left]);
+  }
+
+  private stillWanted() {
+    if (this.over) throw new Error(CANCELLED);
+  }
+
+  private async reach() {
     const opened = await fetch('/api/session', { method: 'POST' });
     const session = await opened.json();
     if (!opened.ok) throw new Error(session.error);
+    this.stillWanted();
     this.secret = session.secret;
 
     const peer = (this.peer = new RTCPeerConnection({ iceServers: session.iceServers }));
@@ -113,6 +127,7 @@ export class LiveCall {
       if (event.type === 'session.waiting') this.hooks.onWaiting?.(event.queue_position ?? null);
       return event.type === 'session.admitted';
     }, 120_000);
+    admitted.catch(() => undefined); // if the next line fails, that is the reason to show
     await this.negotiate(peer);
     await admitted;
   }
@@ -130,6 +145,8 @@ export class LiveCall {
     });
     if (answer.status !== 201) throw new Error(`The live call was refused (${answer.status})`);
     const call = (this.hangUpUrl = new URL(answer.headers.get('Location')!, CALLS));
+    if (this.over) this.endCall();
+    this.stillWanted();
     await peer.setRemoteDescription({ type: 'answer', sdp: startFast(await answer.text()) });
     await this.sendGoodPicture(peer);
 
@@ -208,7 +225,7 @@ export class LiveCall {
   }
 
   hush() {
-    this.send({ type: 'slg.cancel' });
+    if (this.events?.readyState === 'open') this.send({ type: 'slg.cancel' });
   }
 
   /**
@@ -302,7 +319,8 @@ export class LiveCall {
     if (handsFree) this.listeners.add(watch);
     onState('watching');
     const cancel = () => {
-      if (phase === 'signing') this.stopReading();
+      // On a dropped call there is nothing left to stop, but the recording still has to end.
+      if (phase === 'signing' && this.events?.readyState === 'open') this.stopReading();
       end();
       settle.reject(new Error(CANCELLED));
     };
@@ -315,9 +333,15 @@ export class LiveCall {
   }
 
   hangUp() {
+    this.over = true;
     this.signer.stop();
-    if (this.hangUpUrl) void fetch(this.hangUpUrl, { method: 'DELETE', headers: { Authorization: `Bearer ${this.secret}` }, keepalive: true }).catch(() => undefined);
+    this.endCall();
     this.peer?.close();
+    this.giveUp?.(new Error(CANCELLED));
+  }
+
+  private endCall() {
+    if (this.hangUpUrl) void fetch(this.hangUpUrl, { method: 'DELETE', headers: { Authorization: `Bearer ${this.secret}` }, keepalive: true }).catch(() => undefined);
   }
 
   private send(event: Record<string, unknown>) {

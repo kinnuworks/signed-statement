@@ -11,7 +11,7 @@ import { askWitness, clipBy, closeBox, saidBy, type Box, type Said } from '@/lib
 
 const LOOK_EVERY_MS = 4_000;
 
-type Props = { worker: string; claim: Claim; name: string; call: LiveCall | null; /** For looking at this screen without a call. */ shown?: { box: Box; said?: Said }; stillHere: () => void; onKeep: (witness: Witness, clip?: Blob) => void; onClose: () => void };
+type Props = { worker: string; claim: Claim; name: string; call: LiveCall | null; /** The question, when it was asked before. */ box?: Box; onAsked: (name: string, box: Box) => void; onClosed: (box: Box) => void; /** For looking at this screen without a call. */ shown?: { box: Box; said?: Said }; stillHere: () => void; onKeep: (witness: Witness, clip?: Blob) => void; onClose: () => void };
 
 /** A name read from the signing opens the link at once. Otherwise the worker types who it was. */
 export function AskWitness(props: Props) {
@@ -40,26 +40,30 @@ export function AskWitness(props: Props) {
   );
 }
 
-function Asking({ worker, claim, name, call, shown, stillHere, onKeep, onClose }: Props) {
-  const [box, setBox] = useState<Box | null>(shown?.box ?? null);
+function Asking({ worker, claim, name, call, box: before, onAsked, onClosed, shown, stillHere, onKeep, onClose }: Props) {
+  const [box, setBox] = useState<Box | null>(shown?.box ?? before ?? null);
   const [code, setCode] = useState('');
   const [said, setSaid] = useState<Said | null>(shown?.said ?? null);
   const [clip, setClip] = useState<{ blob: Blob; url: string } | null>(null);
   const [note, setNote] = useState('');
-  const asked = useRef(Boolean(shown));
+  const asked = useRef(Boolean(shown ?? before));
+  const signed = useRef(false);
   const link = box && `${typeof location === 'undefined' ? '' : location.origin}/w/${box.id}#${box.key}`;
 
   useEffect(() => {
     if (asked.current) return;
     asked.current = true;
     askWitness({ worker, name, claim: claim.text })
-      .then(async (made) => {
+      .then((made) => {
         setBox(made);
-        const svg = await QRCode.toString(`${location.origin}/w/${made.id}#${made.key}`, { type: 'svg', margin: 1 });
-        setCode(`data:image/svg+xml,${encodeURIComponent(svg)}`);
+        onAsked(name, made);
       })
       .catch((error) => setNote((error as Error).message));
-  }, [worker, name, claim]);
+  }, [worker, name, claim, onAsked]);
+
+  useEffect(() => {
+    if (link && !shown) void QRCode.toString(link, { type: 'svg', margin: 1 }).then((svg) => setCode(`data:image/svg+xml,${encodeURIComponent(svg)}`));
+  }, [link, shown]);
 
   useEffect(() => {
     if (!box || said || shown) return;
@@ -71,30 +75,38 @@ function Asking({ worker, claim, name, call, shown, stillHere, onKeep, onClose }
       if (!found) return;
       window.clearInterval(look);
       stillHere();
-      const signed = found.how === 'signed' ? await clipBy(box).catch(() => null) : null;
+      const video = found.how === 'signed' ? await clipBy(box).catch(() => null) : null;
       // Without the video it is only words.
-      if (!signed && found.how === 'signed') found.how = 'typed';
-      if (signed) setClip({ blob: signed, url: URL.createObjectURL(signed) });
+      if (!video && found.how === 'signed') found.how = 'typed';
+      if (video) setClip({ blob: video, url: URL.createObjectURL(video) });
       setSaid(found);
-      // Another Deaf person's own signing needs no avatar.
-      if (signed || !call) return;
-      const over = signingLive();
-      void call.sign(`${name} says. ${found.words}`).catch((error) => setNote((error as Error).message)).finally(over);
     }, LOOK_EVERY_MS);
     return () => window.clearInterval(look);
-  }, [box, said, name, call, shown, stillHere]);
+  }, [box, said, name, shown, stillHere]);
+
+  // The answer may come while the call is closed. Then it is signed once a call is open again.
+  // Another Deaf person's own signing needs no avatar.
+  useEffect(() => {
+    if (!said || clip || !call || shown || signed.current) return;
+    signed.current = true;
+    const over = signingLive();
+    void call.sign(`${name} says. ${said.words}`).catch((error) => setNote((error as Error).message)).finally(over);
+  }, [said, clip, call, name, shown]);
 
   const finish = (keep: boolean) => {
     call?.hush();
     if (keep && said && box) onKeep({ ...said, id: crypto.randomUUID().slice(0, 8), claimId: claim.id, name }, clip?.blob);
-    if (box) void closeBox(box);
+    if (box) {
+      void closeBox(box);
+      onClosed(box);
+    }
     onClose();
   };
 
   if (said) {
     return (
       <section className="ask-witness">
-        <h2>{clip ? `${name} says` : `${name} says, signed by the avatar`}</h2>
+        <h2>{clip || !(call || shown) ? `${name} says` : `${name} says, signed by the avatar`}</h2>
         {clip && <Clip className="signs" src={clip.url} auto who={`${name}, signing`} label={`${name}, signing`} />}
         <p className="words">{said.words}</p>
         <div className="buttons">
