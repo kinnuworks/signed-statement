@@ -37,6 +37,14 @@ describe('a signed yes is never guessed', () => {
     ["That's where I'm going to", 'unclear'],
     ['That is right next to the office where I was working on Monday night.', 'unclear'],
     ['', 'unclear'],
+    // A yes with anything else in it may be a correction, so it is asked again.
+    ['Yes, but it was Tuesday.', 'unclear'],
+    ['Yeah, five minutes.', 'unclear'],
+    ['Right after lunch.', 'unclear'],
+    ["That's right, except the name.", 'unclear'],
+    ["Yes, that's what I said.", 'yes'],
+    ['Yes, yes, correct!', 'yes'],
+    ['Exactly right.', 'yes'],
   ])('%s -> %s', (signed, verdict) => expect(readVerdict(signed)).toBe(verdict));
 });
 

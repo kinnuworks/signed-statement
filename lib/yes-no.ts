@@ -5,7 +5,8 @@ export type Verdict = 'yes' | 'no' | 'unclear';
 
 const NEGATIVE = /\b(no|not|never|wrong|incorrect|isn't|wasn't|didn't|don't|nope|again)\b/i;
 const WHOLE = /\bthat('s| is) (right|correct|true|what i said)\b/i;
-const POSITIVE = /^(yes|yeah|yep|right|correct|exactly)\b|\bthat('s| is) (right|correct|true|what i said)\b/i;
+/** The whole message has to be a yes. "Yes, but it was Tuesday" is a correction, and a correction is not a yes. */
+const POSITIVE = /^((yes|yeah|yep|right|correct|exactly|true|(that|it)('s| is) (exactly )?(right|correct|true|what i said))([\s,.!]+|$))+$/i;
 
 /** `sure` is false when only the picture moved. Then a bare "yes", the likeliest misreading of a small movement, does not count. */
 export function readVerdict(signed: string, sure = true): Verdict {
