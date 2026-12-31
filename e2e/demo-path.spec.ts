@@ -28,7 +28,7 @@ test('a worker answers a line in ASL, fixes a name, hands it over, and the reply
 
   await page.getByRole('button', { name: 'Yes, put it on the page' }).click();
   await expect(page.locator('.said, .doubt')).toHaveCount(1);
-  if (read !== 'Maria') await expect(page.getByText(`Read as “${read}”. The signer corrected it to “Maria”.`)).toBeVisible();
+  if (read !== 'Maria') await expect(page.getByText(`The machine read “${read}”. The signer corrected that to “Maria”.`)).toBeVisible();
   await expect(page.getByText('No statement taken.')).toHaveCount(2);
   await expect(page.getByText('second time')).toHaveCount(0, { timeout: 45_000 });
 
