@@ -2,6 +2,8 @@
 
 **Answer a written warning at work in ASL.** Live: https://signed-statement.vercel.app (press "See the example". An avatar signs for the worker and IRIS 5 reads it live, so you need no camera and no account)
 
+Film, 2:50, captioned on screen: https://youtu.be/7ex3ZKmET8k
+
 A write-up at work is on paper, in English, in the boss's words. A Deaf worker who signs has an answer to it, and the page has no place for that answer.
 
 Signed Statement puts one there. Each accusation gets the worker's own signed answer beside it, with English the worker has checked, and the page asks for a meeting with a qualified interpreter.
