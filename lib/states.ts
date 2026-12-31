@@ -11,7 +11,7 @@ const answer = (id: string, claimId: string, line: string, more: Partial<Answer>
 });
 const left = answer('a1', 'c2', 'On Monday night, my machine stopped working. I went to the office to ask for help, but no one was there.', { corrected: [{ from: 'Wednesday', to: 'Monday' }] });
 const ignored = answer('a2', 'c1', 'I’m deaf. He called me, but I didn’t hear him.');
-const twenty = answer('a3', 'c3', 'I was gone for five minutes, not twenty. My coworker Maria saw me.');
+const twenty = answer('a3', 'c3', 'I left for five minutes, not twenty. My coworker Maria saw me.', { corrected: [{ from: 'Mary', to: 'Maria' }] });
 const maria: Witness = { id: 'w1', claimId: 'c3', name: 'Maria', words: 'Renee went to the office. She came back a few minutes later and asked me if I had seen the boss.', how: 'typed', date: '2026-12-31' };
 
 const blank: Statement = { worker: EXAMPLE.worker, paper: EXAMPLE.paper, claims: EXAMPLE.claims, answers: [], witnesses: [], example: true, date: '2026-12-31' };

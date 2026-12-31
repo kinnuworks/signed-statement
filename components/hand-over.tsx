@@ -56,7 +56,7 @@ export function HandOver({ statement, clips, kept, onKept, onClose }: Props) {
           <h2>Make the page for your employer</h2>
           <InAsl clip="hand-over" />
           <p>Anyone with the link can read your page. Show it to your steward or lawyer first, if you can. You can delete it at any time.</p>
-          <p>Your page and videos are locked in this browser first, and the key is only inside the link, so we cannot read what we store.</p>
+          <p>Your page and videos are locked before they leave this browser. Only people with the link can open them. We can’t.</p>
           <div className="buttons">
             <button className="go" disabled={busy} onClick={make}>
               {busy ? 'Locking and sending…' : 'Make my link'}
@@ -85,6 +85,7 @@ export function HandOver({ statement, clips, kept, onKept, onClose }: Props) {
             <h3>For you only</h3>
             <p>Your employer’s reply is signed to you here, on any phone or computer. Do not send this one to anybody.</p>
             <div className="buttons">
+              {code && <p>Scan this with your phone to open it there.</p>}
               {code && <img src={code} alt="Code that opens your own link on your phone" width={120} height={120} />}
               <button onClick={() => copy(mine)}>Copy my own link</button>
             </div>

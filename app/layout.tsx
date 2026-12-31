@@ -7,8 +7,10 @@ const display = Libre_Caslon_Condensed({ subsets: ['latin'], variable: '--f-disp
 const typed = Courier_Prime({ subsets: ['latin'], weight: ['400', '700'], variable: '--f-typed' });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://signed-statement.vercel.app'),
   title: 'Signed Statement',
   description: 'Answer a written warning at work in ASL. Each answer is signed back to you, and only what you say yes to goes on the page.',
+  twitter: { card: 'summary_large_image' },
   robots: { index: false },
 };
 export const viewport: Viewport = { width: 'device-width', initialScale: 1 };

@@ -1,6 +1,8 @@
 # Signed Statement
 
-**Answer a written warning at work in ASL.** Live: https://signed-statement.vercel.app (press "See the example". An avatar signs for the worker and IRIS 5 reads it live, so you need no camera and no account)
+![A written warning that says Renee ignored her boss, beside Renee signing "I'm deaf. He called me, but I didn't hear him." We wrote the case, and an avatar plays Renee.](design/out/readme-hero.png)
+
+**Answer a written warning at work in ASL.** Live: https://signed-statement.vercel.app (press "See the example live". An avatar signs for the worker and IRIS 5 reads it live, so you need no camera and no account)
 
 Film, 2:50, captioned on screen: https://youtu.be/7ex3ZKmET8k
 

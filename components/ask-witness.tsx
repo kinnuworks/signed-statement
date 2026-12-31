@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import QRCode from 'qrcode';
 import type { Claim } from '@/lib/claims';
 import { Clip } from './clip';
+import { signingLive } from './one-signer';
 import type { LiveCall } from '@/lib/live-call';
 import type { Witness } from '@/lib/statement';
 import { askWitness, clipBy, closeBox, saidBy, type Box, type Said } from '@/lib/witness';
@@ -76,7 +77,9 @@ function Asking({ worker, claim, name, call, shown, stillHere, onKeep, onClose }
       if (signed) setClip({ blob: signed, url: URL.createObjectURL(signed) });
       setSaid(found);
       // Another Deaf person's own signing needs no avatar.
-      if (!signed) void call?.sign(`${name} says. ${found.words}`).catch((error) => setNote((error as Error).message));
+      if (signed || !call) return;
+      const over = signingLive();
+      void call.sign(`${name} says. ${found.words}`).catch((error) => setNote((error as Error).message)).finally(over);
     }, LOOK_EVERY_MS);
     return () => window.clearInterval(look);
   }, [box, said, name, call, shown, stillHere]);
@@ -91,7 +94,7 @@ function Asking({ worker, claim, name, call, shown, stillHere, onKeep, onClose }
   if (said) {
     return (
       <section className="ask-witness">
-        <h2>{name} says</h2>
+        <h2>{clip ? `${name} says` : `${name} says, signed by the avatar`}</h2>
         {clip && <Clip className="signs" src={clip.url} auto who={`${name}, signing`} label={`${name}, signing`} />}
         <p className="words">{said.words}</p>
         <div className="buttons">
@@ -106,13 +109,13 @@ function Asking({ worker, claim, name, call, shown, stillHere, onKeep, onClose }
   }
   return (
     <section className="ask-witness">
-      <h2>Ask {name} what they saw</h2>
-      <p>{name} sees only what the warning says, not your answer. They can sign, speak or type. You see it in ASL, and you decide whether they go on the page.</p>
+      <h2>Ask {name}</h2>
+      <p>{name} sees this line of the warning, not your answer. {name} can sign, speak or type. You see it in ASL. Then you decide if it goes on the page.</p>
       {link ? (
         <>
           {code && <img src={code} alt={`Code that opens the question for ${name}`} width={150} height={150} />}
           <div className="buttons">
-            <button onClick={() => navigator.clipboard.writeText(link).then(() => setNote('Copied. Send it to them.'))}>Copy the link</button>
+            <button className="go" onClick={() => navigator.clipboard.writeText(link).then(() => setNote(`Copied. Send it to ${name}.`))}>Copy the link</button>
             <a className="button" href={link} target="_blank" rel="noreferrer">
               Open it here
             </a>
@@ -134,10 +137,10 @@ export function WitnessCard({ witness, video, children }: { witness: Witness; vi
   return (
     <div className="witness-card">
       {video && <Clip className="signs" src={video} who={`${witness.name}, signing`} label={`${witness.name}, signing`} />}
-      <p className="said">{witness.words}</p>
-      <p className="status">
-        {witness.name}, a witness, {HOW[witness.how]}.
+      <p className="by">
+        {witness.name}, a witness, {HOW[witness.how]}:
       </p>
+      <p className="said">{witness.words}</p>
       {children}
     </div>
   );

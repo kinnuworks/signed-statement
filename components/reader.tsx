@@ -102,7 +102,7 @@ export function ReaderView({ statement, videos, codes, reply, mine, send, undo }
                 answer={answer}
                 video={videos[answer.id]}
                 who={statement.example ? `${first}, played by an avatar` : `${first}, signing`}
-                status={answer.corrected.length ? 'Corrected and confirmed by the signer.' : answer.second === 'agrees' ? 'Read by two models that agree. Confirmed by the signer.' : answer.second === 'differs' ? 'Two models read this differently. The signer chose this line.' : 'Read by one model. Confirmed by the signer.'}
+                status={answer.corrected.length ? 'Corrected and confirmed by the signer.' : answer.second === 'agrees' ? 'Read by two models that agree. Confirmed by the signer.' : answer.second === 'differs' ? 'Two readings differed. The signer saw this one signed and chose it.' : 'Read by one model. Confirmed by the signer.'}
               >
                 {codes[answer.id] && <img className="code" src={codes[answer.id]} alt="Scan to watch this answer signed" />}
               </AnswerCard>
@@ -156,7 +156,10 @@ function ReplyForm({ name, send }: { name: string; send: (reply: Reply) => Promi
       </label>
       <label>
         Interpreter
-        <select name="interpreter" defaultValue="booking">
+        <select name="interpreter" defaultValue="" required>
+          <option value="" disabled>
+            Choose one
+          </option>
           <option value="booked">A qualified ASL interpreter is booked</option>
           <option value="booking">We are booking one now</option>
           <option value="no">Not booked</option>

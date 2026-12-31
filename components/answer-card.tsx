@@ -25,7 +25,7 @@ export function AnswerCard({ answer, video, who, status, children }: Props) {
         <p className="status">{status}</p>
         {answer.corrected.map((one) => (
           <p key={one.from} className="status">
-            Read as “{one.from}”. The signer corrected it to “{one.to}”.
+            The machine read “{one.from}”. The signer corrected that to “{one.to}”.
           </p>
         ))}
         {children}

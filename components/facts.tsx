@@ -2,10 +2,39 @@
 import { useState } from 'react';
 import { DAYS, findFacts, fix, paperSays, step, type Fact } from '@/lib/facts';
 
-type Props = { line: string; claim: string; onOpen: () => void; onFix: (line: string, from: string, to: string) => void };
+type Props = { line: string; onOpen: () => void; onFix: (line: string, from: string, to: string) => void };
+
+/** The answer, with any day or number the paper gives differently marked in place, and what the paper says right under it. */
+export function Clash({ line, claim }: { line: string; claim: string }) {
+  const odd = findFacts(line).flatMap((fact) => {
+    const paper = paperSays(fact, claim);
+    return paper ? [{ ...fact, paper }] : [];
+  });
+  let at = 0;
+  return (
+    <>
+      {odd.map((fact) => {
+        const before = line.slice(at, fact.at);
+        at = fact.at + fact.text.length;
+        return (
+          <span key={fact.at}>
+            {before}
+            <mark className="odd">{fact.text}</mark>
+          </span>
+        );
+      })}
+      {line.slice(at)}
+      {odd.map((fact) => (
+        <small key={fact.at} className="clash">
+          The paper says {fact.paper}. Did you sign {fact.text}?
+        </small>
+      ))}
+    </>
+  );
+}
 
 /** Days, numbers and names, large. These are what a reading gets wrong most, and a tap fixes one without signing it all again. */
-export function Facts({ line, claim, onOpen, onFix }: Props) {
+export function Facts({ line, onOpen, onFix }: Props) {
   const [open, setOpen] = useState<number | null>(null);
   const [any, setAny] = useState(false);
   const facts = findFacts(line);
@@ -14,7 +43,6 @@ export function Facts({ line, claim, onOpen, onFix }: Props) {
       {facts.length > 0 && <h3>Is a word wrong? Tap it.</h3>}
       <ul>
         {facts.map((fact) => {
-          const paper = paperSays(fact, claim);
           return (
             <li key={fact.at}>
               <button
@@ -27,7 +55,6 @@ export function Facts({ line, claim, onOpen, onFix }: Props) {
               >
                 {[fact.text, fact.unit].filter(Boolean).join(' ')}
               </button>
-              {paper && <small>The paper says {paper}</small>}
             </li>
           );
         })}

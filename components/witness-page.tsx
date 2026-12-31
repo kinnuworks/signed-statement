@@ -2,6 +2,7 @@
 // What the witness opens, often on a phone: one question, and room for their own words.
 import { useEffect, useRef, useState } from 'react';
 import { Clip } from './clip';
+import { InAsl } from './in-asl';
 import { SignIt } from './reply-signed';
 import { framedCamera } from '@/lib/signer-picture';
 import { openAsk, sendSaid, type Asked, type Said } from '@/lib/witness';
@@ -111,12 +112,14 @@ export function WitnessPage({ id }: { id: string }) {
 
   if (state === 'opening') return <main className="start"><p role="status">Opening…</p></main>;
   if (!asked) return <main className="start"><p role="alert">Nothing opens here. The link may be cut short, or it was closed.</p></main>;
-  if (state === 'sent') return <main className="start"><h1>Sent to {asked.worker}</h1><p>{clip ? `${asked.worker} will see your video.` : `Your words will be signed to ${asked.worker} in ASL.`} {asked.worker} decides whether they go on the statement.</p></main>;
+  if (state === 'sent') return <main className="start witness"><h1>Sent to {asked.worker}</h1><blockquote className="mine-said">{words.trim()}</blockquote><p>{clip ? `${asked.worker} will see your video.` : `Your words will be signed to ${asked.worker} in ASL.`} {asked.worker} decides whether they go on the statement.</p></main>;
   return (
-    <main className="start witness">
+    <main className={state === 'signing' ? 'start witness filming' : 'start witness'}>
       <h1>{asked.name}, what did you see?</h1>
+      {state !== 'signing' && <InAsl clip="witness" />}
       <p>{asked.worker} is answering a warning at work and says you were there. The warning says:</p>
       <blockquote>{asked.claim}</blockquote>
+      {state !== 'signing' && <SignIt words={asked.claim} ask="See this in ASL" aside />}
       <p>Say only what you saw yourself. You do not have to answer. If you do, your name, your words and your video, if you sign, may be shown to the employer.</p>
       <p className="small">
         If you sign or speak, Sign-Speak reads it. By doing so you accept their{' '}

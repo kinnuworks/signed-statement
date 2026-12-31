@@ -2,8 +2,8 @@
 // The first thing on the home page: the boss's line and the empty box under it, then the answer.
 import { useEffect, useRef, useState } from 'react';
 
-/** Where "I am deaf" starts in the clip; the empty box is struck out there. */
-const ANSWERS_AT = 2.4;
+/** Where "I didn't hear him" starts in the clip; the empty box is struck out there. */
+const ANSWERS_AT = 3;
 
 export function Exchange() {
   const video = useRef<HTMLVideoElement>(null);
@@ -27,7 +27,7 @@ export function Exchange() {
       <figure>
         <video
           ref={video}
-          src="/sample/ignored.mp4"
+          src="/sample/ignored.mp4#t=1"
           muted
           playsInline
           loop
@@ -40,7 +40,7 @@ export function Exchange() {
         />
         <figcaption>
           <q>I’m deaf. He called me, but I didn’t hear him.</q>
-          <span>Example case written by us; an avatar signs.</span>
+          <span>Renee, played by an avatar. We wrote this case.</span>
           <button type="button" onClick={() => (playing ? video.current?.pause() : void video.current?.play())}>
             {playing ? 'Pause' : 'Play'}
           </button>

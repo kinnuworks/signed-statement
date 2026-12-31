@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import type { Claim } from '@/lib/claims';
 import { EXAMPLE } from '@/lib/example';
+import { InAsl } from './in-asl';
 
 export type Brought = { worker: string; paper: string; claims: Claim[]; example: boolean };
 
@@ -37,16 +38,10 @@ export function Start({ onPaper, before }: { onPaper: (paper: Brought) => void; 
   return (
     <main className="start">
       <h1>Bring the warning</h1>
+      <InAsl clip="bring" />
       <section className="panel">
-        <h2>Try it with ours</h2>
-        <p>An example case we wrote. Sign-Speak’s avatar signs for the worker, live, so you can try it with no camera.</p>
-        <button className="go" disabled={busy} onClick={() => onPaper(THE_EXAMPLE)}>
-          Open the example
-        </button>
-      </section>
-      <section className="panel">
-      <h2>Or use your own</h2>
-      <p className="small">An AI model run by Nebius or Groq reads the paper. We keep nothing until you hand the page over.</p>
+      <h2>Your own warning</h2>
+      <p>An AI model reads the paper and finds each sentence about you.</p>
       <label>
         Your name
         <input value={worker} autoComplete="name" onChange={(event) => setWorker(event.target.value)} />
@@ -70,11 +65,19 @@ export function Start({ onPaper, before }: { onPaper: (paper: Brought) => void; 
         Or paste the words
         <textarea rows={6} value={words} onChange={(event) => setWords(event.target.value)} />
       </label>
-      <button disabled={busy || words.trim().length < 20} onClick={() => bring(withText(words))}>
+      <button className="go" disabled={busy || words.trim().length < 20} onClick={() => bring(withText(words))}>
         Use these words
       </button>
       {busy && <p role="status">Reading the paper…</p>}
       {problem && <p role="alert">{problem}</p>}
+      <p className="small">The AI model runs at Nebius or Groq. We store nothing until you make a link.</p>
+      </section>
+      <section className="panel">
+        <h2>No warning? Try our example</h2>
+        <p>An example case we wrote. Sign-Speak’s avatar signs for the worker, live, so you can try it with no camera.</p>
+        <button disabled={busy} onClick={() => onPaper(THE_EXAMPLE)}>
+          Open the example
+        </button>
       </section>
     </main>
   );

@@ -19,5 +19,8 @@ export function StudioShown({ name }: { name: string }) {
       picture.getContext('2d')?.drawImage(worker, 0, 0);
     };
   }, []);
-  return <Studio brought={STUDIO[name].statement} shown={{ ...STUDIO[name], videos: VIDEOS }} onLeave={() => undefined} />;
+  const { moment } = STUDIO[name];
+  // Made up for this screen: the state holds no first guess.
+  const guess = moment?.at === 'answering' && moment.hands === 'signing' ? { moment: { ...moment, soFar: 'I left for five minutes, not' } } : {};
+  return <Studio brought={STUDIO[name].statement} shown={{ ...STUDIO[name], ...guess, videos: VIDEOS }} onLeave={() => undefined} />;
 }
