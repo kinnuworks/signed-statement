@@ -28,3 +28,11 @@ it('does not run into a heading line or stop at "Mr."', () => {
   const [one] = wholeSentences(letter, [{ id: 'c1', text: 'left early', start: letter.indexOf('left early'), toYou: '' }]);
   expect(one.text).toBe('Mr. Ortega left early.');
 });
+
+it('leaves a heading on the same line out of the accusation', () => {
+  const letter = 'Reasons for this warning: Renee ignored me when I called her. She was gone at 5:00 PM.';
+  const read = (text: string) => wholeSentences(letter, [{ id: 'c1', text, start: letter.indexOf(text), toYou: '' }])[0].text;
+  expect(read('Renee ignored me')).toBe('Renee ignored me when I called her.');
+  expect(read('ignored me')).toBe('Renee ignored me when I called her.');
+  expect(read('gone at 5:00 PM')).toBe('She was gone at 5:00 PM.');
+});

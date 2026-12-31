@@ -24,7 +24,9 @@ export function wholeSentences(paper: string, claims: Claim[]): Claim[] {
   const sentence = (at: number) => {
     const from = ends.filter((end) => end <= at).at(-1) ?? 0;
     const to = ends.find((end) => end > at) ?? paper.length;
-    const start = from + (paper.slice(from).match(/^\s*/)?.[0].length ?? 0);
+    // A photo may be read with a heading on the same line: "Reasons for this warning: Renee ignored me".
+    const heading = paper.slice(from, at).match(/^.*:\s+(?=\p{Lu}|$)/su)?.[0].length ?? 0;
+    const start = from + (heading || (paper.slice(from).match(/^\s*/)?.[0].length ?? 0));
     return { start, end: Math.max(start, to) };
   };
   const taken = new Set<number>();

@@ -52,7 +52,7 @@ export function Start({ onPaper, before }: { onPaper: (paper: Brought) => void; 
         <input value={worker} autoComplete="name" onChange={(event) => setWorker(event.target.value)} />
       </label>
       <label className="button">
-        Photo of the paper
+        {busy ? 'Reading the paper…' : 'Photo of the paper'}
         <input
           type="file"
           accept="image/*"

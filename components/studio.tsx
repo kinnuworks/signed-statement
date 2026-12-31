@@ -132,7 +132,9 @@ export function Studio({ brought, draft, shown, onLeave }: { brought: Brought; d
       }
       const call = await live.open(video);
       // The example goes straight to the first line. A worker is greeted first.
-      if (statement.example) return void ask(statement.claims[0], 'happened');
+      if (statement.example && !statement.answers.length) return void ask(statement.claims[0], 'happened');
+      // After a dropped call, go back to the paper.
+      if (statement.answers.length) return setMoment({ at: 'choose' });
       setMoment({ at: 'hello' });
       await call.sign(HELLO).catch(() => undefined);
       setMoment((now) => (now.at === 'hello' ? { at: 'choose' } : now));
